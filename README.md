@@ -9,6 +9,7 @@ https://taiyou.github.io/aisafety-portal/ は、AI safety を学び、研究に�
 | `explorer.html?collection=classic` 古典・重要論文 | 手選びの一覧。被引用数（Semantic Scholar）とリンク切れの確認 | 被引用数・リンクは毎週自動 |
 | `resources.html` 入門資料 | 研究会のおすすめ（手選び）＋ AISafety.com のコース・読書リスト | 毎週自動 |
 | `fellowships.html` フェローシップ | AISafety.com の研修・フェローシップ一覧（募集中・募集前・締切） | 毎週自動 |
+| `grants.html` グラント・助成金 | AISafety.com の助成金・ファンド一覧（募集中・締切・応募できる人） | 毎週自動 |
 | `events.html` イベント | AISafety.com のこれからのイベント（カンファレンス・講演・ミートアップなど） | 毎週自動 |
 | `organizations.html` 組織 | AISafety.com の組織一覧＋各組織の公式サイトに載る X・Bluesky（フォロー用リンク） | 毎週自動 |
 
@@ -23,6 +24,7 @@ GitHub Actions（`.github/workflows/collect.yml`）が毎週月曜 09:00（日�
 | `collect.py fellowships` | [AISafety.com のデータAPI](https://aisafety.com/developers) `/api/v1/training`（CC BY 4.0、出典をページに表示） | `data/fellowships.json` |
 | `collect.py courses` | 同 `/api/v1/courses` | `data/courses.json` |
 | `collect.py events` | 同 `/api/v1/events`（終わったものは除く） | `data/events.json` |
+| `collect.py grants` | 同 `/api/v1/funding` | `data/grants.json` |
 | `collect.py organizations` | 同 `/api/v1/organizations` | `data/organizations.json` |
 | `collect.py socials` | 活動中の各組織の公式サイトのトップページを開き、そこにある X（twitter.com / x.com）と Bluesky へのリンクを拾う（いちばん多くリンクされているもの。推測や検索はしない） | `data/org_socials.json` |
 | `collect.py classics` | Semantic Scholar（arXiv のリンクを持つ古典・重要論文の被引用数。題名が合わないものは使わない） | `data/classic_metrics.json` |
@@ -76,7 +78,7 @@ jailbreak・sandbagging・reward hacking・scheming など AI safety の用語28
 ```
 index.html            トップページ（ポータル）
 explorer.html         論文エクスプローラの画面
-fellowships.html / resources.html / events.html / organizations.html  フェローシップ・入門資料・イベント・組織のページ
+fellowships.html / resources.html / grants.html / events.html / organizations.html  フェローシップ・入門資料・イベント・組織のページ
 portal.js / portal.css  トップ・フェローシップ・入門資料の処理と見た目
 analytics.js          閲覧数の計測（任意、既定は無効）
 style.css             見た目
@@ -92,7 +94,7 @@ scripts/term_trends.py        arXiv から数え直す
 scripts/plot_term_trends.py   静的なグラフ（PNG）を作る
 scripts/collect.py    定期収集（上の「定期的な収集」）
 tests/                collect.py のテスト
-data/arxiv_recent.csv, fellowships.json, courses.json, events.json, organizations.json, org_socials.json, classic_metrics.json, link_check.json, site_status.json
+data/arxiv_recent.csv, fellowships.json, courses.json, grants.json, events.json, organizations.json, org_socials.json, classic_metrics.json, link_check.json, site_status.json
                       collect.py が作るファイル（手で直さない）
 ```
 

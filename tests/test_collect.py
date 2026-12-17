@@ -46,6 +46,19 @@ ORGS = {"data": [
      "status": "Inactive", "link": "https://example.org/ob", "scale": "Small"},
 ], "meta": {"count": 2, "license": "CC-BY-4.0"}}
 
+# /api/v1/funding の形（2026-12-17 に確認）
+FUNDING = {"data": [
+    {"id": "g1", "name": "Rolling Fund", "url": "https://example.org/r", "type": "Fund",
+     "applicationStatus": "Applications open", "acceptingApplications": "Applications on a rolling basis", "deadline": None,
+     "whoCanApply": ["Individuals", "Nonprofits"], "grantSize": "$1k – $50k"},
+    {"id": "g2", "name": "Deadline Grant", "url": "https://example.org/d", "type": "Grant program",
+     "applicationStatus": "Applications open", "deadline": "2099-01-11", "whoCanApply": ["Individuals"]},
+    {"id": "g3", "name": "Invite Fund", "url": "https://example.org/i", "type": "Fund",
+     "applicationStatus": "Invite only, no applications", "deadline": None, "whoCanApply": []},
+    {"id": "g4", "name": "Closed", "url": "https://example.org/c", "type": "Fund",
+     "applicationStatus": "Not currently accepting applications", "deadline": "2000-01-01"},
+], "meta": {"count": 4, "license": "CC-BY-4.0"}}
+
 
 def fake_get(payloads):
     def _get(url, **kw):
@@ -119,6 +132,14 @@ class CollectTest(unittest.TestCase):
         self.assertEqual(soc["o1"]["x"], "redwood_ai")
         self.assertEqual(soc["o1"]["bluesky"], "redwood.bsky.social")
         self.assertNotIn("o2", soc)  # 活動していない組織は見に行かない
+
+    def test_grants_status_and_order(self):
+        with mock.patch.object(collect, "http_get", fake_get({"funding": FUNDING})):
+            collect.collect_grants()
+        out = json.loads((self.data / "grants.json").read_text())
+        self.assertEqual([g["name"] for g in out["items"]], ["Deadline Grant", "Rolling Fund", "Invite Fund", "Closed"])
+        self.assertEqual([g["status"] for g in out["items"]], ["open", "open", "invite", "closed"])
+        self.assertEqual(out["meta"]["source_url"], "https://aisafety.com/funding")
 
     def test_phrase_regex(self):
         rx = collect._phrase_regex(["reward hacking", "in-context scheming"])

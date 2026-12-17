@@ -6,6 +6,7 @@
     python3 scripts/collect.py fellowships    # フェローシップ等 → data/fellowships.json
     python3 scripts/collect.py courses        # 入門コース・読書リスト → data/courses.json
     python3 scripts/collect.py events         # イベント → data/events.json
+    python3 scripts/collect.py grants         # 助成金・グラント → data/grants.json
     python3 scripts/collect.py organizations  # 組織 → data/organizations.json
     python3 scripts/collect.py socials        # 組織の公式サイトに載る X・Bluesky → data/org_socials.json
     python3 scripts/collect.py classics       # 古典・重要論文の被引用数 → data/classic_metrics.json
@@ -252,7 +253,7 @@ def https_or_empty(u):
     return u if isinstance(u, str) and u.startswith("https://") else ""
 
 
-PAGES = {"training": "training", "courses": "courses", "events": "events", "organizations": "map"}
+PAGES = {"training": "training", "courses": "courses", "events": "events", "organizations": "map", "funding": "funding"}
 
 
 def source_meta(meta, endpoint):
@@ -341,6 +342,38 @@ def collect_events():
     out.sort(key=lambda r: (r.get("startDate") or "9999", r["name"]))
     write_json(DATA / "events.json", {"meta": source_meta(meta, "events"), "items": out})
     log(f"イベント: {len(out)} 件を data/events.json に書きました", "notice")
+    return len(out)
+
+
+def grant_status(g):
+    s = (g.get("applicationStatus") or "").lower()
+    if "open" in s:
+        return "open"
+    if "invite" in s:
+        return "invite"
+    return "closed"
+
+
+def collect_grants():
+    items, meta = aisafety_get("funding")
+    keep = ["id", "name", "description", "type", "acceptingApplications", "applicationStatus", "deadline",
+            "grantSize", "grantMinUsd", "grantMaxUsd", "featuredTagline", "lastModified"]
+    out = []
+    for g in items:
+        url = https_or_empty(g.get("url"))
+        if not g.get("name") or not url:
+            continue
+        rec = {k: g.get(k) for k in keep}
+        rec.update(name=squash(g.get("name")), url=url, whoCanApply=as_list(g.get("whoCanApply")), status=grant_status(g))
+        out.append(rec)
+    if not out:
+        raise RuntimeError("助成金が0件になりました。前のファイルを残します")
+    order = {"open": 0, "invite": 1, "closed": 2}
+    out.sort(key=lambda r: (order[r["status"]], r.get("deadline") or "9999", r["name"].lower()))
+    write_json(DATA / "grants.json", {"meta": source_meta(meta, "funding"), "items": out})
+    n_open = sum(r["status"] == "open" for r in out)
+    n_dl = sum(r["status"] == "open" and (r.get("deadline") or "") >= TODAY.isoformat() for r in out)
+    log(f"助成金: {len(out)} 件（募集中 {n_open} 件、うち締切あり {n_dl} 件）を data/grants.json に書きました", "notice")
     return len(out)
 
 
@@ -524,6 +557,9 @@ def collect_status(errors=None):
         "fellowships": {"count": len(fitems), "open": sum(x["status"] == "open" for x in fitems),
                         "upcoming": sum(x["status"] == "upcoming" for x in fitems),
                         "updated": (fel.get("meta") or {}).get("fetched_on")},
+        "grants": {"count": len((read_json(DATA / "grants.json", {}) or {}).get("items", [])),
+                   "open": sum(g.get("status") == "open" for g in (read_json(DATA / "grants.json", {}) or {}).get("items", [])),
+                   "updated": ((read_json(DATA / "grants.json", {}) or {}).get("meta") or {}).get("fetched_on")},
         "events": {"count": len(ev.get("items", [])), "updated": (ev.get("meta") or {}).get("fetched_on")},
         "organizations": {"count": len(org.get("items", [])),
                           "with_x": sum(bool(v.get("x")) for v in ((read_json(DATA / "org_socials.json", {}) or {}).get("orgs") or {}).values()),
@@ -538,7 +574,7 @@ def collect_status(errors=None):
 
 # ---------------------------------------------------------------- 実行
 JOBS = {"arxiv": collect_arxiv, "fellowships": collect_fellowships, "courses": collect_courses,
-        "events": collect_events, "organizations": collect_organizations, "socials": collect_socials,
+        "events": collect_events, "grants": collect_grants, "organizations": collect_organizations, "socials": collect_socials,
         "classics": collect_classics, "links": collect_links}
 
 
