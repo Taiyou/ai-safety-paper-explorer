@@ -3,64 +3,80 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>AI safety 論文エクスプローラ</title>
-<meta name="claude:search" content="AI safety関連の論文をキーワード・タグ・会場・年で絞り込み、元の論文ページへのリンクを開ける検索ページ。トップ会議の論文、MATSの研究リスト、古典・重要論文と入門資料を並べて見られる。論文データベース、文献リスト、論文ブラウザ。">
+<title>AI safety ポータル（論文・用語集・入門資料・フェローシップ）</title>
+<meta name="description" content="AI safety を学び、研究に参加するための日本語の入り口。論文エクスプローラ、用語集と出現頻度、古典・重要論文、入門資料、フェローシップの募集情報を毎週自動で更新しています。">
+<script>
+  // 以前のエクスプローラのURL（?collection=classic など）は explorer.html に転送する
+  (function () {
+    var u = new URLSearchParams(location.search);
+    var keys = ['q', 'collection', 'venue', 'year', 'mcat', 'sort', 'tags', 'abstract', 'both', 'any'];
+    if (keys.some(function (k) { return u.has(k); })) location.replace('explorer.html' + location.search + location.hash);
+  })();
+</script>
 <link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="portal.css">
 </head>
-<body>
-<header>
-  <h1>AI safety 論文エクスプローラ</h1>
-  <p class="lead">トップ会議のAI safety関連論文、MATS公式の研究リスト、古典・重要論文と入門資料を、キーワード・タグ・会場・年で絞り込み、元のページへのリンクから読みに行けます。初めての方は <a href="?collection=classic&amp;sort=year-asc">古典・重要論文</a> と <a href="?collection=intro">入門資料</a> からどうぞ。 用語の解説と、各用語が論文に出てくる頻度の推移は <a href="trends.html">用語集と出現頻度</a> にあります。</p>
+<body data-page="home">
+<header class="hero">
+  <h1>AI safety ポータル</h1>
+  <p class="lead">AI safety（AIの安全性・アライメント）を学び、研究に参加するための入り口です。論文、用語、入門資料、フェローシップの募集情報を集め、毎週自動で更新しています。</p>
 </header>
 
 <main>
-  <section class="controls" aria-label="検索と絞り込み">
-    <input id="q" type="search" placeholder="タイトル・著者・メモで検索（スペース区切りでAND）" autocomplete="off">
-    <div class="row">
-      <label>一覧
-        <select id="collection"><option value="">すべて</option></select>
-      </label>
-      <label>会場
-        <select id="venue"><option value="">すべて</option></select>
-      </label>
-      <label>年
-        <select id="year"><option value="">すべて</option></select>
-      </label>
-      <label>MATS分類
-        <select id="mcat"><option value="">すべて</option></select>
-      </label>
-      <label>並べ替え
-        <select id="sort">
-          <option value="year-desc">年（新しい順）</option>
-          <option value="year-asc">年（古い順）</option>
-          <option value="title">タイトル</option>
-          <option value="venue">会場</option>
-        </select>
-      </label>
-    </div>
-    <div class="row checks">
-      <label><input type="checkbox" id="abstractOnly"> 要旨を確認した論文だけ</label>
-      <label><input type="checkbox" id="bothOnly"> 会議とMATSの両方に載る論文だけ</label>
-      <label><input type="checkbox" id="tagAny"> タグを「どれか」で絞る（既定は「すべて」）</label>
-    </div>
-    <div id="tags" class="tags" aria-label="タグ"></div>
-    <div class="row summary">
-      <span id="count"></span>
-      <button id="reset" type="button">条件をクリア</button>
-      <button id="download" type="button">この結果をCSVで保存</button>
-      <button id="copylink" type="button">この条件のリンクをコピー</button>
-    </div>
+  <section class="cards" aria-label="セクション">
+    <a class="card" href="explorer.html">
+      <h2>AI safety 論文エクスプローラ</h2>
+      <p>トップ会議・MATS の研究リスト・arXiv の新着論文を、キーワード・タグ・会場・年で絞り込めます。</p>
+      <p class="stat" id="stat-explorer">&nbsp;</p>
+    </a>
+    <a class="card" href="trends.html">
+      <h2>用語集</h2>
+      <p>jailbreak・sandbagging・reward hacking などの用語の日本語解説と、arXiv の論文での四半期ごとの出現頻度。</p>
+      <p class="stat" id="stat-glossary">&nbsp;</p>
+    </a>
+    <a class="card" href="explorer.html?collection=classic&amp;sort=year-asc">
+      <h2>古典・重要論文</h2>
+      <p>分野の基準になっている論文の手選びの一覧。「なぜ重要か」の一言メモ付き。被引用数を毎週更新します。</p>
+      <p class="stat" id="stat-classic">&nbsp;</p>
+    </a>
+    <a class="card" href="resources.html">
+      <h2>入門資料</h2>
+      <p>初めての人向けのコース・教科書・読書リスト。研究会のおすすめと、AISafety.com の一覧をまとめています。</p>
+      <p class="stat" id="stat-intro">&nbsp;</p>
+    </a>
+    <a class="card" href="fellowships.html">
+      <h2>フェローシッププログラム</h2>
+      <p>MATS・SPAR・Anthropic Fellows などの研究フェローシップやブートキャンプの募集状況と締切。</p>
+      <p class="stat" id="stat-fellowships">&nbsp;</p>
+    </a>
   </section>
 
-  <ol id="results" class="results"></ol>
-  <button id="more" type="button" class="more" hidden>さらに表示</button>
+  <div class="twocol">
+    <section aria-labelledby="h-deadline">
+      <h2 id="h-deadline">締切が近い募集中のプログラム</h2>
+      <ol id="deadlines" class="mini"></ol>
+      <p class="more-link"><a href="fellowships.html">すべてのプログラムを見る →</a></p>
+    </section>
+    <section aria-labelledby="h-new">
+      <h2 id="h-new">arXiv の新着</h2>
+      <ol id="newpapers" class="mini"></ol>
+      <p class="more-link"><a href="explorer.html?collection=arxiv">新着をすべて見る →</a></p>
+    </section>
+  </div>
+
+  <section aria-labelledby="h-classic">
+    <h2 id="h-classic">よく引用されている古典・重要論文</h2>
+    <ol id="topclassics" class="mini"></ol>
+  </section>
 </main>
 
 <footer>
-  <p><strong>データについて</strong>：会議の一覧は、NeurIPS 2025・ICLR 2026・ICML 2026・NeurIPS 2026・EMNLP/ACL/NAACL/EACL・FAccT・AIES の公式ページを、テーマ別のキーワードで当たって集めたもので、すべての論文ではありません。多元性・価値の偏り・評価バイアス・マルチエージェントを優先して探したため、jailbreak・unlearning・解釈可能性などは薄くなっています。「タイトルのみ」の論文のメモは題名からの推測です。MATSの一覧は matsprogram.org/research の掲載分で、MATS分類とタグは題名からの推定です。古典・重要論文と入門資料は、研究会の表の15本に重要論文とNeel Nandaなどの入門資料を加えた手選びの一覧で、すべてのリンクを元のページで確かめています。各メモの「なぜ重要か」は編集者の要約です。</p>
-  <p>論文の追加や誤りの指摘は、リポジトリの <code>data/papers.csv</code> へのプルリクエストか issue で受け付けています（README参照）。</p>
+  <p><strong>更新の仕組み</strong>：GitHub Actions が毎週月曜の朝（日本時間）に <code>scripts/collect.py</code> を実行し、arXiv の新着、フェローシップ、入門資料、古典・重要論文の被引用数とリンクを集め直します。用語の出現頻度は毎月数え直します。<span id="updated"></span></p>
+  <p><strong>出どころ</strong>：arXiv API（メタデータは CC0）、フェローシップと入門コースの一覧は <a href="https://aisafety.com/">AISafety.com</a> のデータ（CC BY 4.0）、被引用数は Semantic Scholar。古典・重要論文と研究会のおすすめは手選びです。各プログラムの締切や条件は、応募の前に必ず公式ページで確かめてください。</p>
+  <p><a href="https://github.com/Taiyou/ai-safety-paper-explorer">GitHub リポジトリ</a>（論文の追加や誤りの指摘は issue かプルリクエストで）</p>
 </footer>
 
-<script src="app.js"></script>
+<script src="portal.js"></script>
+<script src="analytics.js"></script>
 </body>
 </html>

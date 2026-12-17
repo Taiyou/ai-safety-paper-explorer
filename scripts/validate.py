@@ -1,5 +1,5 @@
-"""data/papers.csv を確かめる（PRのたびにGitHub Actionsで実行）。
-使い方: python3 scripts/validate.py
+"""data/papers.csv（と自動収集の data/arxiv_recent.csv）を確かめる（PRのたびにGitHub Actionsで実行）。
+使い方: python3 scripts/validate.py [CSVのパス ...]   # 省略時は data/papers.csv
 エラーがあれば終了コード1。警告は表示だけ。"""
 import csv, json, re, sys, unicodedata
 from pathlib import Path
@@ -13,9 +13,20 @@ def norm(t):
     return re.sub(r'[^a-z0-9]+', '', unicodedata.normalize('NFKC', t).lower())
 
 def main():
+    paths = [Path(p) for p in sys.argv[1:]] or [ROOT/'data/papers.csv']
+    failed = False
+    for path in paths:
+        print(f'== {path}')
+        if not path.exists() and path.name != 'papers.csv':
+            print('（まだありません。飛ばします）')
+            continue
+        failed |= check(path)
+    sys.exit(1 if failed else 0)
+
+def check(path):
     labels = json.loads((ROOT/'data/labels.json').read_text(encoding='utf-8'))
     errors, warns = [], []
-    with open(ROOT/'data/papers.csv', newline='', encoding='utf-8-sig') as f:
+    with open(path, newline='', encoding='utf-8-sig') as f:
         reader = csv.DictReader(f)
         if reader.fieldnames != COLS:
             errors.append(f'列が違います: {reader.fieldnames}\n  期待: {COLS}')
@@ -48,7 +59,7 @@ def main():
     for w in warns: print('警告:', w)
     for e in errors: print('エラー:', e)
     print(f'{len(rows)} 件を確認。エラー {len(errors)} 件、警告 {len(warns)} 件。')
-    sys.exit(1 if errors else 0)
+    return bool(errors)
 
 if __name__ == '__main__':
     main()

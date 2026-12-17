@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI safety フェローシップ・研修プログラム（募集状況と締切）</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="portal.css">
+</head>
+<body data-page="fellowships">
+<header>
+  <p class="crumb"><a href="./">← AI safety ポータル</a></p>
+  <h1>フェローシップ・研修プログラム</h1>
+  <p class="lead">AI safety の研究フェローシップ、ブートキャンプ、コースなどの募集状況です。毎週自動で集め直しています。既定では募集中と募集前のものを、締切の近い順に表示します。</p>
+</header>
+<main>
+  <section class="filters" aria-label="絞り込み">
+    <input id="q" type="search" placeholder="名前・説明・場所で検索（英語）" autocomplete="off">
+    <div class="row">
+      <label>状態
+        <select id="status">
+          <option value="active">募集中と募集前</option>
+          <option value="open">募集中だけ</option>
+          <option value="upcoming">募集前だけ</option>
+          <option value="closed">締切済（これから始まるもの）</option>
+          <option value="">すべて</option>
+        </select>
+      </label>
+      <label>種類 <select id="type"><option value="">すべて</option></select></label>
+      <label>分野 <select id="focus"><option value="">すべて</option></select></label>
+      <label>形態 <select id="mode"><option value="">すべて</option></select></label>
+      <label>給付 <select id="stipend"><option value="">すべて</option></select></label>
+    </div>
+    <div class="row summary"><span id="count"></span></div>
+  </section>
+  <ol id="list" class="items"></ol>
+</main>
+<footer>
+  <p id="source">出どころ：AISafety.com のデータ（CC BY 4.0）。</p>
+  <p>ここにないプログラムは <a href="https://aisafety.com/training">AISafety.com の一覧</a>（過去のものを含む）にもあります。</p>
+</footer>
+<script src="portal.js"></script>
+<script src="analytics.js"></script>
+</body>
+</html>

@@ -1,0 +1,45 @@
+/* ポータル（index / fellowships / resources）の見た目。style.css の変数を使う。 */
+.hero { padding-top: 32px; }
+.hero h1 { font-size: 26px; }
+.crumb { margin: 0 0 6px; font-size: 13px; }
+.crumb a, footer a, .more-link a, .mini a, .item h3 a { color: var(--accent); }
+main h2 { font-size: 17px; margin: 28px 0 8px; }
+
+.cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 12px; margin-top: 8px; }
+.card { display: block; background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 14px 16px;
+  color: var(--fg); text-decoration: none; transition: border-color .15s, transform .15s; }
+.card:hover, .card:focus-visible { border-color: var(--accent); transform: translateY(-1px); }
+.card h2 { font-size: 16px; margin: 0 0 6px; color: var(--accent); }
+.card p { margin: 0 0 6px; font-size: 13.5px; }
+.card .stat { color: var(--muted); font-size: 12.5px; margin: 8px 0 0; }
+
+.twocol { display: grid; grid-template-columns: 1fr 1fr; gap: 0 24px; }
+@media (max-width: 720px) { .twocol { grid-template-columns: 1fr; } }
+.mini { list-style: none; padding: 0; margin: 0; }
+.mini li { border-bottom: 1px solid var(--line); padding: 7px 0; font-size: 13.5px; }
+.mini .sub { display: block; color: var(--muted); font-size: 12px; }
+.more-link { font-size: 13px; margin: 6px 0 0; }
+.empty { color: var(--muted); font-size: 13px; }
+
+.badge { display: inline-block; border: 1px solid var(--line); border-radius: 4px; padding: 0 6px; font-size: 11.5px; margin-right: 4px; color: var(--muted); }
+.badge.open { border-color: #2e7d4f; color: #2e7d4f; }
+.badge.upcoming { border-color: #b26a00; color: #b26a00; }
+.badge.soon { background: #b3261e; border-color: #b3261e; color: #fff; }
+@media (prefers-color-scheme: dark) {
+  .badge.open { border-color: #6fcf97; color: #6fcf97; }
+  .badge.upcoming { border-color: #f2b45a; color: #f2b45a; }
+}
+
+.items { list-style: none; padding: 0; margin: 12px 0; }
+.item { background: var(--card); border: 1px solid var(--line); border-radius: 8px; padding: 10px 14px; margin-bottom: 8px; }
+.item h3 { font-size: 15px; margin: 0 0 3px; line-height: 1.45; }
+.item h3 a { text-decoration: none; }
+.item h3 a:hover { text-decoration: underline; }
+.item .meta { font-size: 12.5px; color: var(--muted); }
+.item .desc { font-size: 13px; margin: 5px 0 0; }
+.item .featured { color: var(--accent); font-size: 12px; font-weight: 600; }
+.filters { position: sticky; top: 0; background: var(--bg); padding: 10px 0; border-bottom: 1px solid var(--line); z-index: 1; }
+.filters input[type=search] { width: 100%; font-size: 15px; padding: 8px 12px; border: 1px solid var(--line); border-radius: 8px; background: var(--card); color: var(--fg); }
+.note-box { font-size: 12.5px; color: var(--muted); background: var(--card); border: 1px solid var(--line); border-radius: 8px; padding: 8px 12px; margin: 12px 0; }
+footer p { margin: 8px 0; }
+.lead a { color: var(--accent); }

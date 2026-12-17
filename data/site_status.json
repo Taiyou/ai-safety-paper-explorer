@@ -1,0 +1,37 @@
+{
+ "generated_on": "2026-12-17",
+ "explorer": {
+  "curated": 1353,
+  "by_collection": {
+   "classic": 32,
+   "intro": 5,
+   "conference": 1066,
+   "mats": 250
+  },
+  "arxiv_recent": 422,
+  "arxiv_window_days": 30,
+  "arxiv_updated": "2026-12-17"
+ },
+ "glossary": {
+  "terms": 28,
+  "trends_updated": "2026-12-17"
+ },
+ "classic": {
+  "count": 32,
+  "citations_updated": null,
+  "links": null,
+  "links_checked": null
+ },
+ "intro": {
+  "curated": 5,
+  "courses": 0,
+  "updated": null
+ },
+ "fellowships": {
+  "count": 0,
+  "open": 0,
+  "upcoming": 0,
+  "updated": null
+ },
+ "errors": []
+}

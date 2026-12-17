@@ -100,7 +100,7 @@
         <div class="ja">${esc(g.ja)}</div><p>${esc(g.description)}</p>
         <div class="pat">検索したフレーズ: ${g.patterns.map(esc).join(' / ')}（${QS[0]}以降 計 ${tot.toLocaleString()} 本）</div>
         <div class="acts"><button class="linklike" data-id="${g.id}" type="button">${sel.includes(g.id) ? 'グラフから外す' : 'グラフに追加'}</button>
-        ${g.explorer_tag ? `<a href="./?tags=${encodeURIComponent(g.explorer_tag)}">エクスプローラで論文を見る</a>` : ''}
+        ${g.explorer_tag ? `<a href="explorer.html?tags=${encodeURIComponent(g.explorer_tag)}">エクスプローラで論文を見る</a>` : ''}
         <a href="https://arxiv.org/search/?query=${encodeURIComponent('"' + g.patterns[0] + '"')}&searchtype=all&order=-announced_date_first" rel="noopener">arXivで探す</a></div></article>`;
     }).join('');
   }

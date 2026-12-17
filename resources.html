@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI safety 入門資料（コース・教科書・読書リスト）</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="portal.css">
+</head>
+<body data-page="resources">
+<header>
+  <p class="crumb"><a href="./">← AI safety ポータル</a></p>
+  <h1>入門資料</h1>
+  <p class="lead">AI safety をこれから学ぶ人向けの資料です。まず研究会のおすすめ、その下に AISafety.com がまとめているコース・教科書・読書リストを載せています（毎週自動で更新）。用語は <a href="trends.html">用語集</a>、基本の論文は <a href="explorer.html?collection=classic&amp;sort=year-asc">古典・重要論文</a> もどうぞ。</p>
+</header>
+<main>
+  <section aria-labelledby="h-picks">
+    <h2 id="h-picks">研究会のおすすめ</h2>
+    <ol id="picks" class="items"></ol>
+  </section>
+  <section aria-labelledby="h-courses">
+    <h2 id="h-courses">コース・教科書・読書リスト</h2>
+    <div class="filters">
+      <input id="q" type="search" placeholder="名前・説明・作成者で検索（英語）" autocomplete="off">
+      <div class="row">
+        <label>分野 <select id="category"><option value="">すべて</option></select></label>
+        <label>種類 <select id="ctype"><option value="">すべて</option></select></label>
+        <span id="count"></span>
+      </div>
+    </div>
+    <ol id="list" class="items"></ol>
+  </section>
+</main>
+<footer>
+  <p id="source">出どころ：AISafety.com のデータ（CC BY 4.0）。</p>
+</footer>
+<script src="portal.js"></script>
+<script src="analytics.js"></script>
+</body>
+</html>

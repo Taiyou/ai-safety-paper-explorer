@@ -3,7 +3,8 @@
     "conference": "トップ会議のAI safety関連論文",
     "mats": "MATS公式の研究リスト",
     "classic": "古典・重要論文",
-    "intro": "入門資料（Neel Nandaなど）"
+    "intro": "入門資料（Neel Nandaなど）",
+    "arxiv": "arXiv新着（直近30日・自動収集）"
   },
   "tags": {
     "EVAL": "評価・ベンチマーク",

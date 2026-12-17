@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI safety 論文エクスプローラ</title>
+<meta name="claude:search" content="AI safety関連の論文をキーワード・タグ・会場・年で絞り込み、元の論文ページへのリンクを開ける検索ページ。トップ会議の論文、MATSの研究リスト、古典・重要論文と入門資料を並べて見られる。論文データベース、文献リスト、論文ブラウザ。">
+<link rel="stylesheet" href="style.css">
+<style>.crumb{margin:0 0 6px;font-size:13px}.crumb a{color:var(--accent)}</style>
+</head>
+<body>
+<header>
+  <p class="crumb"><a href="./">← AI safety ポータル</a></p>
+  <h1>AI safety 論文エクスプローラ</h1>
+  <p class="lead">トップ会議のAI safety関連論文、MATS公式の研究リスト、古典・重要論文と入門資料を、キーワード・タグ・会場・年で絞り込み、元のページへのリンクから読みに行けます。初めての方は <a href="?collection=classic&amp;sort=year-asc">古典・重要論文</a> と <a href="resources.html">入門資料</a> からどうぞ。最近の論文は <a href="?collection=arxiv">arXiv新着</a>（直近30日、毎週自動で収集）で見られます。 用語の解説と、各用語が論文に出てくる頻度の推移は <a href="trends.html">用語集と出現頻度</a> にあります。</p>
+</header>
+
+<main>
+  <section class="controls" aria-label="検索と絞り込み">
+    <input id="q" type="search" placeholder="タイトル・著者・メモで検索（スペース区切りでAND）" autocomplete="off">
+    <div class="row">
+      <label>一覧
+        <select id="collection"><option value="">すべて</option></select>
+      </label>
+      <label>会場
+        <select id="venue"><option value="">すべて</option></select>
+      </label>
+      <label>年
+        <select id="year"><option value="">すべて</option></select>
+      </label>
+      <label>MATS分類
+        <select id="mcat"><option value="">すべて</option></select>
+      </label>
+      <label>並べ替え
+        <select id="sort">
+          <option value="year-desc">年（新しい順）</option>
+          <option value="year-asc">年（古い順）</option>
+          <option value="title">タイトル</option>
+          <option value="venue">会場</option>
+        </select>
+      </label>
+    </div>
+    <div class="row checks">
+      <label><input type="checkbox" id="abstractOnly"> 要旨を確認した論文だけ</label>
+      <label><input type="checkbox" id="bothOnly"> 会議とMATSの両方に載る論文だけ</label>
+      <label><input type="checkbox" id="tagAny"> タグを「どれか」で絞る（既定は「すべて」）</label>
+    </div>
+    <div id="tags" class="tags" aria-label="タグ"></div>
+    <div class="row summary">
+      <span id="count"></span>
+      <button id="reset" type="button">条件をクリア</button>
+      <button id="download" type="button">この結果をCSVで保存</button>
+      <button id="copylink" type="button">この条件のリンクをコピー</button>
+    </div>
+  </section>
+
+  <ol id="results" class="results"></ol>
+  <button id="more" type="button" class="more" hidden>さらに表示</button>
+</main>
+
+<footer>
+  <p><strong>データについて</strong>：会議の一覧は、NeurIPS 2025・ICLR 2026・ICML 2026・NeurIPS 2026・EMNLP/ACL/NAACL/EACL・FAccT・AIES の公式ページを、テーマ別のキーワードで当たって集めたもので、すべての論文ではありません。多元性・価値の偏り・評価バイアス・マルチエージェントを優先して探したため、jailbreak・unlearning・解釈可能性などは薄くなっています。「タイトルのみ」の論文のメモは題名からの推測です。MATSの一覧は matsprogram.org/research の掲載分で、MATS分類とタグは題名からの推定です。古典・重要論文と入門資料は、研究会の表の15本に重要論文とNeel Nandaなどの入門資料を加えた手選びの一覧で、すべてのリンクを元のページで確かめています。各メモの「なぜ重要か」は編集者の要約です。arXiv新着は、arXiv（cs.AI・cs.CL・cs.LG・cs.CR・cs.CY）の直近30日の論文のうち、題名か要旨に用語集の語句（jailbreak・reward hacking など）や「AI safety」を含むものを毎週自動で集めたもので、内容は確かめていません（メモは一致した語と要旨の冒頭）。</p>
+  <p>論文の追加や誤りの指摘は、リポジトリの <code>data/papers.csv</code> へのプルリクエストか issue で受け付けています（README参照）。</p>
+</footer>
+
+<script src="app.js"></script>
+<script src="analytics.js"></script>
+</body>
+</html>
