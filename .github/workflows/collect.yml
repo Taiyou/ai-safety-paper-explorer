@@ -1,0 +1,69 @@
+# ポータルのデータを定期的に集め直す（scripts/collect.py）。
+# - 毎週月曜 00:00 UTC（日本時間 09:00）：arXiv新着・フェローシップ・入門資料・被引用数・リンク確認
+# - 毎月最初の月曜：用語の出現頻度（scripts/term_trends.py、15分ほど）も数え直す
+# - 手動実行（Actions タブの Run workflow）・収集スクリプトを変えて main に入れたとき
+# 結果は main に直接コミットされ、GitHub Pages に反映されます。
+# PR では収集だけ試し、コミットはしません（結果は PR の Checks の注記で見られます）。
+name: collect-data
+on:
+  schedule:
+    - cron: '0 0 * * 1'
+  workflow_dispatch:
+    inputs:
+      trends:
+        description: '用語の出現頻度も数え直す（15分ほどかかります）'
+        type: boolean
+        default: false
+  push:
+    branches: [main]
+    paths: ['scripts/collect.py', '.github/workflows/collect.yml']
+  pull_request:
+    paths: ['scripts/collect.py', 'tests/**', '.github/workflows/collect.yml']
+concurrency:
+  group: collect-data-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - name: テスト
+        run: python3 -m unittest discover tests
+      - name: 集める
+        id: collect
+        continue-on-error: true
+        run: python3 scripts/collect.py all
+      - name: 用語の出現頻度を数え直す（毎月・手動のとき）
+        id: trends
+        continue-on-error: true
+        if: github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.trends)
+        run: |
+          if [ "${{ github.event_name }}" = "schedule" ] && [ "$(date -u +%-d)" -gt 7 ]; then
+            echo "今週は数え直しません（毎月最初の月曜だけ）"
+            exit 0
+          fi
+          python3 scripts/term_trends.py
+          python3 scripts/collect.py status
+      - name: データを確かめる
+        run: python3 scripts/validate.py data/papers.csv data/arxiv_recent.csv
+      - name: コミットする
+        if: github.event_name != 'pull_request'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/
+          if git diff --cached --quiet; then echo "変更なし"; exit 0; fi
+          git commit -m "データを自動更新（$(date -u +%Y-%m-%d)）"
+          git pull --rebase origin main
+          git push origin HEAD:main
+      - name: 失敗した収集があれば知らせる
+        if: steps.collect.outcome == 'failure' || steps.trends.outcome == 'failure'
+        run: |
+          echo "::error::一部の収集に失敗しました（前のデータを残しています）。上の「集める」の出力を確かめてください。"
+          exit 1

@@ -152,7 +152,7 @@
     update();
   }
 
-  const BADGES = { conference: '会議', mats: 'MATS', classic: '古典', intro: '入門' };
+  const BADGES = { conference: '会議', mats: 'MATS', classic: '古典', intro: '入門', arxiv: 'arXiv新着' };
 
   function card(p) {
     const li = el('li', 'paper');
@@ -215,9 +215,16 @@
   async function load() {
     const inlineCsv = document.getElementById('papers-csv');
     const inlineLabels = document.getElementById('labels-json');
+    const inlineRecent = document.getElementById('recent-csv');
     const csvText = inlineCsv ? inlineCsv.textContent : await (await fetch('data/papers.csv')).text();
     LABELS = inlineLabels ? JSON.parse(inlineLabels.textContent) : await (await fetch('data/labels.json')).json();
-    ALL = prepare(parseCSV(csvText), LABELS);
+    // arXiv新着（scripts/collect.py が自動で作る）。無くても動く。
+    let recentText = '';
+    if (inlineRecent) recentText = inlineRecent.textContent;
+    else if (!inlineCsv) {
+      try { const r = await fetch('data/arxiv_recent.csv'); if (r.ok) recentText = await r.text(); } catch (e) { /* 無視 */ }
+    }
+    ALL = prepare(parseCSV(csvText).concat(recentText.trim() ? parseCSV(recentText) : []), LABELS);
 
     const uniq = f => Array.from(new Set(ALL.map(f).filter(Boolean)));
     fillSelect($('collection'), uniq(p => p.collection), v => (LABELS.collections || {})[v] || v);

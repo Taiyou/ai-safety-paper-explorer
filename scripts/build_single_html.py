@@ -4,7 +4,7 @@ import sys
 from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 out = Path(sys.argv[1] if len(sys.argv) > 1 else ROOT/'dist/explorer.html')
-html = (ROOT/'index.html').read_text(encoding='utf-8')
+html = (ROOT/'explorer.html').read_text(encoding='utf-8')
 css = (ROOT/'style.css').read_text(encoding='utf-8')
 js = (ROOT/'app.js').read_text(encoding='utf-8')
 csv_text = (ROOT/'data/papers.csv').read_text(encoding='utf-8')
