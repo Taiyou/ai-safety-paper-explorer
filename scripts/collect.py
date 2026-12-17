@@ -24,7 +24,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data"
-UA = "ai-safety-paper-explorer-collector/1.0 (+https://github.com/Taiyou/ai-safety-paper-explorer)"
+UA = "aisafety-portal-collector/1.0 (+https://github.com/Taiyou/aisafety-portal)"
 COLS = ['id', 'title', 'authors', 'year', 'venue', 'venue_detail', 'track', 'collection', 'tags', 'mats_category',
         'url', 'note', 'evidence', 'also_listed', 'added_by', 'added_on']
 TODAY = dt.date.today()

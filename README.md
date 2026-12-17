@@ -1,6 +1,6 @@
 # AI safety ポータル（論文エクスプローラ）
 
-https://taiyou.github.io/ai-safety-paper-explorer/ は、AI safety を学び、研究に参加するための入り口です。トップページから次の5つに進めます。
+https://taiyou.github.io/aisafety-portal/ は、AI safety を学び、研究に参加するための入り口です。トップページから次の5つに進めます。
 
 | ページ | 中身 | 更新 |
 |---|---|---|
@@ -59,7 +59,7 @@ GitHub Pages には閲覧数を数える機能がありません。[GoatCounter]
 リンクは元データにあるURLだけを使っています。題名から推測したリンクは作っていません（「〜で探す」は検索ページへのリンクです）。
 
 ## 用語集と出現頻度（`trends.html`）
-jailbreak・sandbagging・reward hacking・scheming など AI safety の用語28語を日本語で解説し、各用語が arXiv の論文に出てくる頻度を四半期ごとに表とグラフで示すページです：https://taiyou.github.io/ai-safety-paper-explorer/trends.html
+jailbreak・sandbagging・reward hacking・scheming など AI safety の用語28語を日本語で解説し、各用語が arXiv の論文に出てくる頻度を四半期ごとに表とグラフで示すページです：https://taiyou.github.io/aisafety-portal/trends.html
 
 - **数え方**：arXiv API で、カテゴリ cs.AI・cs.CL・cs.LG・cs.CR・cs.CY の論文のうち、タイトルまたは要旨に用語のフレーズ（表記揺れを含む）を含むものを、初版の投稿日の四半期で数えます（2020年第1四半期から）。「1万本あたり」の分母は同じカテゴリの四半期ごとの総投稿数で、分野全体の論文の増加を補正した値です。
 - **注意**：フレーズの一致だけなので、別の意味での使用も数えます（situational awareness は自動運転、sparse autoencoder は解釈可能性以外、AI control は一般的な意味でも使われます）。本文だけに出る用語は数えません。最新の四半期は集計日までの途中の値です。
@@ -127,7 +127,7 @@ python3 -m http.server 8000
 4. プルリクエストを送ります。GitHub Actions が同じ確認を実行します。
 
 ## 公開
-GitHub Pages（main ブランチの / (root)）で公開しています：https://taiyou.github.io/ai-safety-paper-explorer/
+GitHub Pages（main ブランチの / (root)）で公開しています：https://taiyou.github.io/aisafety-portal/
 
 ## ライセンス
 CC0 1.0（LICENSE参照）。題名・著者・リンクなど書誌情報を集めたもので、論文本文は含みません。MATS一覧のメモはMATSサイトの要約の冒頭で、各論文の内容の権利はそれぞれの著者にあります。
