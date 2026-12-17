@@ -46,9 +46,12 @@ class CollectTest(unittest.TestCase):
         self.data = Path(self.tmp.name)
         self.patch = mock.patch.object(collect, "DATA", self.data)
         self.patch.start()
+        self.env = mock.patch.dict("os.environ", {"GITHUB_ACTIONS": ""})  # テストの出力を Actions の注記にしない
+        self.env.start()
 
     def tearDown(self):
         self.patch.stop()
+        self.env.stop()
         self.tmp.cleanup()
 
     def test_fellowships(self):
