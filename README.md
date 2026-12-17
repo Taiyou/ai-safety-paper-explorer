@@ -23,6 +23,15 @@
 
 リンクは元データにあるURLだけを使っています。題名から推測したリンクは作っていません（「〜で探す」は検索ページへのリンクです）。
 
+## 用語集と出現頻度（`trends.html`）
+jailbreak・sandbagging・reward hacking・scheming など AI safety の用語28語を日本語で解説し、各用語が arXiv の論文に出てくる頻度を四半期ごとに表とグラフで示すページです：https://taiyou.github.io/ai-safety-paper-explorer/trends.html
+
+- **数え方**：arXiv API で、カテゴリ cs.AI・cs.CL・cs.LG・cs.CR・cs.CY の論文のうち、タイトルまたは要旨に用語のフレーズ（表記揺れを含む）を含むものを、初版の投稿日の四半期で数えます（2020年第1四半期から）。「1万本あたり」の分母は同じカテゴリの四半期ごとの総投稿数で、分野全体の論文の増加を補正した値です。
+- **注意**：フレーズの一致だけなので、別の意味での使用も数えます（situational awareness は自動運転、sparse autoencoder は解釈可能性以外、AI control は一般的な意味でも使われます）。本文だけに出る用語は数えません。最新の四半期は集計日までの途中の値です。
+- **用語を追加・修正する**：`data/glossary.json` に1項目足します（`id`・`term`・`ja`・`category`・`patterns`（検索するフレーズの配列）・`description`・`explorer_tag`（エクスプローラのタグ、なければ空））。
+- **数え直す**：`python3 scripts/term_trends.py`（標準ライブラリのみ。arXiv API の規約に合わせて3秒間隔で問い合わせるので10〜15分ほどかかります）。`data/term_trends.csv` と `data/term_trends_meta.json` が作り直されます。
+- `figures/term_trends_*.png` は README・スライド用の静的なグラフです（`python3 scripts/plot_term_trends.py`、matplotlib が必要）。
+
 ## ファイル
 ```
 index.html            画面
@@ -32,6 +41,11 @@ data/papers.csv       論文データ（これだけ編集すれば反映され�
 data/labels.json      タグ・分類の日本語名
 scripts/validate.py   papers.csv の確認（PRで自動実行）
 scripts/build_single_html.py  データ込みの1ファイル版を作る（オフライン・プレビュー用）
+trends.html / trends.js / trends.css  用語集と出現頻度のページ
+data/glossary.json    用語集（解説・検索フレーズ）
+data/term_trends.csv  用語×四半期の出現本数と1万本あたりの値
+scripts/term_trends.py        arXiv から数え直す
+scripts/plot_term_trends.py   静的なグラフ（PNG）を作る
 ```
 
 ## 手元で開く

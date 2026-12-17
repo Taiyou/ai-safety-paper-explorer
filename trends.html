@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI safety 用語集と論文での出現頻度</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="trends.css">
+</head>
+<body>
+<header>
+  <p class="crumb"><a href="./">← AI safety 論文エクスプローラ</a></p>
+  <h1>AI safety 用語集と論文での出現頻度（四半期ごと）</h1>
+  <p class="lead">jailbreak・sandbagging・reward hacking などの用語が、arXiv の論文のタイトルまたは要旨にどれだけ現れているかを四半期ごとに数えました。用語をクリックするとグラフに加わり、「論文を見る」からエクスプローラの該当タグに移れます。</p>
+</header>
+
+<main>
+  <section aria-label="グラフ">
+    <div class="row">
+      <label>表示
+        <select id="metric">
+          <option value="per_10k">1万本あたりの本数（分野全体の増加を補正）</option>
+          <option value="papers">論文の本数</option>
+        </select>
+      </label>
+      <label>分類
+        <select id="cat"><option value="">すべて</option></select>
+      </label>
+      <button id="clear" type="button">選択を解除</button>
+    </div>
+    <div id="chart" class="chart" role="img" aria-label="選んだ用語の四半期ごとの出現頻度の折れ線グラフ"></div>
+    <div id="legend" class="legend"></div>
+  </section>
+
+  <section aria-label="四半期ごとの表">
+    <h2>四半期ごとの表</h2>
+    <p class="hint">セルの色は各用語の中での相対的な多さ。2列目の「直近4期 / 前年同期」は、直近4四半期の合計を1年前の4四半期と比べた倍率です（集計途中の期は除く。※の付いた期は集計日までの途中の値）。表は最新の期が見える位置で開きます。</p>
+    <div class="tablewrap"><table id="table"></table></div>
+    <p><button id="csv" type="button">この表をCSVで保存</button></p>
+  </section>
+
+  <section aria-label="用語集">
+    <h2>用語集</h2>
+    <div id="glossary" class="glossary"></div>
+  </section>
+</main>
+
+<footer>
+  <p><strong>数え方</strong>：<span id="meta"></span> arXiv API でカテゴリ cs.AI・cs.CL・cs.LG・cs.CR・cs.CY の論文のうち、タイトルまたは要旨に用語のフレーズ（表記揺れを含む、<code>data/glossary.json</code> の <code>patterns</code>）を含むものを、初版の投稿日の四半期で数えました。1万本あたりの値の分母は同じカテゴリの四半期ごとの総投稿数です。</p>
+  <p><strong>注意</strong>：フレーズの一致だけで数えているので、意味の違う使い方も含みます（例：situational awareness は自動運転の文脈、sparse autoencoder は解釈可能性以外の用途、AI control は一般的な意味でも使われます）。本文にしか出ない用語は数えていません。最新の四半期は途中までの値です。</p>
+  <p>更新：<code>python3 scripts/term_trends.py</code> を実行すると <code>data/term_trends.csv</code> が作り直されます（README参照）。</p>
+</footer>
+
+<script src="trends.js"></script>
+</body>
+</html>

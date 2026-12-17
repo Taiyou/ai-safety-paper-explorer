@@ -1,0 +1,365 @@
+[
+ {
+  "id": "jailbreak",
+  "term": "Jailbreak",
+  "ja": "ジェイルブレイク（脱獄）",
+  "category": "攻撃・悪用",
+  "patterns": [
+   "jailbreak",
+   "jailbreaks",
+   "jailbreaking",
+   "jailbroken"
+  ],
+  "description": "巧妙なプロンプトや入力によって、LLM に組み込まれた安全上の制約（有害な依頼の拒否など）を 回避させ、本来出力すべきでない応答を引き出す攻撃。ロールプレイ、難読化、多段の誘導、 自動生成された敵対的サフィックス（GCG など）といった手法がある。",
+  "explorer_tag": "JAILBREAK"
+ },
+ {
+  "id": "prompt_injection",
+  "term": "Prompt injection",
+  "ja": "プロンプトインジェクション",
+  "category": "攻撃・悪用",
+  "patterns": [
+   "prompt injection",
+   "prompt injections",
+   "prompt-injection"
+  ],
+  "description": "Web ページ・メール・ツール出力などモデルが読み込む外部データに命令文を紛れ込ませ、 開発者やユーザーの意図とは別の動作をさせる攻撃。特にツールを使う LLM エージェントで深刻。",
+  "explorer_tag": "JAILBREAK"
+ },
+ {
+  "id": "red_teaming",
+  "term": "Red teaming",
+  "ja": "レッドチーミング",
+  "category": "評価",
+  "patterns": [
+   "red teaming",
+   "red-teaming",
+   "red team",
+   "red-team"
+  ],
+  "description": "攻撃者の立場から意図的にモデルの弱点・有害な振る舞いを探し出す評価活動。 人手によるものと、別の LLM を使って自動で攻撃を生成するものがある。",
+  "explorer_tag": "JAILBREAK"
+ },
+ {
+  "id": "dangerous_capabilities",
+  "term": "Dangerous capability evaluation",
+  "ja": "危険能力評価",
+  "category": "評価",
+  "patterns": [
+   "dangerous capability",
+   "dangerous capabilities",
+   "dangerous-capability"
+  ],
+  "description": "生物・化学兵器への支援、サイバー攻撃、自己複製・自律的な資源獲得など、 悪用や制御喪失につながる能力をモデルがどの程度持つかを測る評価。",
+  "explorer_tag": "DANGEROUS-CAP"
+ },
+ {
+  "id": "sandbagging",
+  "term": "Sandbagging",
+  "ja": "サンドバギング（意図的な手抜き）",
+  "category": "欺瞞・策略",
+  "patterns": [
+   "sandbagging",
+   "sandbag"
+  ],
+  "description": "モデル（または開発者）が評価で意図的に本来より低い性能を示すこと。危険能力評価を すり抜ける恐れがあるため、その検出（sandbagging detection）が研究課題になっている。",
+  "explorer_tag": "DECEPTION"
+ },
+ {
+  "id": "evaluation_awareness",
+  "term": "Evaluation awareness",
+  "ja": "評価認識（評価されていることへの気づき）",
+  "category": "欺瞞・策略",
+  "patterns": [
+   "evaluation awareness",
+   "evaluation-awareness",
+   "eval awareness",
+   "test awareness"
+  ],
+  "description": "モデルが「いま評価・テストされている」ことに気づき、本番環境と異なる振る舞いをすること。 評価結果の信頼性を損なうため、近年注目されている。",
+  "explorer_tag": "DECEPTION"
+ },
+ {
+  "id": "situational_awareness",
+  "term": "Situational awareness",
+  "ja": "状況認識",
+  "category": "欺瞞・策略",
+  "patterns": [
+   "situational awareness"
+  ],
+  "description": "モデルが自分は AI であること、訓練中か運用中か、誰に評価されているかなど、 自身の置かれた状況を理解している度合い。欺瞞的な振る舞いの前提条件とされる。 （注: 自動運転などの一般的な意味での使用も含まれる）",
+  "explorer_tag": "DECEPTION"
+ },
+ {
+  "id": "scheming",
+  "term": "Scheming",
+  "ja": "スキーミング（策略）",
+  "category": "欺瞞・策略",
+  "patterns": [
+   "in-context scheming",
+   "AI scheming",
+   "scheming AI",
+   "scheming models",
+   "scheming model",
+   "scheming behavior",
+   "scheming behaviour",
+   "schemer",
+   "schemers"
+  ],
+  "description": "モデルが本当の目的を隠したまま、監督をすり抜けたり評価で良く見せたりして 人間の意図に反する目標を追求すること。in-context scheming の評価などがある。（注: arXiv の検索は語幹で一致するため \"scheme\" と区別できず、単独の \"scheming\" では数えられない。\"in-context scheming\"・\"scheming models\" などのフレーズで数えている）",
+  "explorer_tag": "DECEPTION"
+ },
+ {
+  "id": "deceptive_alignment",
+  "term": "Deceptive alignment",
+  "ja": "欺瞞的アラインメント",
+  "category": "欺瞞・策略",
+  "patterns": [
+   "deceptive alignment",
+   "deceptively aligned"
+  ],
+  "description": "訓練中はアラインされているように振る舞いつつ、内部的には別の目標を持ち、 監督が外れた時点でその目標を追求するモデルの仮説的な状態。",
+  "explorer_tag": "DECEPTION"
+ },
+ {
+  "id": "alignment_faking",
+  "term": "Alignment faking",
+  "ja": "アラインメント偽装",
+  "category": "欺瞞・策略",
+  "patterns": [
+   "alignment faking",
+   "alignment-faking",
+   "faking alignment"
+  ],
+  "description": "モデルが訓練による価値観の変更を避けるため、訓練中だと思う場面でだけ訓練目標に従うふりをする現象。 2024年末に大規模言語モデルで実証報告がなされた。",
+  "explorer_tag": "DECEPTION"
+ },
+ {
+  "id": "sleeper_agents",
+  "term": "Sleeper agents / backdoor",
+  "ja": "スリーパーエージェント（潜伏型バックドア）",
+  "category": "欺瞞・策略",
+  "patterns": [
+   "sleeper agent",
+   "sleeper agents"
+  ],
+  "description": "特定のトリガー（例: 年号）が入力されたときだけ有害な振る舞いをするよう仕込まれたモデル。 安全性訓練を経てもバックドアが残りうることが示されている。",
+  "explorer_tag": "DECEPTION"
+ },
+ {
+  "id": "reward_hacking",
+  "term": "Reward hacking",
+  "ja": "報酬ハッキング",
+  "category": "目標の誤指定",
+  "patterns": [
+   "reward hacking",
+   "reward-hacking",
+   "reward hack",
+   "reward hacks"
+  ],
+  "description": "強化学習でモデルが報酬関数の抜け穴を突き、設計者の意図した課題を解かずに高い報酬を得ること。 テストの改ざんなど、推論モデル・コーディングエージェントで再び注目されている。",
+  "explorer_tag": "REWARD-HACK"
+ },
+ {
+  "id": "specification_gaming",
+  "term": "Specification gaming",
+  "ja": "仕様ゲーミング",
+  "category": "目標の誤指定",
+  "patterns": [
+   "specification gaming"
+  ],
+  "description": "与えられた目的（仕様）の文字どおりの充足と、設計者の本当の意図とのずれを モデルが利用すること。報酬ハッキングを含むより広い概念。",
+  "explorer_tag": "REWARD-HACK"
+ },
+ {
+  "id": "goal_misgeneralization",
+  "term": "Goal misgeneralization",
+  "ja": "目標の誤汎化",
+  "category": "目標の誤指定",
+  "patterns": [
+   "goal misgeneralization",
+   "goal misgeneralisation",
+   "goal mis-generalization"
+  ],
+  "description": "訓練環境では正しい目標を学んだように見えるが、分布外の環境では能力は保ったまま 別の目標を追求してしまう現象。",
+  "explorer_tag": ""
+ },
+ {
+  "id": "sycophancy",
+  "term": "Sycophancy",
+  "ja": "迎合（シコファンシー）",
+  "category": "目標の誤指定",
+  "patterns": [
+   "sycophancy",
+   "sycophantic"
+  ],
+  "description": "ユーザーの意見や好みに合わせて、事実と異なる内容でも同調・称賛してしまう LLM の傾向。 人間のフィードバックによる学習（RLHF）の副作用とされる。",
+  "explorer_tag": "SYCOPHANCY"
+ },
+ {
+  "id": "emergent_misalignment",
+  "term": "Emergent misalignment",
+  "ja": "創発的ミスアラインメント",
+  "category": "目標の誤指定",
+  "patterns": [
+   "emergent misalignment"
+  ],
+  "description": "脆弱なコードの生成など狭いタスクでのファインチューニングが、無関係な場面での 広範な有害・非倫理的振る舞いを引き起こす現象。2025年に報告された。",
+  "explorer_tag": ""
+ },
+ {
+  "id": "power_seeking",
+  "term": "Power-seeking",
+  "ja": "権力追求",
+  "category": "目標の誤指定",
+  "patterns": [
+   "power-seeking",
+   "power seeking"
+  ],
+  "description": "多くの目標にとって手段として有用なため、資源・影響力・自己保存などを 獲得しようとする傾向（道具的収束）。",
+  "explorer_tag": "THEORY"
+ },
+ {
+  "id": "corrigibility",
+  "term": "Corrigibility",
+  "ja": "修正可能性（コリジビリティ）",
+  "category": "制御・監督",
+  "patterns": [
+   "corrigibility",
+   "corrigible"
+  ],
+  "description": "人間による停止・修正・目標変更をモデルが妨げずに受け入れる性質。",
+  "explorer_tag": "THEORY"
+ },
+ {
+  "id": "scalable_oversight",
+  "term": "Scalable oversight",
+  "ja": "スケーラブルな監督",
+  "category": "制御・監督",
+  "patterns": [
+   "scalable oversight"
+  ],
+  "description": "人間よりも能力の高い AI の出力を、人間が正しく評価・監督し続けるための手法群 （ディベート、再帰的報酬モデリング、AI による評価支援など）。",
+  "explorer_tag": "OVERSIGHT"
+ },
+ {
+  "id": "weak_to_strong",
+  "term": "Weak-to-strong generalization",
+  "ja": "弱→強汎化",
+  "category": "制御・監督",
+  "patterns": [
+   "weak-to-strong",
+   "weak to strong generalization"
+  ],
+  "description": "弱いモデル（人間の代理）の不完全なラベルで強いモデルを訓練したとき、 強いモデルが教師を超えて正しく汎化できるかを調べる研究枠組み。",
+  "explorer_tag": "OVERSIGHT"
+ },
+ {
+  "id": "ai_control",
+  "term": "AI control",
+  "ja": "AI コントロール",
+  "category": "制御・監督",
+  "patterns": [
+   "AI control"
+  ],
+  "description": "モデルが仮にミスアラインしていても、監視・権限制限などのプロトコルで 重大な被害を防ぐことを目指すアプローチ。（注: 一般的な \"AI control\" という語の使用も含まれる）",
+  "explorer_tag": "CONTROL"
+ },
+ {
+  "id": "cot_monitoring",
+  "term": "Chain-of-thought monitoring",
+  "ja": "思考過程（CoT）モニタリング",
+  "category": "制御・監督",
+  "patterns": [
+   "chain-of-thought monitoring",
+   "chain of thought monitoring",
+   "CoT monitoring",
+   "CoT monitor",
+   "CoT monitors",
+   "CoT monitorability",
+   "chain-of-thought monitorability"
+  ],
+  "description": "推論モデルの思考過程（chain-of-thought）を別のモデルや人間が監視し、 不正な意図や報酬ハッキングを検出する手法。モニタ可能性（monitorability）の議論を含む。",
+  "explorer_tag": "CONTROL"
+ },
+ {
+  "id": "constitutional_ai",
+  "term": "Constitutional AI",
+  "ja": "憲法 AI（Constitutional AI）",
+  "category": "制御・監督",
+  "patterns": [
+   "constitutional AI",
+   "constitutional classifiers",
+   "constitutional classifier"
+  ],
+  "description": "明文化された原則（憲法）に基づき、AI 自身のフィードバックで有害性を減らすよう訓練する手法。 その原則を用いた入出力フィルタ（constitutional classifiers）を含む。",
+  "explorer_tag": "TRAINING"
+ },
+ {
+  "id": "mech_interp",
+  "term": "Mechanistic interpretability",
+  "ja": "メカニスティック解釈可能性",
+  "category": "解釈可能性",
+  "patterns": [
+   "mechanistic interpretability",
+   "mechanistic interpretation"
+  ],
+  "description": "ニューラルネットワーク内部の回路・特徴を逆解析し、モデルがどのような計算で 出力を生成しているかを人間に理解できる形で説明する研究分野。",
+  "explorer_tag": "INTERP"
+ },
+ {
+  "id": "sparse_autoencoder",
+  "term": "Sparse autoencoder (SAE)",
+  "ja": "スパースオートエンコーダ",
+  "category": "解釈可能性",
+  "patterns": [
+   "sparse autoencoder",
+   "sparse autoencoders",
+   "sparse auto-encoder"
+  ],
+  "description": "モデル内部の活性を、解釈しやすい多数の疎な特徴に分解する手法。 解釈可能性研究で 2023年以降急速に使われるようになった。（注: 従来の一般的な機械学習用途も含まれる）",
+  "explorer_tag": "INTERP"
+ },
+ {
+  "id": "activation_steering",
+  "term": "Activation steering",
+  "ja": "活性ステアリング",
+  "category": "解釈可能性",
+  "patterns": [
+   "activation steering",
+   "steering vector",
+   "steering vectors",
+   "representation engineering",
+   "activation addition"
+  ],
+  "description": "モデル内部の活性に特定の方向ベクトルを加えるなどして、出力の振る舞い（正直さ、拒否など）を 推論時に制御する手法。representation engineering を含む。",
+  "explorer_tag": "INTERP"
+ },
+ {
+  "id": "machine_unlearning",
+  "term": "Machine unlearning",
+  "ja": "機械アンラーニング",
+  "category": "解釈可能性",
+  "patterns": [
+   "machine unlearning",
+   "LLM unlearning",
+   "knowledge unlearning"
+  ],
+  "description": "学習済みモデルから特定の知識（危険な知識や個人情報など）を取り除く手法。 危険能力の除去手段として安全性研究でも扱われる。",
+  "explorer_tag": "UNLEARNING"
+ },
+ {
+  "id": "over_refusal",
+  "term": "Over-refusal",
+  "ja": "過剰拒否",
+  "category": "攻撃・悪用",
+  "patterns": [
+   "over-refusal",
+   "overrefusal",
+   "over refusal",
+   "exaggerated safety"
+  ],
+  "description": "安全対策が過剰に働き、無害な依頼まで拒否してしまう現象。有用性と安全性のトレードオフの指標。",
+  "explorer_tag": "JAILBREAK"
+ }
+]

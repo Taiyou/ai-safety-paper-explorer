@@ -1,0 +1,14 @@
+{
+ "generated_on": "2026-12-17",
+ "source": "arXiv API (export.arxiv.org)",
+ "categories": [
+  "cs.AI",
+  "cs.CL",
+  "cs.LG",
+  "cs.CR",
+  "cs.CY"
+ ],
+ "fields": "title OR abstract (phrase re-checked on the returned text)",
+ "date": "first-version submission date (v1)",
+ "start_quarter": "2020Q1"
+}
