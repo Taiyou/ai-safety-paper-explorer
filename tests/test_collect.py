@@ -30,6 +30,22 @@ COURSES = {"data": [
      "featuredTagline": "Recommended introductory course"},
 ], "meta": {"count": 2, "license": "CC-BY-4.0"}}
 
+# /api/v1/events と /api/v1/organizations の形（2026-12-17 に確認）
+EVENTS = {"data": [
+    {"id": "e1", "name": "Future Workshop", "url": "https://luma.com/x", "type": ["Workshop"], "mode": "Online",
+     "startDate": "2099-01-10", "endDate": "2099-01-10", "host": "Host", "cost": ["Free"],
+     "applicationStatus": "Open", "applicationsClose": "2099-01-09", "notYetOpen": False, "deadlineType": "Register"},
+    {"id": "e2", "name": "Past Conference", "url": "https://example.org/p", "type": ["Conference"],
+     "startDate": "2000-01-01", "endDate": "2000-01-02", "applicationStatus": "Closed", "notYetOpen": False},
+], "meta": {"count": 2, "license": "CC-BY-4.0"}}
+
+ORGS = {"data": [
+    {"id": "o1", "title": "Redwood Research", "shortName": "Redwood Research", "description": "AI control",
+     "category": "Empirical research", "status": "Active", "link": "https://www.redwoodresearch.org/", "scale": "Large"},
+    {"id": "o2", "title": "Old Bootcamp", "shortName": "OB", "description": "d", "category": "Training and education, Funding",
+     "status": "Inactive", "link": "https://example.org/ob", "scale": "Small"},
+], "meta": {"count": 2, "license": "CC-BY-4.0"}}
+
 
 def fake_get(payloads):
     def _get(url, **kw):
@@ -78,6 +94,31 @@ class CollectTest(unittest.TestCase):
             with self.assertRaises(RuntimeError):
                 collect.collect_courses()
         self.assertEqual((self.data / "courses.json").read_text(), '{"items": [1]}')
+
+    def test_events_drop_past(self):
+        with mock.patch.object(collect, "http_get", fake_get({"events": EVENTS})):
+            collect.collect_events()
+        out = json.loads((self.data / "events.json").read_text())
+        self.assertEqual([e["name"] for e in out["items"]], ["Future Workshop"])
+        self.assertEqual(out["items"][0]["cost"], ["Free"])
+        self.assertEqual(out["meta"]["source_url"], "https://aisafety.com/events")
+
+    def test_organizations_and_socials(self):
+        home = (b'<footer><a href="https://twitter.com/redwood_ai">X</a>'
+                b'<a href="https://x.com/intent/tweet?text=a">share</a>'
+                b'<a href="https://bsky.app/profile/redwood.bsky.social">bsky</a></footer>')
+        with mock.patch.object(collect, "http_get", fake_get({"organizations": ORGS})):
+            collect.collect_organizations()
+        out = json.loads((self.data / "organizations.json").read_text())
+        self.assertEqual(out["items"][0]["name"], "Redwood Research")  # 活動中が先
+        self.assertEqual(out["items"][1]["category"], ["Training and education", "Funding"])
+        with mock.patch.object(collect, "http_get", lambda url, **kw: (200, home, url)), \
+                mock.patch.object(collect.time, "sleep", lambda s: None):
+            collect.collect_socials()
+        soc = json.loads((self.data / "org_socials.json").read_text())["orgs"]
+        self.assertEqual(soc["o1"]["x"], "redwood_ai")
+        self.assertEqual(soc["o1"]["bluesky"], "redwood.bsky.social")
+        self.assertNotIn("o2", soc)  # 活動していない組織は見に行かない
 
     def test_phrase_regex(self):
         rx = collect._phrase_regex(["reward hacking", "in-context scheming"])

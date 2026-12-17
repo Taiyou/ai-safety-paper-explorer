@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI safety のイベント（カンファレンス・勉強会・ミートアップ）</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="portal.css">
+</head>
+<body data-page="events">
+<header>
+  <p class="crumb"><a href="./">← AI safety ポータル</a></p>
+  <h1>イベント</h1>
+  <p class="lead">AI safety のカンファレンス、ワークショップ、講演、ミートアップなど、これから開かれるイベントです。毎週自動で集め直しています。日付の近い順に並べています。</p>
+</header>
+<main>
+  <section class="filters" aria-label="絞り込み">
+    <input id="q" type="search" placeholder="名前・説明・主催・場所で検索（英語）" autocomplete="off">
+    <div class="row">
+      <label>種類 <select id="type"><option value="">すべて</option></select></label>
+      <label>形態 <select id="mode"><option value="">すべて</option></select></label>
+      <label>参加費 <select id="cost"><option value="">すべて</option></select></label>
+      <label><input type="checkbox" id="openOnly"> 申し込み受付中だけ</label>
+    </div>
+    <div class="row summary"><span id="count"></span></div>
+  </section>
+  <ol id="list" class="items"></ol>
+</main>
+<footer>
+  <p id="source">出どころ：AISafety.com のデータ（CC BY 4.0）。</p>
+  <p>ほかのイベントは <a href="https://aisafety.com/events">AISafety.com のイベント一覧</a> にもあります。</p>
+</footer>
+<script src="portal.js"></script>
+<script src="analytics.js"></script>
+</body>
+</html>

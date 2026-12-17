@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI safety の組織（研究機関・ガバナンス・助成・教育）</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="portal.css">
+</head>
+<body data-page="organizations">
+<header>
+  <p class="crumb"><a href="./">← AI safety ポータル</a></p>
+  <h1>組織</h1>
+  <p class="lead">AI safety に取り組む研究機関、ガバナンス・政策の団体、助成団体、教育プログラムなどの一覧です。X や Bluesky のアカウントは、各組織の公式サイトのトップページに載っているリンクから自動で拾ったもので、そこからフォローできます（毎週更新）。</p>
+</header>
+<main>
+  <section class="filters" aria-label="絞り込み">
+    <input id="q" type="search" placeholder="名前・説明で検索（英語）" autocomplete="off">
+    <div class="row">
+      <label>分野 <select id="category"><option value="">すべて</option></select></label>
+      <label>状態
+        <select id="ostatus">
+          <option value="Active">活動中</option>
+          <option value="">すべて</option>
+        </select>
+      </label>
+      <label><input type="checkbox" id="xOnly"> X アカウントのある組織だけ</label>
+    </div>
+    <div class="row summary"><span id="count"></span></div>
+  </section>
+  <ol id="list" class="items"></ol>
+</main>
+<footer>
+  <p id="source">出どころ：AISafety.com のデータ（CC BY 4.0）。</p>
+  <p>アカウントは公式サイトのリンクから機械的に拾っているため、まれに別のアカウント（スポンサーなど）を拾うことがあります。フォローする前にプロフィールを確かめてください。全体の見取り図は <a href="https://aisafety.com/map">AISafety.com の地図</a> にあります。</p>
+</footer>
+<script src="portal.js"></script>
+<script src="analytics.js"></script>
+</body>
+</html>

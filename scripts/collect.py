@@ -5,6 +5,9 @@
     python3 scripts/collect.py arxiv          # arXiv新着 → data/arxiv_recent.csv
     python3 scripts/collect.py fellowships    # フェローシップ等 → data/fellowships.json
     python3 scripts/collect.py courses        # 入門コース・読書リスト → data/courses.json
+    python3 scripts/collect.py events         # イベント → data/events.json
+    python3 scripts/collect.py organizations  # 組織 → data/organizations.json
+    python3 scripts/collect.py socials        # 組織の公式サイトに載る X・Bluesky → data/org_socials.json
     python3 scripts/collect.py classics       # 古典・重要論文の被引用数 → data/classic_metrics.json
     python3 scripts/collect.py links          # 古典・入門のリンク確認 → data/link_check.json
     python3 scripts/collect.py status         # ポータルの件数・更新日 → data/site_status.json
@@ -249,8 +252,11 @@ def https_or_empty(u):
     return u if isinstance(u, str) and u.startswith("https://") else ""
 
 
+PAGES = {"training": "training", "courses": "courses", "events": "events", "organizations": "map"}
+
+
 def source_meta(meta, endpoint):
-    return {"source": "AISafety.com", "source_url": "https://aisafety.com/" + ("training" if endpoint == "training" else "courses"),
+    return {"source": "AISafety.com", "source_url": "https://aisafety.com/" + PAGES.get(endpoint, ""),
             "api": AISAFETY_API + endpoint, "license": meta.get("license") or "CC-BY-4.0",
             "license_url": meta.get("licenseUrl") or "https://creativecommons.org/licenses/by/4.0/",
             "attribution": meta.get("attribution") or "AISafety.com",
@@ -312,6 +318,102 @@ def collect_courses():
     out.sort(key=lambda c: (0 if c.get("featured") else 1, str(c.get("featured") or ""), c["name"].lower()))
     write_json(DATA / "courses.json", {"meta": source_meta(meta, "courses"), "items": out})
     log(f"入門コース・読書リスト: {len(out)} 件を data/courses.json に書きました", "notice")
+    return len(out)
+
+
+def collect_events():
+    items, meta = aisafety_get("events")
+    keep = ["id", "name", "description", "location", "mode", "host", "startDate", "endDate", "startTime", "endTime",
+            "applicationsClose", "deadlineType", "dateAdded", "lastModified"]
+    out = []
+    today = TODAY.isoformat()
+    for e in items:
+        url = https_or_empty(e.get("url"))
+        if not e.get("name") or not url:
+            continue
+        if (e.get("endDate") or e.get("startDate") or "9999") < today:
+            continue  # 終わったもの
+        rec = {k: e.get(k) for k in keep}
+        rec.update(url=url, type=as_list(e.get("type")), cost=as_list(e.get("cost")), status=program_status(e))
+        out.append(rec)
+    if not out:
+        raise RuntimeError("イベントが0件になりました。前のファイルを残します")
+    out.sort(key=lambda r: (r.get("startDate") or "9999", r["name"]))
+    write_json(DATA / "events.json", {"meta": source_meta(meta, "events"), "items": out})
+    log(f"イベント: {len(out)} 件を data/events.json に書きました", "notice")
+    return len(out)
+
+
+def collect_organizations():
+    items, meta = aisafety_get("organizations")
+    out = []
+    for o in items:
+        url = https_or_empty(o.get("link"))
+        name = squash(o.get("title") or o.get("shortName"))
+        if not name or not url:
+            continue
+        out.append({"id": o.get("id"), "name": name, "shortName": squash(o.get("shortName")),
+                    "description": squash(o.get("description")), "category": as_list(o.get("category")),
+                    "status": squash(o.get("status")), "scale": squash(o.get("scale")), "url": url,
+                    "lastModified": o.get("lastModified")})
+    if not out:
+        raise RuntimeError("組織が0件になりました。前のファイルを残します")
+    out.sort(key=lambda o: (o["status"] != "Active", o["scale"] != "Large", o["name"].lower()))
+    write_json(DATA / "organizations.json", {"meta": source_meta(meta, "organizations"), "items": out})
+    n_active = sum(o["status"] == "Active" for o in out)
+    log(f"組織: {len(out)} 件（活動中 {n_active} 件）を data/organizations.json に書きました", "notice")
+    return len(out)
+
+
+# ---------------------------------------------------------------- 組織の X・Bluesky
+# 組織の公式サイト（トップページ）にあるリンクだけから拾う。推測や検索はしない。
+X_RX = re.compile(r'href=["\']https?://(?:www\.|mobile\.)?(?:twitter|x)\.com/(?:#!/)?@?([A-Za-z0-9_]{1,15})/?(?:\?[^"\']*)?["\']', re.I)
+BSKY_RX = re.compile(r'href=["\']https?://bsky\.app/profile/([A-Za-z0-9.\-:]+)/?["\']', re.I)
+X_NOT_HANDLES = {"intent", "share", "home", "i", "search", "hashtag", "login", "signup", "explore", "settings", "tos", "privacy"}
+
+
+def find_socials(html):
+    """ページの HTML から X と Bluesky のアカウントを1つずつ選ぶ（いちばん多くリンクされているもの）。"""
+    def pick(handles):
+        handles = [h for h in handles if h.lower() not in X_NOT_HANDLES]
+        if not handles:
+            return ""
+        counts = {}
+        for h in handles:
+            counts[h.lower()] = counts.get(h.lower(), 0) + 1
+        best = max(counts, key=lambda k: (counts[k], -handles.index(next(x for x in handles if x.lower() == k))))
+        return next(x for x in handles if x.lower() == best)
+    return {"x": pick(X_RX.findall(html)), "bluesky": pick(BSKY_RX.findall(html))}
+
+
+def collect_socials():
+    orgs = (read_json(DATA / "organizations.json", {}) or {}).get("items", [])
+    if not orgs:
+        raise RuntimeError("data/organizations.json がないので先に organizations を実行してください")
+    prev = (read_json(DATA / "org_socials.json", {}) or {}).get("orgs", {})
+    out, fetched = {}, 0
+    for o in orgs:
+        if o.get("status") != "Active":
+            continue
+        try:
+            status, body, final = http_get(o["url"], accept="text/html,*/*", timeout=30, retries=1)
+        except Exception:
+            status, body, final = None, b"", o["url"]
+        if status != 200:
+            if o["id"] in prev:
+                out[o["id"]] = prev[o["id"]]  # 開けなかったときは前回の結果を残す
+            continue
+        fetched += 1
+        found = find_socials(body[:3_000_000].decode("utf-8", "replace"))
+        if found["x"] or found["bluesky"]:
+            out[o["id"]] = {**found, "name": o["name"], "source": o["url"], "checked_on": TODAY.isoformat()}
+        time.sleep(0.5)
+    if not fetched:
+        raise RuntimeError("組織のサイトを1つも開けませんでした。前のファイルを残します")
+    write_json(DATA / "org_socials.json", {"note": "各組織の公式サイトのトップページにあるリンクから拾ったもの",
+                                           "checked_on": TODAY.isoformat(), "orgs": out})
+    log(f"組織のSNS: {fetched} サイトを確認し、{sum(bool(v['x']) for v in out.values())} 組織の X、"
+        f"{sum(bool(v['bluesky']) for v in out.values())} 組織の Bluesky を data/org_socials.json に書きました", "notice")
     return len(out)
 
 
@@ -408,6 +510,8 @@ def collect_status(errors=None):
     links = read_json(DATA / "link_check.json", {}) or {}
     glossary = read_json(DATA / "glossary.json", []) or []
     fitems = fel.get("items", [])
+    ev = read_json(DATA / "events.json", {}) or {}
+    org = read_json(DATA / "organizations.json", {}) or {}
     status = {
         "generated_on": TODAY.isoformat(),
         "explorer": {"curated": len(papers), "by_collection": by, "arxiv_recent": len(recent),
@@ -420,6 +524,11 @@ def collect_status(errors=None):
         "fellowships": {"count": len(fitems), "open": sum(x["status"] == "open" for x in fitems),
                         "upcoming": sum(x["status"] == "upcoming" for x in fitems),
                         "updated": (fel.get("meta") or {}).get("fetched_on")},
+        "events": {"count": len(ev.get("items", [])), "updated": (ev.get("meta") or {}).get("fetched_on")},
+        "organizations": {"count": len(org.get("items", [])),
+                          "with_x": sum(bool(v.get("x")) for v in ((read_json(DATA / "org_socials.json", {}) or {}).get("orgs") or {}).values()),
+                          "active": sum(o.get("status") == "Active" for o in org.get("items", [])),
+                          "updated": (org.get("meta") or {}).get("fetched_on")},
         "errors": errors or [],
     }
     write_json(DATA / "site_status.json", status)
@@ -429,6 +538,7 @@ def collect_status(errors=None):
 
 # ---------------------------------------------------------------- 実行
 JOBS = {"arxiv": collect_arxiv, "fellowships": collect_fellowships, "courses": collect_courses,
+        "events": collect_events, "organizations": collect_organizations, "socials": collect_socials,
         "classics": collect_classics, "links": collect_links}
 
 

@@ -43,3 +43,5 @@ main h2 { font-size: 17px; margin: 28px 0 8px; }
 .note-box { font-size: 12.5px; color: var(--muted); background: var(--card); border: 1px solid var(--line); border-radius: 8px; padding: 8px 12px; margin: 12px 0; }
 footer p { margin: 8px 0; }
 .lead a { color: var(--accent); }
+.follow { display: flex; flex-wrap: wrap; gap: 6px 14px; margin-top: 6px; font-size: 13px; }
+.follow a { color: var(--accent); font-weight: 600; }
