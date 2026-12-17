@@ -1,7 +1,9 @@
 {
   "collections": {
     "conference": "トップ会議のAI safety関連論文",
-    "mats": "MATS公式の研究リスト"
+    "mats": "MATS公式の研究リスト",
+    "classic": "古典・重要論文",
+    "intro": "入門資料（Neel Nandaなど）"
   },
   "tags": {
     "EVAL": "評価・ベンチマーク",
@@ -21,7 +23,11 @@
     "REWARD-HACK": "報酬ハッキング",
     "UNLEARNING": "unlearning",
     "CONTROL": "AI control",
-    "OTHER": "その他"
+    "OTHER": "その他",
+    "TRAINING": "事後学習・RLHF",
+    "THEORY": "理論・agent foundations",
+    "OVERVIEW": "分野の見取り図・リスクの整理",
+    "FORECAST": "計測・予測（計算資源・能力の伸び）"
   },
   "mats_categories": {
     "INT": "解釈可能性",

@@ -152,6 +152,8 @@
     update();
   }
 
+  const BADGES = { conference: '会議', mats: 'MATS', classic: '古典', intro: '入門' };
+
   function card(p) {
     const li = el('li', 'paper');
     const h = el('h2'); const url = safeUrl(p.url);
@@ -159,7 +161,7 @@
     else h.textContent = p.title;
     li.appendChild(h);
     const meta = el('div', 'meta');
-    meta.appendChild(el('span', 'badge', p.collection === 'mats' ? 'MATS' : '会議'));
+    meta.appendChild(el('span', 'badge', BADGES[p.collection] || p.collection));
     if (p.also_listed === 'yes') meta.appendChild(el('span', 'badge both', '会議とMATSの両方'));
     const bits = [p.venue_detail || p.venue, p.track, p.year].filter(Boolean);
     if (p.mats_category) bits.push('MATS分類：' + ((LABELS.mats_categories || {})[p.mats_category] || p.mats_category));
