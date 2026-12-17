@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI safety のグラント・助成金（募集状況と締切）</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="portal.css">
+</head>
+<body data-page="grants">
+<header>
+  <p class="crumb"><a href="./">← AI safety ポータル</a></p>
+  <h1>グラント・助成金</h1>
+  <p class="lead">AI safety の研究やプロジェクトに使える助成金・ファンドです。毎週自動で集め直しています。既定では募集中のものを、締切の近い順（締切のある募集を先、その後に随時募集）に表示します。</p>
+</header>
+<main>
+  <section class="filters" aria-label="絞り込み">
+    <input id="q" type="search" placeholder="名前・説明で検索（英語）" autocomplete="off">
+    <div class="row">
+      <label>状態
+        <select id="gstatus">
+          <option value="open">募集中</option>
+          <option value="invite">招待制</option>
+          <option value="closed">募集停止中</option>
+          <option value="">すべて</option>
+        </select>
+      </label>
+      <label>応募できる人 <select id="who"><option value="">すべて</option></select></label>
+      <label>種類 <select id="gtype"><option value="">すべて</option></select></label>
+      <label><input type="checkbox" id="deadlineOnly"> 締切のあるものだけ</label>
+    </div>
+    <div class="row summary"><span id="count"></span></div>
+  </section>
+  <ol id="list" class="items"></ol>
+</main>
+<footer>
+  <p id="source">出どころ：AISafety.com のデータ（CC BY 4.0）。</p>
+  <p>ほかの助成金は <a href="https://aisafety.com/funding">AISafety.com の一覧</a> にもあります。</p>
+</footer>
+<script src="portal.js"></script>
+<script src="analytics.js"></script>
+</body>
+</html>

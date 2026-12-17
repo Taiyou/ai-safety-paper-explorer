@@ -74,7 +74,10 @@
       'Funding': '助成', 'Advocacy': '啓発・アドボカシー', 'Training and education': '教育・研修', 'Research support': '研究支援',
       'Career support': 'キャリア支援', 'Strategy': '戦略', 'Forecasting': '予測', 'Capabilities research': '能力研究（AI企業など）',
       'Resource': '資料', 'Blog': 'ブログ', 'Newsletter': 'ニュースレター', 'Podcast': 'ポッドキャスト', 'Video': '動画' },
-    orgStatus: { 'Active': '活動中', 'Inactive': '活動停止' }
+    orgStatus: { 'Active': '活動中', 'Inactive': '活動停止' },
+    grantStatus: { open: '募集中', invite: '招待制', closed: '募集停止中' },
+    who: { 'Individuals': '個人', 'Nonprofits': '非営利団体', 'For-profits': '営利企業', 'Universities': '大学' },
+    grantType: { 'Fund': 'ファンド', 'Grant program': '助成プログラム', 'Platform': 'プラットフォーム' }
   };
   const ja = (group, v) => (JA[group] && JA[group][v]) || v;
 
@@ -94,9 +97,9 @@
 
   // ---------- トップページ ----------
   async function home() {
-    const [st, fel, recentText, metrics, papersText, evs] = await Promise.all([
+    const [st, fel, recentText, metrics, papersText, evs, grs] = await Promise.all([
       getJSON('data/site_status.json'), getJSON('data/fellowships.json'), getText('data/arxiv_recent.csv'),
-      getJSON('data/classic_metrics.json'), getText('data/papers.csv'), getJSON('data/events.json')]);
+      getJSON('data/classic_metrics.json'), getText('data/papers.csv'), getJSON('data/events.json'), getJSON('data/grants.json')]);
 
     if (st) {
       const e = st.explorer || {}, g = st.glossary || {}, c = st.classic || {}, i = st.intro || {}, f = st.fellowships || {};
@@ -105,7 +108,8 @@
       $('stat-classic').textContent = `${num(c.count)} 本` + (c.citations_updated ? `・被引用数は${fmtDate(c.citations_updated)}更新` : '');
       $('stat-intro').textContent = `研究会のおすすめ ${num(i.curated)} 件` + (i.courses ? ` ＋ コース・読書リスト ${num(i.courses)} 件（${fmtDate(i.updated)}更新）` : '');
       $('stat-fellowships').textContent = f.count ? `募集中 ${num(f.open)} 件・募集前 ${num(f.upcoming)} 件（${fmtDate(f.updated)}更新）` : NOT_YET;
-      const ev = st.events || {}, og = st.organizations || {};
+      const ev = st.events || {}, og = st.organizations || {}, gr = st.grants || {};
+      $('stat-grants').textContent = gr.count ? `募集中 ${num(gr.open)} 件（${fmtDate(gr.updated)}更新）` : NOT_YET;
       $('stat-events').textContent = ev.count ? `これからのイベント ${num(ev.count)} 件（${fmtDate(ev.updated)}更新）` : NOT_YET;
       $('stat-orgs').textContent = og.count ? `活動中 ${num(og.active)} 組織` + (og.with_x ? `・X アカウント ${num(og.with_x)} 件` : '') + `（${fmtDate(og.updated)}更新）` : NOT_YET;
       $('updated').textContent = ` 最終更新：${fmtDate(st.generated_on)}。` +
@@ -126,6 +130,23 @@
         li.appendChild(link(p.name, p.url));
         li.appendChild(el('span', 'sub', [`締切 ${fmtDate(p.applicationsClose)}`, (p.focus || []).map(x => ja('focus', x)).join('・'), p.location || ja('mode', p.mode)].filter(Boolean).join('｜')));
         dl.appendChild(li);
+      });
+    }
+
+    // 締切が近いグラント
+    const gd = $('grantdeadlines');
+    const gopen = ((grs && grs.items) || []).filter(g => g.status === 'open' && g.deadline && daysUntil(g.deadline) >= 0)
+      .sort((a, b) => a.deadline.localeCompare(b.deadline)).slice(0, 5);
+    if (!grs) emptyMsg(gd, NOT_YET);
+    else if (!gopen.length) emptyMsg(gd, '締切の決まっている募集中のグラントはいまありません（随時募集のものは一覧にあります）。');
+    else {
+      gd.textContent = '';
+      gopen.forEach(g => {
+        const li = el('li'); const d = daysUntil(g.deadline);
+        if (d <= 7) li.appendChild(el('span', 'badge soon', `あと${d}日`));
+        li.appendChild(link(g.name, g.url));
+        li.appendChild(el('span', 'sub', [`締切 ${fmtDate(g.deadline)}`, g.grantSize, (g.whoCanApply || []).map(x => ja('who', x)).join('・')].filter(Boolean).join('｜')));
+        gd.appendChild(li);
       });
     }
 
@@ -365,7 +386,47 @@
     render();
   }
 
+  // ---------- グラント ----------
+  async function grants() {
+    const data = await getJSON('data/grants.json');
+    const list = $('list');
+    if (!data || !(data.items || []).length) { emptyMsg(list, NOT_YET); $('count').textContent = ''; return; }
+    sourceNote(data.meta);
+    const items = data.items;
+    fillSelect($('who'), Array.from(new Set(items.flatMap(g => g.whoCanApply || []))), v => ja('who', v));
+    fillSelect($('gtype'), Array.from(new Set(items.map(g => g.type).filter(Boolean))), v => ja('grantType', v));
+    function render() {
+      const st = $('gstatus').value, who = $('who').value, ty = $('gtype').value, dOnly = $('deadlineOnly').checked;
+      const words = $('q').value.trim().toLowerCase().split(/\s+/).filter(Boolean);
+      const today = new Date().toISOString().slice(0, 10);
+      const shown = items.filter(g => (!st || g.status === st) && (!who || (g.whoCanApply || []).includes(who)) && (!ty || g.type === ty) &&
+        (!dOnly || (g.deadline && g.deadline >= today)) && words.every(w => [g.name, g.description].join(' ').toLowerCase().includes(w)));
+      $('count').textContent = `${shown.length} 件 / 全 ${items.length} 件`;
+      list.textContent = '';
+      if (!shown.length) { emptyMsg(list, '条件に合うグラントがありません。'); return; }
+      shown.forEach(g => {
+        const li = el('li', 'item');
+        if (g.featuredTagline) li.appendChild(el('div', 'featured', '★ ' + g.featuredTagline));
+        const h = el('h3'); h.appendChild(link(g.name, g.url)); li.appendChild(h);
+        const meta = el('div', 'meta');
+        meta.appendChild(el('span', 'badge ' + (g.status === 'open' ? 'open' : g.status === 'invite' ? 'upcoming' : ''), ja('grantStatus', g.status)));
+        const d = g.status === 'open' && g.deadline ? daysUntil(g.deadline) : null;
+        if (d != null && d >= 0 && d <= 7) meta.appendChild(el('span', 'badge soon', `あと${d}日`));
+        let when = '';
+        if (g.status === 'open') when = g.deadline ? (d != null && d >= 0 ? `締切 ${fmtDate(g.deadline)}（あと${d}日）` : `締切 ${fmtDate(g.deadline)}`) : '随時募集';
+        meta.append([when, g.grantSize].filter(Boolean).join('｜'));
+        li.appendChild(meta);
+        li.appendChild(el('div', 'meta', [ja('grantType', g.type), (g.whoCanApply || []).length ? '応募できる人：' + g.whoCanApply.map(x => ja('who', x)).join('・') : ''].filter(Boolean).join('｜')));
+        if (g.description) li.appendChild(el('p', 'desc', g.description));
+        list.appendChild(li);
+      });
+    }
+    ['gstatus', 'who', 'gtype', 'deadlineOnly'].forEach(id => $(id).addEventListener('change', render));
+    let tm; $('q').addEventListener('input', () => { clearTimeout(tm); tm = setTimeout(render, 120); });
+    render();
+  }
+
   const page = document.body.dataset.page;
-  const run = { home, fellowships, resources, events, organizations }[page];
+  const run = { home, fellowships, resources, events, organizations, grants }[page];
   if (run) run().catch(err => { console.error(err); });
 })();

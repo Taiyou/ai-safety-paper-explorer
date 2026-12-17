@@ -19,7 +19,7 @@
 <body data-page="home">
 <header class="hero">
   <h1>AI safety ポータル</h1>
-  <p class="lead">AI safety（AIの安全性・アライメント）を学び、研究に参加するための入り口です。論文、用語、入門資料、フェローシップ、イベント、組織の情報を集め、毎週自動で更新しています。</p>
+  <p class="lead">AI safety（AIの安全性・アライメント）を学び、研究に参加するための入り口です。論文、用語、入門資料、フェローシップ、グラント、イベント、組織の情報を集め、毎週自動で更新しています。</p>
 </header>
 
 <main>
@@ -49,6 +49,11 @@
       <p>MATS・SPAR・Anthropic Fellows などの研究フェローシップやブートキャンプの募集状況と締切。</p>
       <p class="stat" id="stat-fellowships">&nbsp;</p>
     </a>
+    <a class="card" href="grants.html">
+      <h2>グラント・助成金</h2>
+      <p>研究やプロジェクトに使える助成金・ファンドの募集状況と締切。個人で応募できるものも多くあります。</p>
+      <p class="stat" id="stat-grants">&nbsp;</p>
+    </a>
     <a class="card" href="events.html">
       <h2>イベント</h2>
       <p>カンファレンス・ワークショップ・講演・ミートアップなど、これから開かれる AI safety のイベント。</p>
@@ -66,6 +71,9 @@
       <h2 id="h-deadline">締切が近い募集中のプログラム</h2>
       <ol id="deadlines" class="mini"></ol>
       <p class="more-link"><a href="fellowships.html">すべてのプログラムを見る →</a></p>
+      <h2 id="h-grants">締切が近いグラント</h2>
+      <ol id="grantdeadlines" class="mini"></ol>
+      <p class="more-link"><a href="grants.html">すべてのグラントを見る →</a></p>
     </section>
     <section aria-labelledby="h-new">
       <h2 id="h-new">arXiv の新着</h2>
@@ -87,8 +95,8 @@
 </main>
 
 <footer>
-  <p><strong>更新の仕組み</strong>：GitHub Actions が毎週月曜の朝（日本時間）に <code>scripts/collect.py</code> を実行し、arXiv の新着、フェローシップ、入門資料、イベント、組織とその公式SNS、古典・重要論文の被引用数とリンクを集め直します。用語の出現頻度は毎月数え直します。<span id="updated"></span></p>
-  <p><strong>出どころ</strong>：arXiv API（メタデータは CC0）、フェローシップ・入門コース・イベント・組織の一覧は <a href="https://aisafety.com/">AISafety.com</a> のデータ（CC BY 4.0）、被引用数は Semantic Scholar。古典・重要論文と研究会のおすすめは手選びです。各プログラムの締切や条件は、応募の前に必ず公式ページで確かめてください。</p>
+  <p><strong>更新の仕組み</strong>：GitHub Actions が毎週月曜の朝（日本時間）に <code>scripts/collect.py</code> を実行し、arXiv の新着、フェローシップ、入門資料、グラント、イベント、組織とその公式SNS、古典・重要論文の被引用数とリンクを集め直します。用語の出現頻度は毎月数え直します。<span id="updated"></span></p>
+  <p><strong>出どころ</strong>：arXiv API（メタデータは CC0）、フェローシップ・入門コース・グラント・イベント・組織の一覧は <a href="https://aisafety.com/">AISafety.com</a> のデータ（CC BY 4.0）、被引用数は Semantic Scholar。古典・重要論文と研究会のおすすめは手選びです。各プログラムの締切や条件は、応募の前に必ず公式ページで確かめてください。</p>
   <p><a href="https://github.com/Taiyou/aisafety-portal">GitHub リポジトリ</a>（論文の追加や誤りの指摘は issue かプルリクエストで）</p>
 </footer>
 
