@@ -1,0 +1,43 @@
+{
+  "collections": {
+    "conference": "トップ会議のAI safety関連論文",
+    "mats": "MATS公式の研究リスト"
+  },
+  "tags": {
+    "EVAL": "評価・ベンチマーク",
+    "VALUE-BIAS": "価値の偏り（文化・政治・道徳）",
+    "PLURAL": "多元性・価値の多様性",
+    "EVAL-BIAS": "評価バイアス・評価の妥当性",
+    "MULTIAGENT": "マルチエージェント",
+    "JAILBREAK": "jailbreak・攻撃",
+    "FAIRNESS": "公平性・社会的バイアス",
+    "INTERP": "解釈可能性",
+    "GOVERNANCE": "ガバナンス",
+    "DECEPTION": "欺瞞・scheming",
+    "ROBUSTNESS": "頑健性",
+    "OVERSIGHT": "監督・scalable oversight",
+    "SYCOPHANCY": "迎合・同調",
+    "DANGEROUS-CAP": "危険な能力",
+    "REWARD-HACK": "報酬ハッキング",
+    "UNLEARNING": "unlearning",
+    "CONTROL": "AI control",
+    "OTHER": "その他"
+  },
+  "mats_categories": {
+    "INT": "解釈可能性",
+    "EVAL": "能力・性向の評価",
+    "CTRL": "制御・監視",
+    "ROB": "頑健性・防御",
+    "TRAIN": "アライメント訓練",
+    "MIS": "ミスアライメント科学",
+    "THEO": "理論・エージェント基礎",
+    "GOV": "ガバナンス・政策",
+    "STRAT": "戦略・予測",
+    "SOC": "社会・構造リスク",
+    "WELF": "AI福祉",
+    "SEC": "セキュリティ",
+    "FAIR": "公平性・社会的バイアス",
+    "OTHER": "その他",
+    "OUT": "対象外"
+  }
+}

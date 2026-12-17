@@ -1,0 +1,74 @@
+# AI safety 論文エクスプローラ
+
+トップ会議のAI safety関連論文と、MATS公式の研究リストを、キーワード・タグ・会場・年で絞り込み、元のページへのリンクから読みに行くための軽い静的サイトです。ビルドも依存ライブラリもありません（HTML・CSS・JavaScript とCSVだけ）。
+
+## できること
+- タイトル・著者・メモ・タグ名を対象にした検索（スペース区切りでAND）
+- 一覧（会議／MATS）・会場・年・MATS分類での絞り込み、タグでの絞り込み（すべて含む／どれか含む）
+- 「要旨を確認した論文だけ」「会議とMATSの両方に載る論文だけ」
+- 並べ替え（年・タイトル・会場）
+- 各論文の元ページへのリンクと、Google Scholar・Semantic Scholar・arXiv の題名検索リンク
+- 絞り込みの条件はURLに残るので、そのリンクを共有できます
+- 絞り込んだ結果をCSVで保存
+
+## データ（2026-12-17 時点、1,316件）
+| 一覧 | 件数 | 出どころ | 注意 |
+|---|---|---|---|
+| トップ会議 (`collection=conference`) | 1,066 | NeurIPS 2025・ICLR 2026・ICML 2026・NeurIPS 2026・EMNLP 2025/2026・ACL 2026・NAACL 2025・EACL 2026・FAccT 2025/2026・AIES 2025 の公式ページ（一部 OpenReview）を、テーマ別キーワード（約130本）で当たって集めたもの | **すべての論文ではありません。** 多元性・価値の偏り・評価バイアス・マルチエージェント・評価を優先して探したため、jailbreak・unlearning・解釈可能性などは薄いです。687件は題名だけを確認しており（`evidence=タイトルのみ`）、そのメモは題名からの推測です。著者が空の行があります。トラック欄の `?` は推定です。 |
+| MATS (`collection=mats`) | 250 | matsprogram.org/research の掲載論文（2023〜2026年） | `mats_category` とタグは題名からのLLMによる推定です。メモはMATSサイトの要約の冒頭です。MATS分類の「価値・多元性」フラグは `PLURAL` タグに対応させています。 |
+
+両方の一覧に同じ題名がある論文（22本）には `also_listed=yes` が付きます。題名を小文字・英数字だけにして突き合わせた結果で、表記が違うものは拾えていません。
+
+リンクは元データにあるURLだけを使っています。題名から推測したリンクは作っていません（「〜で探す」は検索ページへのリンクです）。
+
+## ファイル
+```
+index.html            画面
+style.css             見た目
+app.js                検索・絞り込みの処理
+data/papers.csv       論文データ（これだけ編集すれば反映されます）
+data/labels.json      タグ・分類の日本語名
+scripts/validate.py   papers.csv の確認（PRで自動実行）
+scripts/build_single_html.py  データ込みの1ファイル版を作る（オフライン・プレビュー用）
+```
+
+## 手元で開く
+ブラウザで `index.html` を直接開くとデータを読めないので、簡易サーバーを使います。
+```
+python3 -m http.server 8000
+```
+そのあと http://localhost:8000 を開きます。
+
+## 論文を追加・修正する
+いちばん簡単なのは issue の「論文の追加・修正」テンプレートで知らせる方法です。CSVを直接直す場合は次のとおりです。
+
+1. リポジトリをフォークし、`data/papers.csv` に1行追加します（Excelで開くと文字化けや列ずれが起きやすいので、テキストエディタかGoogleスプレッドシートでの編集をおすすめします）。
+2. 列の書き方：
+
+| 列 | 必須 | 書き方 |
+|---|---|---|
+| id | ○ | 重複しない文字列。追加分は `A` から始めて番号（例 `A0001`） |
+| title | ○ | 論文の題名（原文のまま） |
+| authors |  | カンマ区切り。分からなければ空欄 |
+| year | ○ | 西暦4桁 |
+| venue | ○ | 会場の短い名前（`NeurIPS`, `ICLR`, `ACL`, `arXiv`, `MATS` など） |
+| venue_detail |  | 会議名・ワークショップ名など |
+| track |  | main, findings, workshop, position など |
+| collection | ○ | `conference` か `mats`。新しい一覧を作る場合は `data/labels.json` の `collections` にも追加 |
+| tags |  | `data/labels.json` の `tags` のコードをセミコロン区切り（例 `MULTIAGENT;EVAL-BIAS`） |
+| mats_category |  | MATS研究リストの論文のみ。`labels.json` の `mats_categories` のコード |
+| url | ○ | 実際に開いて確かめた論文ページ（公式ページ・arXiv・DOI など）。`https://` で始める |
+| note |  | 一言メモ |
+| evidence |  | `要旨確認` か `タイトルのみ` |
+| also_listed |  | もう一方の一覧にも載っていれば `yes` |
+| added_by |  | 追加した人のGitHubユーザー名 |
+| added_on |  | 追加した日（YYYY-MM-DD） |
+
+3. 手元で確認します：`python3 scripts/validate.py`
+4. プルリクエストを送ります。GitHub Actions が同じ確認を実行します。
+
+## 公開
+GitHub Pages（main ブランチの / (root)）で公開しています：https://taiyou.github.io/ai-safety-paper-explorer/
+
+## ライセンス
+CC0 1.0（LICENSE参照）。題名・著者・リンクなど書誌情報を集めたもので、論文本文は含みません。MATS一覧のメモはMATSサイトの要約の冒頭で、各論文の内容の権利はそれぞれの著者にあります。
