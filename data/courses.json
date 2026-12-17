@@ -1,0 +1,530 @@
+{
+ "meta": {
+  "source": "AISafety.com",
+  "source_url": "https://aisafety.com/courses",
+  "api": "https://aisafety.com/api/v1/courses",
+  "license": "CC-BY-4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "attribution": "AISafety.com",
+  "api_generated_at": "2026-12-17T15:20:06.545Z",
+  "fetched_on": "2026-12-17"
+ },
+ "items": [
+  {
+   "id": "rec7Za5PEaa7ysxcN",
+   "name": "AI Alignment Forum: Curated Sequences",
+   "description": "List of sequences curated by the AI Alignment Forum team, featuring work from Richard Ngo, Paul Christiano, etc.",
+   "category": [
+    "Technical alignment"
+   ],
+   "courseType": "Reading list",
+   "organizer": "Various",
+   "url": "https://www.alignmentforum.org/library",
+   "featured": "1",
+   "featuredTagline": "Fundamental reading",
+   "dateAdded": "2023-08-27",
+   "lastModified": "2026-10-13"
+  },
+  {
+   "id": "recgirSqrtuF0eXcp",
+   "name": "AI Risk Fundamentals",
+   "description": "Based heavily on the book \"If Anyone Builds It, Everyone Dies\" – covering the core case for why superintelligent AI could be catastrophic, and what should be done about it.",
+   "category": [
+    "General intro"
+   ],
+   "courseType": "Curriculum",
+   "organizer": "Lens Academy",
+   "url": "https://lensacademy.org/courses/ai-risk-fundamentals/module/iabied-intro/welcome",
+   "featured": "2",
+   "featuredTagline": "Recommended introductory course",
+   "dateAdded": "2026-06-24",
+   "lastModified": "2026-11-06"
+  },
+  {
+   "id": "recngnR4wBNFhOPk3",
+   "name": "Agent Foundations for Superintelligence-Robust Alignment",
+   "description": "Guide to the cluster of thought which expects solving alignment in a way which scales to superintelligence to require well-specified proposals guided by strong theoretical understanding.",
+   "category": [
+    "Technical alignment"
+   ],
+   "courseType": "Curriculum",
+   "organizer": "Alignment Ecosystem Development (AED)",
+   "url": "https://agentfoundations.study/",
+   "featured": null,
+   "featuredTagline": null,
+   "dateAdded": "2024-03-29",
+   "lastModified": "2025-12-17"
+  },
+  {
+   "id": "reckMNAPih48jVfTG",
+   "name": "AGI Strategy",
+   "description": "The decisions being made today determine whether AI liberates humanity, destabilizes it, or worse. This course aims to prepare participants to be part of those decisions.",
+   "category": [
+    "Strategy"
+   ],
+   "courseType": "Curriculum",
+   "organizer": "BlueDot Impact",
+   "url": "https://bluedot.org/courses/agi-strategy/1",
+   "featured": null,
+   "featuredTagline": null,
+   "dateAdded": "2025-09-03",
+   "lastModified": "2026-10-13"
+  },
+  {
+   "id": "reci1Y7SNZohiodss",
+   "name": "AI Futurism Reading List",
+   "description": "Guide to readings which seem valuable for thinking about key future dynamics in advanced AI development – timelines, takeoff, misalignment, control, governance, and strategy.",
+   "category": [
+    "Strategy"
+   ],
+   "courseType": "Reading list",
+   "organizer": "Redwood Research",
+   "url": "https://blog.redwoodresearch.org/p/ai-futurism-reading-list",
+   "featured": null,
+   "featuredTagline": null,
+   "dateAdded": "2026-06-13",
+   "lastModified": "2026-07-03"
+  },
+  {
+   "id": "rec8yhDMgnbRMZXuw",
+   "name": "AI Safety Atlas",
+   "description": "Textbook systematically mapping the landscape of AI safety knowledge. Ideas are laid out in a carefully structured narrative where concepts build naturally on previous ones.",
+   "category": [
+    "Technical alignment",
+    "Governance"
+   ],
+   "courseType": "Curriculum",
+   "organizer": "Centre pour la Sécurité de l'IA (CeSIA)",
+   "url": "https://ai-safety-atlas.com/",
+   "featured": null,
+   "featuredTagline": null,
+   "dateAdded": "2025-01-07",
+   "lastModified": "2026-07-01"
+  },
+  {
+   "id": "reckBaKGn4C7zU2gZ",
+   "name": "AI Safety Reading Group – Syllabus (AU26)",
+   "description": "Weekly readings for philosophy graduate students new to AI safety, drawn from LessWrong and similar sources. Covers the basic risk argument, AI goals, AI ontology, and AI minds.",
+   "category": [
+    "General intro"
+   ],
+   "courseType": "Reading list",
+   "organizer": "Vaughn Papenhausen",
+   "url": "https://docs.google.com/document/d/1wSe7X8Q5OFT1TvJ_V_XI0ZkDSv88QA_iuyaBgDpOhEo/edit",
+   "featured": null,
+   "featuredTagline": null,
+   "dateAdded": "2026-11-05",
+   "lastModified": "2026-12-01"
+  },
+  {
+   "id": "recO5gqXbMy0MquOp",
+   "name": "Alignment Research Engineer Accelerator (ARENA)",
+   "description": "Facilitates upskilling in machine learning engineering for the purpose of contributing directly to AI alignment in technical roles.",
+   "category": [
+    "Technical alignment"
+   ],
+   "courseType": "Curriculum",
+   "organizer": "ARENA",
+   "url": "https://www.arena.education/curriculum",
+   "featured": null,
+   "featuredTagline": null,
+   "dateAdded": "2023-09-02",
+   "lastModified": "2026-02-17"
+  },
+  {
+   "id": "recGdxLLvjf4DP2dU",
+   "name": "BlueDot Impact: Technical & Frontier AI Governance",
+   "description": "Covers key concepts and research perspectives in AI safety, split into two main streams: Technical AI Safety and AI Governance.",
+   "category": [
+    "Technical alignment",
+    "Governance"
+   ],
+   "courseType": "Curriculum",
+   "organizer": "BlueDot Impact",
+   "url": "https://bluedot.org/courses",
+   "featured": null,
+   "featuredTagline": "Standard introductory courses",
+   "dateAdded": "2026-03-29",
+   "lastModified": "2026-11-06"
+  },
+  {
+   "id": "recOI9X9dcO5wdNEi",
+   "name": "CHAI: Annotated Bibliography of Recommended Materials",
+   "description": "Reading list discussing ideas CHAI believes warrant further attention and research for the purpose of developing human-compatible AI.",
+   "category": [
+    "Technical alignment"
+   ],
+   "courseType": "Reading list",
+   "organizer": "Center for Human-Compatible AI (CHAI)",
+   "url": "https://humancompatible.ai/bibliography",
+   "featured": null,
+   "featuredTagline": null,
+   "dateAdded": "2023-08-27",
+   "lastModified": "2025-12-17"
+  },
+  {
+   "id": "recsLdKltidvhmBR1",
+   "name": "CS 2881: AI Safety",
+   "description": "Graduate-level course at Harvard University examining technical challenges in AI safety, including adversarial robustness, jailbreaks, interpretability, and potential catastrophic capabilities.",
+   "category": [
+    "Technical alignment"
+   ],
+   "courseType": "Curriculum",
+   "organizer": "Boaz Barak",
+   "url": "https://boazbk.github.io/mltheoryseminar/",
+   "featured": null,
+   "featuredTagline": null,
+   "dateAdded": "2025-10-22",
+   "lastModified": "2025-12-17"
+  },
+  {
+   "id": "recCnncrGmzKUyCDR",
+   "name": "Deep Dive",
+   "description": "Designed as a 201 AI policy course, helping you find your footing in the vast AI governance landscape by engaging with various dimensions.",
+   "category": [
+    "Governance"
+   ],
+   "courseType": "Curriculum",
+   "organizer": "European Network for AI Safety (ENAIS) and AI Safety Hungary",
+   "url": "https://docs.google.com/document/d/1FbbhWto1zrlCXyGjNQ_kd4l7sgsuMz053EXfL1ODfkg/",
+   "featured": null,
+   "featuredTagline": null,
+   "dateAdded": "2025-06-26",
+   "lastModified": "2026-02-17"
+  },
+  {
+   "id": "recIB2UlrGCQEoDvM",
+   "name": "DeepMind AGI Safety Short Course",
+   "description": "75-minute course covering alignment problems expected as AI capabilities advance. Includes recorded talks, exercises, and an accompanying workbook.",
+   "category": [
+    "General intro"
+   ],
+   "courseType": "Curriculum",
+   "organizer": "Google DeepMind",
+   "url": "https://deepmindsafetyresearch.medium.com/introducing-our-short-course-on-agi-safety-1072adb7912c",
+   "featured": null,
+   "featuredTagline": null,
+   "dateAdded": "2025-12-09",
+   "lastModified": "2026-04-16"
+  },
+  {
+   "id": "recAJXPGBOFUoP0W1",
+   "name": "Direct Institutional Plan Training",
+   "description": "Course on briefing lawmakers about AI extinction risk – securing meetings, delivering briefings, and handling common objections. Includes practice with experienced advocates.",
+   "category": [
+    "Governance"
+   ],
+   "courseType": "Curriculum",
+   "organizer": "Torchbearer Community, ControlAI",
+   "url": "https://dip.torchbearer.community/",
+   "featured": null,
+   "featuredTagline": null,
+   "dateAdded": "2026-10-13",
+   "lastModified": "2026-11-22"
+  },
+  {
+   "id": "recBCGiQeZ5ogFzYt",
+   "name": "Economics of Transformative AI",
+   "description": "Course designed for economists who want to develop their understanding of transformative AI and its economic impacts.",
+   "category": [
+    "Strategy"
+   ],
+   "courseType": "Curriculum",
+   "organizer": "BlueDot Impact",
+   "url": "https://bluedot.org/courses/economics-of-tai/1",
+   "featured": null,
+   "featuredTagline": null,
+   "dateAdded": "2025-02-03",
+   "lastModified": "2025-12-17"
+  },
+  {
+   "id": "reck0ERuzNXCjK0KD",
+   "name": "Existential Risks Introductory Course (ERIC)",
+   "description": "Each section covers a different topic related to existential risks. The book 'The Precipice' by Toby Ord forms a large part of the core reading material.",
+   "category": [
+    "General intro"
+   ],
+   "courseType": "Curriculum",
+   "organizer": "Cambridge Long View Initiative (CLVI)",
+   "url": "https://www.lesswrong.com/posts/oaYfCjJXtHGxXckwg/introducing-the-existential-risks-introductory-course-eric",
+   "featured": null,
+   "featuredTagline": null,
+   "dateAdded": "2023-08-27",
+   "lastModified": "2026-12-10"
+  },
+  {
+   "id": "recNPhEFCoF8wXNBo",
+   "name": "Future of AI",
+   "description": "Very short, engaging introduction to AI and its potential impacts. Good entry point to share with laypeople curious about AI.",
+   "category": [
+    "General intro"
+   ],
+   "courseType": "Curriculum",
+   "organizer": "BlueDot Impact",
+   "url": "https://bluedot.org/courses/future-of-ai/1",
+   "featured": null,
+   "featuredTagline": null,
+   "dateAdded": "2025-03-18",
+   "lastModified": "2026-12-09"
+  },
+  {
+   "id": "recVaU8SwrOvBtrE2",
+   "name": "How To Become A Mechanistic Interpretability Researcher",
+   "description": "Opinionated three-stage guide to mechanistic interpretability research. Learn the essentials, practice with 1–5 day mini-projects, then work up to full projects.",
+   "category": [
+    "Technical alignment"
+   ],
+   "courseType": "Curriculum",
+   "organizer": "Neel Nanda",
+   "url": "https://www.lesswrong.com/posts/jP9KDyMkchuv6tHwm/how-to-become-a-mechanistic-interpretability-researcher",
+   "featured": null,
+   "featuredTagline": null,
+   "dateAdded": "2026-09-16",
+   "lastModified": "2026-11-27"
+  },
+  {
+   "id": "reckM3e1rlyEO0vn1",
+   "name": "Iliad Intensive",
+   "description": "In-depth introduction to foundational AI alignment for people with strong backgrounds in mathematics, physics, or theoretical computer science.",
+   "category": [
+    "Technical alignment"
+   ],
+   "courseType": "Curriculum",
+   "organizer": "Iliad",
+   "url": "https://iliad-intensive.org/",
+   "featured": null,
+   "featuredTagline": null,
+   "dateAdded": "2026-05-12",
+   "lastModified": "2026-10-04"
+  },
+  {
+   "id": "recXRYKRf78V3oCm0",
+   "name": "Intro to Transformative AI",
+   "description": "Intensive 5-unit course helping people fast-track their understanding of AI’s impact on society and start taking their first steps in making a contribution to AI safety.",
+   "category": [
+    "General intro"
+   ],
+   "courseType": "Curriculum",
+   "organizer": "BlueDot Impact",
+   "url": "https://bluedot.org/courses/intro-to-tai/1/1",
+   "featured": null,
+   "featuredTagline": null,
+   "dateAdded": "2024-12-07",
+   "lastModified": "2026-02-17"
+  },
+  {
+   "id": "receLCPkFWenG2oRw",
+   "name": "Introduction to AI Safety",
+   "description": "Video course on malicious use, competitive pressures, loss of control, and governance. Abridged and updated version of the AI Safety, Ethics, and Society (AISES) textbook.",
+   "category": [
+    "General intro"
+   ],
+   "courseType": "Curriculum",
+   "organizer": "Center for AI Safety (CAIS)",
+   "url": "https://www.coursera.org/learn/intro-to-ai-safety",
+   "featured": null,
+   "featuredTagline": null,
+   "dateAdded": "2026-10-04",
+   "lastModified": "2026-11-19"
+  },
+  {
+   "id": "recTrVZ0stUpX4892",
+   "name": "Introduction to AI Safety",
+   "description": "What is safe AI, and how do we make it? This Stanford University course explores that question, focusing on the technical challenges of creating reliable, ethical, and aligned AI systems.",
+   "category": [
+    "General intro",
+    "Technical alignment"
+   ],
+   "courseType": "Curriculum",
+   "organizer": "Stanford University",
+   "url": "https://web.stanford.edu/class/cs120/",
+   "featured": null,
+   "featuredTagline": null,
+   "dateAdded": "2023-09-02",
+   "lastModified": "2026-09-07"
+  },
+  {
+   "id": "recbzci6eRoFiCT5N",
+   "name": "Introduction to Cooperative AI",
+   "description": "A primer on cooperative AI, a research field focused on improving the cooperative intelligence of advanced AI for the benefit of all.",
+   "category": [
+    "General intro"
+   ],
+   "courseType": "Curriculum",
+   "organizer": "Cooperative AI Foundation (CAIF)",
+   "url": "https://www.cooperativeai.com/curriculum/1-what-is-cooperative-ai",
+   "featured": null,
+   "featuredTagline": null,
+   "dateAdded": "2024-12-07",
+   "lastModified": "2026-11-03"
+  },
+  {
+   "id": "recNY6xrS2FNQ1GPb",
+   "name": "Introduction to ML Safety",
+   "description": "PhD-level survey course on technical ML safety. Covers various technical topics to reduce existential risks from AI, including robustness, monitoring, control, and systemic safety.",
+   "category": [
+    "Technical alignment"
+   ],
+   "courseType": "Curriculum",
+   "organizer": "Center for AI Safety (CAIS)",
+   "url": "https://course.mlsafety.org/about",
+   "featured": null,
+   "featuredTagline": null,
+   "dateAdded": "2023-08-27",
+   "lastModified": "2026-09-07"
+  },
+  {
+   "id": "recCVVSnF81XTP6x8",
+   "name": "Key Phenomena in AI Risk",
+   "description": "Focused on introducing people to AI risk factors from misdirected optimization or consequentialist cognition, aiming to remain largely agnostic of solution paradigms.",
+   "category": [
+    "Technical alignment"
+   ],
+   "courseType": "Curriculum",
+   "organizer": "Principles of Intelligence",
+   "url": "https://docs.google.com/document/d/1HGzMBMXQD9w9K32scqCoSmZNGbxLJE8-siPlonTQz6s/edit",
+   "featured": null,
+   "featuredTagline": null,
+   "dateAdded": "2024-06-03",
+   "lastModified": "2025-12-17"
+  },
+  {
+   "id": "recoqOSCNBqrc08R0",
+   "name": "Language Models and Intelligent Agentic Systems",
+   "description": "Series of 16 lectures explaining how language model systems are built, in order to understand and predict their behavior.",
+   "category": [
+    "Technical alignment"
+   ],
+   "courseType": "Curriculum",
+   "organizer": "Meridian and C2D3",
+   "url": "https://www.meridiancambridge.org/language-models-course",
+   "featured": null,
+   "featuredTagline": null,
+   "dateAdded": "2025-05-05",
+   "lastModified": "2026-10-13"
+  },
+  {
+   "id": "reckOGS3UgfDdYAM4",
+   "name": "Learn Mechanistic Interpretability",
+   "description": "Curriculum on mechanistic interpretability, from transformer foundations through probing, steering, sparse autoencoders, and circuit finding.",
+   "category": [
+    "Technical alignment"
+   ],
+   "courseType": "Curriculum",
+   "organizer": "Iván Arcuschin",
+   "url": "https://learnmechinterp.com/",
+   "featured": null,
+   "featuredTagline": null,
+   "dateAdded": "2026-06-24",
+   "lastModified": "2026-11-27"
+  },
+  {
+   "id": "recW6RYSFj8Tk6m9D",
+   "name": "Learning-Theoretic Agenda Reading List",
+   "description": "Vanessa Kosoy's math-heavy reading list for people interested in studying the learning-theoretic agenda.",
+   "category": [
+    "Technical alignment"
+   ],
+   "courseType": "Reading list",
+   "organizer": "Vanessa Kosoy",
+   "url": "https://www.alignmentforum.org/posts/fsGEyCYhqs7AWwdCe/learning-theoretic-agenda-reading-list",
+   "featured": null,
+   "featuredTagline": null,
+   "dateAdded": "2024-01-24",
+   "lastModified": "2026-03-30"
+  },
+  {
+   "id": "recToxLKCLu8WlnLW",
+   "name": "MATS AI Safety Strategy Curriculum",
+   "description": "As part of their program, MATS runs a series of discussion groups focused on topics relevant to prioritizing research in AI safety. This is the curriculum.",
+   "category": [
+    "Technical alignment",
+    "Governance"
+   ],
+   "courseType": "Curriculum",
+   "organizer": "ML Alignment & Theory Scholars (MATS)",
+   "url": "https://www.lesswrong.com/posts/rhEXTkDmssrHBNrfS/mats-ai-safety-strategy-curriculum-v2",
+   "featured": null,
+   "featuredTagline": null,
+   "dateAdded": "2024-10-14",
+   "lastModified": "2026-12-10"
+  },
+  {
+   "id": "recHexVoYAmTUrWdD",
+   "name": "Medium Level AI Governance Reading List",
+   "description": "Readings for people who have done an intro course, grouped by priority. Includes project-specific lists on China, verification, and consumer hardware.",
+   "category": [
+    "Governance",
+    "Strategy"
+   ],
+   "courseType": "Reading list",
+   "organizer": "Aaron Scher",
+   "url": "https://docs.google.com/document/d/1omutl0zbdfSBTLG8diD3VdvAtBvfox3ebIF6IfX0vBU/edit",
+   "featured": null,
+   "featuredTagline": null,
+   "dateAdded": "2026-09-10",
+   "lastModified": "2026-11-27"
+  },
+  {
+   "id": "rec8z75w0ZThdjUoN",
+   "name": "Reading What We Can",
+   "description": "Collection of books and articles for a 20 day reading challenge. Covers AI safety basics, ML engineering, ML upskilling, and AI safety-relevant sci-fi.",
+   "category": [
+    "General intro"
+   ],
+   "courseType": "Reading list",
+   "organizer": "Esben Kran",
+   "url": "https://readingwhatwecan.com/",
+   "featured": null,
+   "featuredTagline": null,
+   "dateAdded": "2024-06-03",
+   "lastModified": "2026-09-06"
+  },
+  {
+   "id": "recj4nZWRBwumghO5",
+   "name": "Tracks @ XLab",
+   "description": "A technical track on AI control and a governance track on verifying international AI agreements – with primary literature, interactive demos, and writing practice.",
+   "category": [
+    "Technical alignment",
+    "Governance"
+   ],
+   "courseType": "Curriculum",
+   "organizer": "UChicago Existential Risk Laboratory (XLab)",
+   "url": "https://aisafetytracks.com/",
+   "featured": null,
+   "featuredTagline": null,
+   "dateAdded": "2026-09-12",
+   "lastModified": "2026-10-30"
+  },
+  {
+   "id": "reca0Ie6vyH9gIXqe",
+   "name": "UChicago XLab AI Security Guide",
+   "description": "Introduces AI security research through five sections covering adversarial examples, jailbreaking, model tampering, data poisoning, and information extraction.",
+   "category": [
+    "Technical alignment"
+   ],
+   "courseType": "Curriculum",
+   "organizer": "UChicago Existential Risk Laboratory (XLab)",
+   "url": "https://xlabaisecurity.com/getting-started/welcome/",
+   "featured": null,
+   "featuredTagline": null,
+   "dateAdded": "2026-07-01",
+   "lastModified": "2026-08-17"
+  },
+  {
+   "id": "rec66S6FQkUp8GC6X",
+   "name": "Victoria Krakovna: AI Alignment Resources",
+   "description": "Intended to help people get up to speed on the main ideas in AI alignment i.e. ensuring advanced AI systems do what we want them to do.",
+   "category": [
+    "Technical alignment"
+   ],
+   "courseType": "Reading list",
+   "organizer": "Victoria Krakovna",
+   "url": "https://vkrakovna.wordpress.com/ai-safety-resources/",
+   "featured": null,
+   "featuredTagline": null,
+   "dateAdded": "2023-08-27",
+   "lastModified": "2026-09-06"
+  }
+ ]
+}

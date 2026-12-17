@@ -18,20 +18,26 @@
  },
  "classic": {
   "count": 32,
-  "citations_updated": null,
-  "links": null,
-  "links_checked": null
+  "citations_updated": "2026-12-17",
+  "links": {
+   "ok": 34,
+   "suspect": 0,
+   "broken": 0,
+   "unknown": 3,
+   "error": 0
+  },
+  "links_checked": "2026-12-17"
  },
  "intro": {
   "curated": 5,
-  "courses": 0,
-  "updated": null
+  "courses": 34,
+  "updated": "2026-12-17"
  },
  "fellowships": {
-  "count": 0,
-  "open": 0,
-  "upcoming": 0,
-  "updated": null
+  "count": 134,
+  "open": 23,
+  "upcoming": 2,
+  "updated": "2026-12-17"
  },
  "errors": []
 }

@@ -1,0 +1,139 @@
+{
+ "source": "Semantic Scholar Graph API",
+ "fetched_on": "2026-12-17",
+ "note": "arXiv のリンクを持つ論文だけ",
+ "papers": {
+  "K0001": {
+   "citations": 26889,
+   "influential": 2605,
+   "s2_url": "https://www.semanticscholar.org/paper/d766bffc357127e0dc86dd69561d5aeb520d6f4c",
+   "arxiv": "2203.02155"
+  },
+  "K0002": {
+   "citations": 4217,
+   "influential": 287,
+   "s2_url": "https://www.semanticscholar.org/paper/3936fd3c6187f606c6e4e2e20b196dbc41cc4654",
+   "arxiv": "2212.08073"
+  },
+  "K0003": {
+   "citations": 70,
+   "influential": 1,
+   "s2_url": "https://www.semanticscholar.org/paper/50d1eeb8678a267d4759bd7418457998c0135d90",
+   "arxiv": "2311.14125"
+  },
+  "K0004": {
+   "citations": 271,
+   "influential": 13,
+   "s2_url": "https://www.semanticscholar.org/paper/dee7d1a1f04d221e1b49d45ae5b78a544d4ef54a",
+   "arxiv": "2503.14499"
+  },
+  "K0005": {
+   "citations": 412,
+   "influential": 35,
+   "s2_url": "https://www.semanticscholar.org/paper/af659592c2bc43309aaf856eacfeadebeb421427",
+   "arxiv": "2412.04984"
+  },
+  "K0008": {
+   "citations": 503,
+   "influential": 17,
+   "s2_url": "https://www.semanticscholar.org/paper/927a5203363fc9c8ba48599dc749cf0cc647444b",
+   "arxiv": "2202.05924"
+  },
+  "K0009": {
+   "citations": 357,
+   "influential": 23,
+   "s2_url": "https://www.semanticscholar.org/paper/cb9c6ddc24457070d25506937c780c084337d128",
+   "arxiv": "2306.12001"
+  },
+  "K0010": {
+   "citations": 350,
+   "influential": 39,
+   "s2_url": "https://www.semanticscholar.org/paper/fbd13beeb4706fb3b07b8bd22a16f0504683fcf3",
+   "arxiv": "2312.06942"
+  },
+  "K0011": {
+   "citations": 249,
+   "influential": 8,
+   "s2_url": "https://www.semanticscholar.org/paper/808dec0828a74fecab07a497c10cd93e3748a5e2",
+   "arxiv": "1611.08219"
+  },
+  "K0014": {
+   "citations": 1967,
+   "influential": 145,
+   "s2_url": "https://www.semanticscholar.org/paper/edb548fe7574d99454b352ffdb61bca93c3072ba",
+   "arxiv": "2309.08600"
+  },
+  "K0016": {
+   "citations": 3832,
+   "influential": 173,
+   "s2_url": "https://www.semanticscholar.org/paper/e86f71ca2948d17b003a5f068db1ecb2b77827f7",
+   "arxiv": "1606.06565"
+  },
+  "K0017": {
+   "citations": 6578,
+   "influential": 708,
+   "s2_url": "https://www.semanticscholar.org/paper/5bbb6f9a8204eb13070b6f033e61c84ef8ee68dd",
+   "arxiv": "1706.03741"
+  },
+  "K0018": {
+   "citations": 549,
+   "influential": 36,
+   "s2_url": "https://www.semanticscholar.org/paper/5a5a1d666e4b7b933bc5aafbbadf179bc447ee67",
+   "arxiv": "1805.00899"
+  },
+  "K0019": {
+   "citations": 363,
+   "influential": 27,
+   "s2_url": "https://www.semanticscholar.org/paper/7ee12d3bf8e0ce20d281b4550e39a1ee53839452",
+   "arxiv": "1906.01820"
+  },
+  "K0020": {
+   "citations": 385,
+   "influential": 25,
+   "s2_url": "https://www.semanticscholar.org/paper/eef33138ee3fbef970c74697b46acf60462d690c",
+   "arxiv": "2209.00626"
+  },
+  "K0021": {
+   "citations": 429,
+   "influential": 19,
+   "s2_url": "https://www.semanticscholar.org/paper/05c2e1ee203be217f100d2da05bdcc52004f00b6",
+   "arxiv": "2109.13916"
+  },
+  "K0022": {
+   "citations": 181,
+   "influential": 14,
+   "s2_url": "https://www.semanticscholar.org/paper/06f5d950699f4e5484786e59177201463cbba254",
+   "arxiv": "2105.14111"
+  },
+  "K0027": {
+   "citations": 1550,
+   "influential": 229,
+   "s2_url": "https://www.semanticscholar.org/paper/6edd112383ad494f5f2eba72b6f4ffae122ce61f",
+   "arxiv": "2211.00593"
+  },
+  "K0029": {
+   "citations": 1065,
+   "influential": 78,
+   "s2_url": "https://www.semanticscholar.org/paper/89c3bd70ad33c4f8832f00ab98872b77861ee0ec",
+   "arxiv": "2212.03827"
+  },
+  "K0030": {
+   "citations": 627,
+   "influential": 74,
+   "s2_url": "https://www.semanticscholar.org/paper/6b97aa78bcdb88548c44e7e1671c0ed37ed37976",
+   "arxiv": "2312.09390"
+  },
+  "K0031": {
+   "citations": 723,
+   "influential": 65,
+   "s2_url": "https://www.semanticscholar.org/paper/9363e8e1fe2be2a13b4d6f5fc61bbaed14ab9a23",
+   "arxiv": "2401.05566"
+  },
+  "K0032": {
+   "citations": 451,
+   "influential": 44,
+   "s2_url": "https://www.semanticscholar.org/paper/eba762de9b2120f778b6ccd6c26d3ba00b6f73b5",
+   "arxiv": "2412.14093"
+  }
+ }
+}

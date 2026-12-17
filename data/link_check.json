@@ -1,0 +1,308 @@
+{
+ "checked_on": "2026-12-17",
+ "counts": {
+  "ok": 34,
+  "suspect": 0,
+  "broken": 0,
+  "unknown": 3,
+  "error": 0
+ },
+ "results": [
+  {
+   "id": "K0001",
+   "title": "Training language models to follow instructions with human feedback",
+   "url": "https://arxiv.org/abs/2203.02155",
+   "status": 200,
+   "result": "ok",
+   "checked_on": "2026-12-17"
+  },
+  {
+   "id": "K0002",
+   "title": "Constitutional AI: Harmlessness from AI Feedback",
+   "url": "https://arxiv.org/abs/2212.08073",
+   "status": 200,
+   "result": "ok",
+   "checked_on": "2026-12-17"
+  },
+  {
+   "id": "K0003",
+   "title": "Scalable AI Safety via Doubly-Efficient Debate",
+   "url": "https://arxiv.org/abs/2311.14125",
+   "status": 200,
+   "result": "ok",
+   "checked_on": "2026-12-17"
+  },
+  {
+   "id": "K0004",
+   "title": "Measuring AI Ability to Complete Long Software Tasks",
+   "url": "https://arxiv.org/abs/2503.14499",
+   "status": 200,
+   "result": "ok",
+   "checked_on": "2026-12-17"
+  },
+  {
+   "id": "K0005",
+   "title": "Frontier Models are Capable of In-context Scheming",
+   "url": "https://arxiv.org/abs/2412.04984",
+   "status": 200,
+   "result": "ok",
+   "checked_on": "2026-12-17"
+  },
+  {
+   "id": "K0006",
+   "title": "Introducing Docent",
+   "url": "https://transluce.org/docent/blog/introducing-docent",
+   "status": 200,
+   "result": "ok",
+   "checked_on": "2026-12-17"
+  },
+  {
+   "id": "K0007",
+   "title": "Interpreting Language Model Parameters",
+   "url": "https://www.goodfire.com/research/interpreting-lm-parameters",
+   "status": 200,
+   "result": "ok",
+   "checked_on": "2026-12-17"
+  },
+  {
+   "id": "K0008",
+   "title": "Compute Trends Across Three Eras of Machine Learning",
+   "url": "https://arxiv.org/abs/2202.05924",
+   "status": 200,
+   "result": "ok",
+   "checked_on": "2026-12-17"
+  },
+  {
+   "id": "K0009",
+   "title": "An Overview of Catastrophic AI Risks",
+   "url": "https://arxiv.org/abs/2306.12001",
+   "status": 200,
+   "result": "ok",
+   "checked_on": "2026-12-17"
+  },
+  {
+   "id": "K0010",
+   "title": "AI Control: Improving Safety Despite Intentional Subversion",
+   "url": "https://arxiv.org/abs/2312.06942",
+   "status": 200,
+   "result": "ok",
+   "checked_on": "2026-12-17"
+  },
+  {
+   "id": "K0011",
+   "title": "The Off-Switch Game",
+   "url": "https://arxiv.org/abs/1611.08219",
+   "status": 200,
+   "result": "ok",
+   "checked_on": "2026-12-17"
+  },
+  {
+   "id": "K0012",
+   "title": "Emergent Misalignment: Narrow finetuning can produce broadly misaligned LLMs",
+   "url": "https://arxiv.org/abs/2502.17424",
+   "status": 200,
+   "result": "ok",
+   "checked_on": "2026-12-17"
+  },
+  {
+   "id": "K0013",
+   "title": "Formalizing Hironaka's resolution of singularities",
+   "url": "https://resolution.org/post/formalizing-resolution-of-singularities",
+   "status": 200,
+   "result": "ok",
+   "checked_on": "2026-12-17"
+  },
+  {
+   "id": "K0014",
+   "title": "Sparse Autoencoders Find Highly Interpretable Features in Language Models",
+   "url": "https://arxiv.org/abs/2309.08600",
+   "status": 200,
+   "result": "ok",
+   "checked_on": "2026-12-17"
+  },
+  {
+   "id": "K0015",
+   "title": "AI Safety Needs Social Scientists",
+   "url": "https://distill.pub/2019/safety-needs-social-scientists/",
+   "status": 200,
+   "result": "ok",
+   "checked_on": "2026-12-17"
+  },
+  {
+   "id": "K0016",
+   "title": "Concrete Problems in AI Safety",
+   "url": "https://arxiv.org/abs/1606.06565",
+   "status": 200,
+   "result": "ok",
+   "checked_on": "2026-12-17"
+  },
+  {
+   "id": "K0017",
+   "title": "Deep reinforcement learning from human preferences",
+   "url": "https://arxiv.org/abs/1706.03741",
+   "status": 200,
+   "result": "ok",
+   "checked_on": "2026-12-17"
+  },
+  {
+   "id": "K0018",
+   "title": "AI safety via debate",
+   "url": "https://arxiv.org/abs/1805.00899",
+   "status": 200,
+   "result": "ok",
+   "checked_on": "2026-12-17"
+  },
+  {
+   "id": "K0019",
+   "title": "Risks from Learned Optimization in Advanced Machine Learning Systems",
+   "url": "https://arxiv.org/abs/1906.01820",
+   "status": 200,
+   "result": "ok",
+   "checked_on": "2026-12-17"
+  },
+  {
+   "id": "K0020",
+   "title": "The Alignment Problem from a Deep Learning Perspective",
+   "url": "https://arxiv.org/abs/2209.00626",
+   "status": 200,
+   "result": "ok",
+   "checked_on": "2026-12-17"
+  },
+  {
+   "id": "K0021",
+   "title": "Unsolved Problems in ML Safety",
+   "url": "https://arxiv.org/abs/2109.13916",
+   "status": 200,
+   "result": "ok",
+   "checked_on": "2026-12-17"
+  },
+  {
+   "id": "K0022",
+   "title": "Goal Misgeneralization in Deep Reinforcement Learning",
+   "url": "https://arxiv.org/abs/2105.14111",
+   "status": 200,
+   "result": "ok",
+   "checked_on": "2026-12-17"
+  },
+  {
+   "id": "K0023",
+   "title": "Zoom In: An Introduction to Circuits",
+   "url": "https://distill.pub/2020/circuits/zoom-in/",
+   "status": 200,
+   "result": "ok",
+   "checked_on": "2026-12-17"
+  },
+  {
+   "id": "K0024",
+   "title": "A Mathematical Framework for Transformer Circuits",
+   "url": "https://transformer-circuits.pub/2021/framework/",
+   "status": 200,
+   "result": "ok",
+   "checked_on": "2026-12-17"
+  },
+  {
+   "id": "K0025",
+   "title": "Toy Models of Superposition",
+   "url": "https://transformer-circuits.pub/2022/toy_model/",
+   "status": 200,
+   "result": "ok",
+   "checked_on": "2026-12-17"
+  },
+  {
+   "id": "K0026",
+   "title": "In-context Learning and Induction Heads",
+   "url": "https://transformer-circuits.pub/2022/in-context-learning-and-induction-heads/",
+   "status": 200,
+   "result": "ok",
+   "checked_on": "2026-12-17"
+  },
+  {
+   "id": "K0027",
+   "title": "Interpretability in the Wild: a Circuit for Indirect Object Identification in GPT-2 small",
+   "url": "https://arxiv.org/abs/2211.00593",
+   "status": 200,
+   "result": "ok",
+   "checked_on": "2026-12-17"
+  },
+  {
+   "id": "K0028",
+   "title": "Towards Monosemanticity: Decomposing Language Models With Dictionary Learning",
+   "url": "https://transformer-circuits.pub/2023/monosemantic-features/",
+   "status": 200,
+   "result": "ok",
+   "checked_on": "2026-12-17"
+  },
+  {
+   "id": "K0029",
+   "title": "Discovering Latent Knowledge in Language Models Without Supervision",
+   "url": "https://arxiv.org/abs/2212.03827",
+   "status": 200,
+   "result": "ok",
+   "checked_on": "2026-12-17"
+  },
+  {
+   "id": "K0030",
+   "title": "Weak-to-Strong Generalization: Eliciting Strong Capabilities With Weak Supervision",
+   "url": "https://arxiv.org/abs/2312.09390",
+   "status": 200,
+   "result": "ok",
+   "checked_on": "2026-12-17"
+  },
+  {
+   "id": "K0031",
+   "title": "Sleeper Agents: Training Deceptive LLMs that Persist Through Safety Training",
+   "url": "https://arxiv.org/abs/2401.05566",
+   "status": 200,
+   "result": "ok",
+   "checked_on": "2026-12-17"
+  },
+  {
+   "id": "K0032",
+   "title": "Alignment faking in large language models",
+   "url": "https://arxiv.org/abs/2412.14093",
+   "status": 200,
+   "result": "ok",
+   "checked_on": "2026-12-17"
+  },
+  {
+   "id": "I0001",
+   "title": "How To Become A Mechanistic Interpretability Researcher",
+   "url": "https://www.lesswrong.com/posts/jP9KDyMkchuv6tHwm/how-to-become-a-mechanistic-interpretability-researcher",
+   "status": 429,
+   "result": "unknown",
+   "checked_on": "2026-12-17"
+  },
+  {
+   "id": "I0002",
+   "title": "An Extremely Opinionated Annotated List of My Favourite Mechanistic Interpretability Papers v2",
+   "url": "https://www.lesswrong.com/posts/NfFST5Mio7BCAQHPA/an-extremely-opinionated-annotated-list-of-my-favourite",
+   "status": 429,
+   "result": "unknown",
+   "checked_on": "2026-12-17"
+  },
+  {
+   "id": "I0003",
+   "title": "Concrete Steps to Get Started in Transformer Mechanistic Interpretability",
+   "url": "https://www.lesswrong.com/posts/9ezkEb9oGvEi6WoB3/concrete-steps-to-get-started-in-transformer-mechanistic",
+   "status": 429,
+   "result": "unknown",
+   "checked_on": "2026-12-17"
+  },
+  {
+   "id": "I0004",
+   "title": "A Comprehensive Mechanistic Interpretability Explainer & Glossary",
+   "url": "https://neelnanda.io/mechanistic-interpretability/glossary",
+   "status": 200,
+   "result": "ok",
+   "checked_on": "2026-12-17"
+  },
+  {
+   "id": "I0005",
+   "title": "ARENA curriculum（AI safety の実装演習）",
+   "url": "https://www.arena.education/curriculum",
+   "status": 200,
+   "result": "ok",
+   "checked_on": "2026-12-17"
+  }
+ ]
+}
