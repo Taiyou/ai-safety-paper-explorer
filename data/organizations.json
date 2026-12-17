@@ -1,0 +1,5171 @@
+{
+ "meta": {
+  "source": "AISafety.com",
+  "source_url": "https://aisafety.com/map",
+  "api": "https://aisafety.com/api/v1/organizations",
+  "license": "CC-BY-4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "attribution": "AISafety.com",
+  "api_generated_at": "2026-12-17T15:43:49.185Z",
+  "fetched_on": "2026-12-17"
+ },
+ "items": [
+  {
+   "id": "recAE2zq77pzgbkuO",
+   "name": "80,000 Hours Podcast",
+   "shortName": "80k Podcast",
+   "description": "In-depth conversations about the world’s most pressing problems – including AI safety – and what you can do to help solve them.",
+   "category": [
+    "Podcast"
+   ],
+   "status": "Active",
+   "scale": "Large",
+   "url": "https://80000hours.org/podcast/",
+   "lastModified": "2026-11-03"
+  },
+  {
+   "id": "recUIFklE1pSyQ6Yh",
+   "name": "AE Studio",
+   "shortName": "AE Studio",
+   "description": "Large team taking a 'Neglected Approaches' approach to alignment, tackling the problem from multiple, often overlooked angles in both technical and policy domains.",
+   "category": [
+    "Conceptual research",
+    "Empirical research",
+    "Governance"
+   ],
+   "status": "Active",
+   "scale": "Large",
+   "url": "https://www.ae.studio/alignment",
+   "lastModified": "2026-12-11"
+  },
+  {
+   "id": "reclG5oJwHwHlunCC",
+   "name": "AI Alignment Forum",
+   "shortName": "Alignment Forum",
+   "description": "Hub for researchers to discuss all ideas related to AI safety. Discussion ranges from technical models of agency to the strategic landscape, and everything in between.",
+   "category": [
+    "Conceptual research",
+    "Empirical research",
+    "Governance",
+    "Strategy"
+   ],
+   "status": "Active",
+   "scale": "Large",
+   "url": "https://www.alignmentforum.org/",
+   "lastModified": "2026-10-07"
+  },
+  {
+   "id": "recE1ypVXYFwnqHOK",
+   "name": "AI Safety Tactical Opportunities Fund (AISTOF)",
+   "shortName": "AISTOF",
+   "description": "Pooled multi-donor fund structured to be fast and rapidly capture emerging opportunities. Managed by JueYan Zhang.",
+   "category": [
+    "Funding"
+   ],
+   "status": "Active",
+   "scale": "Large",
+   "url": "https://manifund.org/JueYan",
+   "lastModified": "2026-08-18"
+  },
+  {
+   "id": "recroFSoc9CR5h2xt",
+   "name": "AISafety.com",
+   "shortName": "AISafety.com",
+   "description": "Hub for key resources for the AI safety community, including directories of courses, jobs, upcoming events and training programs etc. – and this map!",
+   "category": [
+    "Resource"
+   ],
+   "status": "Active",
+   "scale": "Large",
+   "url": "https://www.aisafety.com/",
+   "lastModified": "2026-06-05"
+  },
+  {
+   "id": "recBIMUt5Ajf52LAD",
+   "name": "AISafety.fund",
+   "shortName": "AISafety.fund",
+   "description": "Tracks who funds AI safety, how much, and where to apply. Includes grant data, money flow charts, funder ratings, donation advice, and a tool matching projects to funders.",
+   "category": [
+    "Funding"
+   ],
+   "status": "Active",
+   "scale": "Large",
+   "url": "https://aisafety.fund/",
+   "lastModified": "2026-12-16"
+  },
+  {
+   "id": "recNfgTB6La6p9zXJ",
+   "name": "Alignment Ecosystem Development (AED)",
+   "shortName": "AED",
+   "description": "Building and maintaining key online resources for the AI safety community, including AISafety.com and AISafety.info. Volunteers welcome.",
+   "category": [
+    "Research support"
+   ],
+   "status": "Active",
+   "scale": "Large",
+   "url": "https://alignment.dev/",
+   "lastModified": "2025-11-14"
+  },
+  {
+   "id": "rec1fNZrfUc3FGdeR",
+   "name": "Alignment Research Center (ARC)",
+   "shortName": "ARC",
+   "description": "Research organization led by Paul Christiano trying to understand how to formalize mechanistic explanations of neural network behavior.",
+   "category": [
+    "Conceptual research"
+   ],
+   "status": "Active",
+   "scale": "Large",
+   "url": "https://www.alignment.org/",
+   "lastModified": "2026-08-26"
+  },
+  {
+   "id": "recPVZDygRIAILxId",
+   "name": "Anthropic",
+   "shortName": "Anthropic",
+   "description": "Capabilities company focusing on LLM alignment, particularly interpretability. Featuring Chris Olah, Jack Clark, and Dario Amodei. Created Claude.",
+   "category": [
+    "Capabilities research",
+    "Empirical research"
+   ],
+   "status": "Active",
+   "scale": "Large",
+   "url": "https://www.anthropic.com/",
+   "lastModified": "2026-12-10"
+  },
+  {
+   "id": "recbxGsRigpFitBsn",
+   "name": "Anthropic Fellows Program",
+   "shortName": "Anthropic Fellows",
+   "description": "Provides funding, compute, and mentorship for technical talent entering empirical AI safety research. Fellows work on scalable oversight, interpretability, and AI control.",
+   "category": [
+    "Training and education"
+   ],
+   "status": "Active",
+   "scale": "Large",
+   "url": "https://alignment.anthropic.com/2025/anthropic-fellows-program-2026/",
+   "lastModified": "2026-12-10"
+  },
+  {
+   "id": "rec5JU6kueGsnYdFr",
+   "name": "Apart Research",
+   "shortName": "Apart",
+   "description": "Accelerates AI safety research through mentorship, collaborations, and open-to-all research sprints.",
+   "category": [
+    "Research support",
+    "Career support",
+    "Training and education"
+   ],
+   "status": "Active",
+   "scale": "Large",
+   "url": "https://apartresearch.com/",
+   "lastModified": "2026-10-12"
+  },
+  {
+   "id": "reczmXqmzIQu5MyQL",
+   "name": "Arcadia Impact",
+   "shortName": "Arcadia Impact",
+   "description": "Runs various projects aimed at education, skill development, and creating pathways into impactful careers. Recently also launched a research arm.",
+   "category": [
+    "Career support",
+    "Training and education",
+    "Empirical research"
+   ],
+   "status": "Active",
+   "scale": "Large",
+   "url": "https://www.arcadiaimpact.org/",
+   "lastModified": "2026-10-07"
+  },
+  {
+   "id": "recx1oAGFjOFOhMcg",
+   "name": "Astral Codex Ten (ACX)",
+   "shortName": "ACX",
+   "description": "Blog by Scott Alexander covering many topics, including reasoning, science, ethics, economics, politics, and AI. Often posts book summaries and commentary on AI safety.",
+   "category": [
+    "Blog"
+   ],
+   "status": "Active",
+   "scale": "Large",
+   "url": "https://www.astralcodexten.com/",
+   "lastModified": "2026-04-22"
+  },
+  {
+   "id": "recgapnwMrcC9ODWz",
+   "name": "BlueDot Impact",
+   "shortName": "BlueDot",
+   "description": "Runs the standard introductory courses for people new to AI safety. Two main streams: Technical AI Safety and Frontier AI Governance. Also provides funding.",
+   "category": [
+    "Training and education",
+    "Funding"
+   ],
+   "status": "Active",
+   "scale": "Large",
+   "url": "https://bluedot.org/courses",
+   "lastModified": "2026-11-17"
+  },
+  {
+   "id": "recwmas6gv2UWihG9",
+   "name": "Center for AI Safety (CAIS)",
+   "shortName": "CAIS",
+   "description": "Conducting safety research, building the field of AI safety researchers, and advocating for safety standards.",
+   "category": [
+    "Empirical research",
+    "Conceptual research",
+    "Advocacy"
+   ],
+   "status": "Active",
+   "scale": "Large",
+   "url": "https://safe.ai/",
+   "lastModified": "2026-08-18"
+  },
+  {
+   "id": "recYXBl5nDxFCSmta",
+   "name": "Centre for Enabling EA Learning & Research (CEEALAR aka EA Hotel)",
+   "shortName": "CEEALAR",
+   "description": "Residential incubator for effective altruist researchers, founders, and career transitioners, with a strong focus on AI safety.",
+   "category": [
+    "Research support"
+   ],
+   "status": "Active",
+   "scale": "Large",
+   "url": "https://www.ceealar.org/",
+   "lastModified": "2026-08-26"
+  },
+  {
+   "id": "recjtNzKiACfMewSJ",
+   "name": "Coefficient Giving (CG)",
+   "shortName": "CG",
+   "description": "The largest funder in the existential risk space, backed primarily by Dustin Moskovitz and Cari Tuna. Previously called Open Philanthropy.",
+   "category": [
+    "Funding"
+   ],
+   "status": "Active",
+   "scale": "Large",
+   "url": "https://coefficientgiving.org/",
+   "lastModified": "2026-08-18"
+  },
+  {
+   "id": "recacCZqwQghTWga6",
+   "name": "Don't Worry about the Vase",
+   "shortName": "Zvi Mowshowitz",
+   "description": "Blog by Zvi Mowshowitz on various topics, including AI, offering detailed analysis, personal insights, and a rationalist perspective. Posts very frequently.",
+   "category": [
+    "Blog"
+   ],
+   "status": "Active",
+   "scale": "Large",
+   "url": "https://thezvi.wordpress.com/",
+   "lastModified": "2025-12-12"
+  },
+  {
+   "id": "recuBEeyljJkt7qbJ",
+   "name": "Dovetail Research Fellowship",
+   "shortName": "Dovetail Fellowship",
+   "description": "Agent foundations research program. Participants work on pure-math problems drawing on probability theory, information theory, and dynamical systems.",
+   "category": [
+    "Training and education"
+   ],
+   "status": "Active",
+   "scale": "Large",
+   "url": "https://dovetailresearch.org/jobs/",
+   "lastModified": "2026-08-25"
+  },
+  {
+   "id": "reclzY1aVNCywogcy",
+   "name": "Effective Altruism Forum",
+   "shortName": "EA Forum",
+   "description": "Forum on doing good as effectively as possible, including AI safety. Also has a podcast featuring text-to-speech narrations of top posts.",
+   "category": [
+    "Resource"
+   ],
+   "status": "Active",
+   "scale": "Large",
+   "url": "https://forum.effectivealtruism.org/topics/ai-safety",
+   "lastModified": "2026-11-19"
+  },
+  {
+   "id": "recOx0mITnUeZIPyy",
+   "name": "EquiStamp",
+   "shortName": "EquiStamp",
+   "description": "Engineering company providing evaluation implementation, data annotation, and project operations so AI safety researchers can focus on research.",
+   "category": [
+    "Research support"
+   ],
+   "status": "Active",
+   "scale": "Large",
+   "url": "https://www.equistamp.com/",
+   "lastModified": "2026-08-26"
+  },
+  {
+   "id": "rec8GPf7T5OIm3bOe",
+   "name": "Future of Life Institute (FLI)",
+   "shortName": "FLI",
+   "description": "Steering transformative technology towards benefiting life and away from extreme large-scale risks through outreach, policy advocacy, grantmaking, and event organization.",
+   "category": [
+    "Advocacy",
+    "Governance",
+    "Funding"
+   ],
+   "status": "Active",
+   "scale": "Large",
+   "url": "https://futureoflife.org/",
+   "lastModified": "2026-12-08"
+  },
+  {
+   "id": "recFTo22XLsruhsAt",
+   "name": "Google DeepMind",
+   "shortName": "DeepMind",
+   "description": "London-based capabilities company with a strong safety team, led by Demis Hassabis. Created AlphaGo, AlphaFold, and Gemini.",
+   "category": [
+    "Capabilities research",
+    "Empirical research"
+   ],
+   "status": "Active",
+   "scale": "Large",
+   "url": "https://deepmind.google/",
+   "lastModified": "2026-01-20"
+  },
+  {
+   "id": "rectmAdhG3ncZS1xe",
+   "name": "grantmaking.ai",
+   "shortName": "grantmaking.ai",
+   "description": "Public database of AI safety projects seeking funding, with community evaluations to help donors coordinate.",
+   "category": [
+    "Funding"
+   ],
+   "status": "Active",
+   "scale": "Large",
+   "url": "https://www.grantmaking.ai/",
+   "lastModified": "2026-12-11"
+  },
+  {
+   "id": "recMZK6rnVDDuONlu",
+   "name": "How to pursue a career in technical AI alignment",
+   "shortName": "Career how to",
+   "description": "A guide written for people who are familiar with the arguments for the importance of AI alignment and are considering pursuing a career working on it.",
+   "category": [
+    "Career support"
+   ],
+   "status": "Active",
+   "scale": "Large",
+   "url": "https://forum.effectivealtruism.org/posts/7WXPkpqKGKewAymJf/how-to-pursue-a-career-in-technical-ai-alignment",
+   "lastModified": "2026-11-19"
+  },
+  {
+   "id": "recoLr0EAgohpyKdL",
+   "name": "Iliad Fellowship",
+   "shortName": "Iliad Fellowship",
+   "description": "Supports mentored research in applied mathematics for alignment – aimed at PhD, postdoctoral, and similarly experienced researchers in math, physics, and related fields.",
+   "category": [
+    "Training and education"
+   ],
+   "status": "Active",
+   "scale": "Large",
+   "url": "https://www.iliad.ac/fellowship",
+   "lastModified": "2026-09-11"
+  },
+  {
+   "id": "rec7sw6GcExBIQGFt",
+   "name": "Iliad Intensive",
+   "shortName": "Iliad Intensive",
+   "description": "Introduction to technical alignment for people with strong math backgrounds. Modules span deep learning theory, interpretability, agent foundations, and safety guarantees.",
+   "category": [
+    "Training and education"
+   ],
+   "status": "Active",
+   "scale": "Large",
+   "url": "https://www.iliad.ac/intensive",
+   "lastModified": "2026-09-11"
+  },
+  {
+   "id": "recBIKJPodWWqAduf",
+   "name": "Import AI",
+   "shortName": "Import AI",
+   "description": "Weekly updates on the latest developments in AI research (including governance) written by Jack Clark, co-founder of Anthropic.",
+   "category": [
+    "Newsletter"
+   ],
+   "status": "Active",
+   "scale": "Large",
+   "url": "https://jack-clark.net/",
+   "lastModified": "2025-11-14"
+  },
+  {
+   "id": "recKXruCx6WS2Atq1",
+   "name": "Lens Academy",
+   "shortName": "Lens",
+   "description": "Online courses guiding people from first understanding why superintelligent AI could be catastrophic, to discovering what they can do about it.",
+   "category": [
+    "Training and education"
+   ],
+   "status": "Active",
+   "scale": "Large",
+   "url": "https://lensacademy.org/",
+   "lastModified": "2026-10-18"
+  },
+  {
+   "id": "recjWQsodGsXjoC62",
+   "name": "LessWrong",
+   "shortName": "LessWrong",
+   "description": "Online forum dedicated to improving human reasoning, containing a lot of AI safety content. Also has a podcast featuring text-to-speech narrations of top posts.",
+   "category": [
+    "Resource"
+   ],
+   "status": "Active",
+   "scale": "Large",
+   "url": "https://www.lesswrong.com/",
+   "lastModified": "2026-07-08"
+  },
+  {
+   "id": "reckDQLmHpVPWonhH",
+   "name": "Lightcone Commons",
+   "shortName": "Lightcone Commons",
+   "description": "Grantmaking platform coordinating large-scale philanthropy – funders split grant costs proportionally and evaluators vet applications in quarterly (soon monthly) funding rounds.",
+   "category": [
+    "Funding"
+   ],
+   "status": "Active",
+   "scale": "Large",
+   "url": "https://www.lightconecommons.com/",
+   "lastModified": "2026-11-14"
+  },
+  {
+   "id": "recLAX6NW07QYQojP",
+   "name": "Lightcone Infrastructure",
+   "shortName": "Lightcone",
+   "description": "Nonprofit maintaining LessWrong, the Alignment Forum, Lighthaven, and Lightcone Commons.",
+   "category": [
+    "Research support"
+   ],
+   "status": "Active",
+   "scale": "Large",
+   "url": "https://www.lightconeinfrastructure.com/",
+   "lastModified": "2026-12-09"
+  },
+  {
+   "id": "recOwV6eOdpNz4BAM",
+   "name": "Longview Philanthropy",
+   "shortName": "Longview",
+   "description": "Devises and executes bespoke giving strategies for major donors, working with them at all stages of their giving journey.",
+   "category": [
+    "Funding"
+   ],
+   "status": "Active",
+   "scale": "Large",
+   "url": "https://www.longview.org/",
+   "lastModified": "2026-08-18"
+  },
+  {
+   "id": "recXntPL2fo3byAIi",
+   "name": "Machine Alignment, Transparency, and Security (MATS)",
+   "shortName": "MATS",
+   "description": "Research program connecting talented scholars with top mentors in AI safety. Involves 12 weeks onsite mentored research and, if selected, 6–12 months extended research.",
+   "category": [
+    "Training and education"
+   ],
+   "status": "Active",
+   "scale": "Large",
+   "url": "https://www.matsprogram.org/",
+   "lastModified": "2026-12-10"
+  },
+  {
+   "id": "recsyTqutuAgXYkvS",
+   "name": "Machine Intelligence Research Institute (MIRI)",
+   "shortName": "MIRI",
+   "description": "The original AI safety technical research organization, co-founded by Eliezer Yudkowsky. Now focusing on policy and public outreach.",
+   "category": [
+    "Governance",
+    "Advocacy",
+    "Conceptual research"
+   ],
+   "status": "Active",
+   "scale": "Large",
+   "url": "https://intelligence.org/",
+   "lastModified": "2026-08-26"
+  },
+  {
+   "id": "recJsA5LtCmwv7fog",
+   "name": "Manifund",
+   "shortName": "Manifund",
+   "description": "Marketplace for funding new charities, including in AI safety. Users can find impactful projects, buy impact certificates, and weigh in on what gets funded.",
+   "category": [
+    "Funding"
+   ],
+   "status": "Active",
+   "scale": "Large",
+   "url": "https://manifund.org/",
+   "lastModified": "2026-08-18"
+  },
+  {
+   "id": "reciUtvooRrLfSwvJ",
+   "name": "Model Evaluation & Threat Research (METR)",
+   "shortName": "METR",
+   "description": "Researching, developing, and running evaluations of AI capabilities, including broad autonomous capabilities and the ability of AI systems to conduct AI R&D.",
+   "category": [
+    "Empirical research"
+   ],
+   "status": "Active",
+   "scale": "Large",
+   "url": "https://metr.org/",
+   "lastModified": "2026-06-13"
+  },
+  {
+   "id": "recyU6O8YWjdIULO1",
+   "name": "OpenAI",
+   "shortName": "OpenAI",
+   "description": "Capabilities company that created ChatGPT, led by Sam Altman. Throughout 2024, roughly half of then-employed AI safety researchers left the company.",
+   "category": [
+    "Capabilities research",
+    "Empirical research"
+   ],
+   "status": "Active",
+   "scale": "Large",
+   "url": "https://openai.com/",
+   "lastModified": "2025-11-11"
+  },
+  {
+   "id": "rectyfJ5f7rUrM846",
+   "name": "PauseAI",
+   "shortName": "PauseAI",
+   "description": "Campaign group aiming to convince governments to pause AI development – through public outreach, engaging with decision-makers, and organizing protests.",
+   "category": [
+    "Advocacy"
+   ],
+   "status": "Active",
+   "scale": "Large",
+   "url": "https://pauseai.info",
+   "lastModified": "2026-09-07"
+  },
+  {
+   "id": "recI9VNfzkvCAUnkr",
+   "name": "PIBBSS Fellowship",
+   "shortName": "PIBBSS",
+   "description": "3-month interdisciplinary program run by Princint connecting researchers from diverse fields with AI safety mentors, in order to help them transition their career to AI safety.",
+   "category": [
+    "Training and education"
+   ],
+   "status": "Active",
+   "scale": "Large",
+   "url": "https://princint.ai/programs/fellowship/",
+   "lastModified": "2026-08-25"
+  },
+  {
+   "id": "recjXi6t9PblNq8oG",
+   "name": "Rational Animations",
+   "shortName": "Rational Animations",
+   "description": "Animated videos aiming to foster good thinking, promote altruistic causes, and help ensure humanity's future goes well – particularly regarding AI safety.",
+   "category": [
+    "Video"
+   ],
+   "status": "Active",
+   "scale": "Large",
+   "url": "https://www.youtube.com/@RationalAnimations",
+   "lastModified": "2026-07-08"
+  },
+  {
+   "id": "recPnabpsGcABJlqD",
+   "name": "Redwood Research",
+   "shortName": "Redwood Research",
+   "description": "Nonprofit researching AI control and alignment faking. Also consults governments and AI companies on AI safety practices.",
+   "category": [
+    "Empirical research"
+   ],
+   "status": "Active",
+   "scale": "Large",
+   "url": "https://www.redwoodresearch.org/",
+   "lastModified": "2025-11-19"
+  },
+  {
+   "id": "rec0CkssnRNPsMrvs",
+   "name": "Resolution",
+   "shortName": "Resolution",
+   "description": "Nonprofit founded by Geoffrey Irving, former Chief Scientist of UK AISI, using theory plus automation to pursue higher-confidence approaches to aligning superintelligent AI.",
+   "category": [
+    "Conceptual research",
+    "Empirical research"
+   ],
+   "status": "Active",
+   "scale": "Large",
+   "url": "https://resolution.org/",
+   "lastModified": "2026-07-02"
+  },
+  {
+   "id": "recvev5vXHAstrobr",
+   "name": "Robert Miles",
+   "shortName": "Rob Miles",
+   "description": "The most popular AI safety education channel, explaining technical alignment concepts to general audiences through accessible explainer videos.",
+   "category": [
+    "Video"
+   ],
+   "status": "Active",
+   "scale": "Large",
+   "url": "https://www.youtube.com/@RobertMilesAI",
+   "lastModified": "2026-07-30"
+  },
+  {
+   "id": "rec0VdTvyeKGxLlPI",
+   "name": "Transformative AI Fund (TAIF)",
+   "shortName": "TAIF",
+   "description": "Funds new projects addressing transformative AI, with grants typically $10k-$150k. Run by Effective Altruism Funds. Replaced the Long-Term Future Fund (LTFF).",
+   "category": [
+    "Funding"
+   ],
+   "status": "Active",
+   "scale": "Large",
+   "url": "https://funds.effectivealtruism.org/funds/transformative-ai",
+   "lastModified": "2026-08-18"
+  },
+  {
+   "id": "recNr9BGEX6zR7d7n",
+   "name": "Transformer",
+   "shortName": "Transformer",
+   "description": "Aiming to help decision-makers understand what’s happening in AI and why it matters – through news roundups, explainers, features, and opinion pieces.",
+   "category": [
+    "Newsletter"
+   ],
+   "status": "Active",
+   "scale": "Large",
+   "url": "https://www.transformernews.ai/",
+   "lastModified": "2026-07-02"
+  },
+  {
+   "id": "reclqBoPvC4NeFxYP",
+   "name": "UK AI Security Institute (UK AISI)",
+   "shortName": "UK AISI",
+   "description": "UK government organization conducting research and building infrastructure to test the safety of advanced AI and measure its impacts. Also working to shape global policy.",
+   "category": [
+    "Governance",
+    "Empirical research"
+   ],
+   "status": "Active",
+   "scale": "Large",
+   "url": "https://www.aisi.gov.uk/",
+   "lastModified": "2026-11-17"
+  },
+  {
+   "id": "recxJ6znEexQuKfer",
+   "name": "5050",
+   "shortName": "5050",
+   "description": "12/14-week program run by Fifty Years, helping scientists and engineers build startups working on AI safety.",
+   "category": [
+    "Research support"
+   ],
+   "status": "Active",
+   "scale": "Small",
+   "url": "https://www.fiftyyears.com/5050/ai",
+   "lastModified": "2026-08-26"
+  },
+  {
+   "id": "reck35wdHUs7FMqXs",
+   "name": "80,000 Hours Job Board",
+   "shortName": "80k Job Board",
+   "description": "Curated list of job posts around the world tackling pressing problems, including AI safety. Also has a newsletter.",
+   "category": [
+    "Career support"
+   ],
+   "status": "Active",
+   "scale": "Medium",
+   "url": "https://jobs.80000hours.org/?refinementList%5Btags_area%5D%5B0%5D=AI%20safety%20%26%20policy",
+   "lastModified": "2025-10-19"
+  },
+  {
+   "id": "recAmd4Fy8LUf3Fsb",
+   "name": "80,000 Hours Problem Profile",
+   "shortName": "80k Problem Profile",
+   "description": "Regularly-updated article with motivation and advice around pursuing a career in AI safety.",
+   "category": [
+    "Career support"
+   ],
+   "status": "Active",
+   "scale": "Medium",
+   "url": "https://80000hours.org/problem-profiles/loss-of-control/",
+   "lastModified": "2026-09-09"
+  },
+  {
+   "id": "recMOrD7TaBI9BgsB",
+   "name": "Advanced Research + Invention Agency (ARIA)",
+   "shortName": "ARIA",
+   "description": "UK government R&D funding agency aiming to unlock scientific and technological breakthroughs that benefit everyone. Similar to DARPA in the US.",
+   "category": [
+    "Funding"
+   ],
+   "status": "Active",
+   "scale": "Medium",
+   "url": "https://www.aria.org.uk/",
+   "lastModified": "2026-08-18"
+  },
+  {
+   "id": "recBIMbhAkdAKdBEy",
+   "name": "Aether",
+   "shortName": "Aether",
+   "description": "Conducts technical research that aims to yield insights into the risks and opportunities that LLM agents present for AI safety – mainly focused on chain-of-thought monitorability.",
+   "category": [
+    "Empirical research"
+   ],
+   "status": "Active",
+   "scale": "Small",
+   "url": "https://aether-ai-research.org/",
+   "lastModified": "2026-06-23"
+  },
+  {
+   "id": "recjxhejegr4tM3Tj",
+   "name": "AFFINE Network",
+   "shortName": "AFFINE",
+   "description": "Helps newcomers understand the core problems of superintelligence alignment through a seminar, research retreats, and a year-long fellowship.",
+   "category": [
+    "Training and education"
+   ],
+   "status": "Active",
+   "scale": "Medium",
+   "url": "https://www.affine.org/",
+   "lastModified": "2026-10-23"
+  },
+  {
+   "id": "recKmbidWSlohOTHX",
+   "name": "AI Alignment Foundation (AIAF)",
+   "shortName": "AIAF",
+   "description": "Funds alignment researchers with ideas they can't pursue within their current institutional funding and experts from other fields whose perspectives could produce breakthroughs.",
+   "category": [
+    "Funding",
+    "Research support"
+   ],
+   "status": "Active",
+   "scale": "Medium",
+   "url": "https://www.aialignmentfoundation.org/approach/apply",
+   "lastModified": "2026-08-23"
+  },
+  {
+   "id": "recyeSsu7WT9lVRIc",
+   "name": "AI Alignment Podcast",
+   "shortName": "AI Alignment Podcast",
+   "description": "Conversations with researchers and leaders in alignment at AE Studio and beyond. Hosted by James Bowler.",
+   "category": [
+    "Podcast"
+   ],
+   "status": "Active",
+   "scale": "Small",
+   "url": "https://open.spotify.com/show/2F7ZjPrMN2V8T39LAOStkc",
+   "lastModified": "2026-09-22"
+  },
+  {
+   "id": "recwVr7vWcNjXo1HP",
+   "name": "AI Alignment Slack",
+   "shortName": "AI Alignment Slack",
+   "description": "The biggest real-time online community of people interested in AI safety, with channels ranging from general topics to specific fields to local groups.",
+   "category": [
+    "Resource"
+   ],
+   "status": "Active",
+   "scale": "Small",
+   "url": "https://join.slack.com/t/ai-alignment/shared_invite/zt-4dyzl7akz-n8UiOT3iIyK~I~t72qdU9w",
+   "lastModified": "2026-10-22"
+  },
+  {
+   "id": "rec9ZfnEoQLCJcqST",
+   "name": "AI Digest",
+   "shortName": "AI Digest",
+   "description": "Concise visual explainers of important trends in AI, grounded in concrete examples of what AI models can do right now.",
+   "category": [
+    "Resource"
+   ],
+   "status": "Active",
+   "scale": "Medium",
+   "url": "https://theaidigest.org/",
+   "lastModified": "2026-08-31"
+  },
+  {
+   "id": "recdoBTD5mYTF7ch2",
+   "name": "AI Explained",
+   "shortName": "AI Explained",
+   "description": "YouTuber discussing the latest AI developments as they happen, offering explanations and analysis of important research and events.",
+   "category": [
+    "Video"
+   ],
+   "status": "Active",
+   "scale": "Small",
+   "url": "https://www.youtube.com/@aiexplained-official",
+   "lastModified": "2026-08-26"
+  },
+  {
+   "id": "reczGPKWRE9vUXIBd",
+   "name": "AI Frontiers",
+   "shortName": "AI Frontiers",
+   "description": "Platform from the Center for AI Safety (CAIS) posting articles written by experts from a wide range of fields discussing the impacts of AI.",
+   "category": [
+    "Blog"
+   ],
+   "status": "Active",
+   "scale": "Medium",
+   "url": "https://www.ai-frontiers.org/",
+   "lastModified": "2026-10-05"
+  },
+  {
+   "id": "reclQexp1XYmleBRK",
+   "name": "AI Futures Project (AIFP)",
+   "shortName": "AIFP",
+   "description": "Small research group forecasting the future of AI. Created 'AI 2027', a detailed forecast scenario projecting the development of artificial superintelligence.",
+   "category": [
+    "Forecasting"
+   ],
+   "status": "Active",
+   "scale": "Medium",
+   "url": "https://www.aifutures.org/",
+   "lastModified": "2026-12-11"
+  },
+  {
+   "id": "recTo0uBNQ3UZxdXv",
+   "name": "AI Governance & Safety Canada (AIGS Canada)",
+   "shortName": "AIGS Canada",
+   "description": "Nonpartisan nonprofit and community of people across Canada, producing white papers, legislative recommendations, and government submissions.",
+   "category": [
+    "Governance"
+   ],
+   "status": "Active",
+   "scale": "Small",
+   "url": "https://aigs.ca/",
+   "lastModified": "2026-12-09"
+  },
+  {
+   "id": "reclhl8kg9aRgAq7y",
+   "name": "AI Governance and Safety Institute (AIGSI)",
+   "shortName": "AIGSI",
+   "description": "Aiming to improve institutional response to existential risk from AI by conducting research and outreach, and developing educational materials.",
+   "category": [
+    "Strategy",
+    "Advocacy"
+   ],
+   "status": "Active",
+   "scale": "Small",
+   "url": "https://aigsi.org/",
+   "lastModified": "2025-11-17"
+  },
+  {
+   "id": "recdH6943isDG2EGn",
+   "name": "AI Governance Taskforce",
+   "shortName": "Taskforce",
+   "description": "Research program by Arcadia Impact helping experienced professionals transition into AI governance careers. Teams work on policy research with expert partners like UK AISI and GovAI.",
+   "category": [
+    "Training and education"
+   ],
+   "status": "Active",
+   "scale": "Small",
+   "url": "https://www.arcadiaimpact.org/aigt",
+   "lastModified": "2026-10-07"
+  },
+  {
+   "id": "rec4Mq5aW2GmGPN5s",
+   "name": "AI Impacts",
+   "shortName": "AI Impacts",
+   "description": "Answering decision-relevant questions about the future of AI, including through research, a wiki, and expert surveys.",
+   "category": [
+    "Strategy",
+    "Forecasting"
+   ],
+   "status": "Active",
+   "scale": "Medium",
+   "url": "https://aiimpacts.org/",
+   "lastModified": "2026-04-14"
+  },
+  {
+   "id": "rec2sihramLm8m1JU",
+   "name": "AI In Context",
+   "shortName": "AI In Context",
+   "description": "Channel produced by 80,000 Hours presenting thoroughly researched, cinematic stories about what's happening in AI and where the trends are taking us.",
+   "category": [
+    "Video"
+   ],
+   "status": "Active",
+   "scale": "Medium",
+   "url": "https://www.youtube.com/@AI_In_Context",
+   "lastModified": "2026-08-26"
+  },
+  {
+   "id": "recYgH2pXddMUhLHs",
+   "name": "AI Moratorium",
+   "shortName": "AI Moratorium",
+   "description": "Calling on policymakers to implement a global moratorium on large AI training runs until alignment is solved.",
+   "category": [
+    "Advocacy"
+   ],
+   "status": "Active",
+   "scale": "Small",
+   "url": "https://moratorium.ai",
+   "lastModified": "2026-11-30"
+  },
+  {
+   "id": "recXkpLWul6mZfpQP",
+   "name": "AI Objectives Institute (AOI)",
+   "shortName": "AOI",
+   "description": "Creating tools and programs to ensure that AI and economic systems of the future are built with genuine human objectives.",
+   "category": [
+    "Empirical research",
+    "Capabilities research"
+   ],
+   "status": "Active",
+   "scale": "Small",
+   "url": "https://ai.objectives.institute/",
+   "lastModified": "2026-08-18"
+  },
+  {
+   "id": "recBQiGpRJ0IHI4c3",
+   "name": "AI Plans",
+   "shortName": "AI Plans",
+   "description": "Searchable, peer-reviewed compendium of alignment plans, papers, and research directions. Also runs hackathons and produces courses and guides on AI safety.",
+   "category": [
+    "Resource",
+    "Training and education"
+   ],
+   "status": "Active",
+   "scale": "Medium",
+   "url": "https://ai-plans.com/",
+   "lastModified": "2026-11-22"
+  },
+  {
+   "id": "recKPTQbsd7BJWcPE",
+   "name": "AI Policy Bulletin",
+   "shortName": "AI Policy Bulletin",
+   "description": "Publishes policy-relevant perspectives on frontier AI governance, including research summaries, opinions, interviews, and explainers.",
+   "category": [
+    "Blog"
+   ],
+   "status": "Active",
+   "scale": "Small",
+   "url": "https://www.aipolicybulletin.org/",
+   "lastModified": "2026-09-08"
+  },
+  {
+   "id": "recTegnQ597yEvnOG",
+   "name": "AI Policy Institute (AIPI)",
+   "shortName": "AIPI",
+   "description": "Channeling public concern around AI into effective regulation through engaging with policymakers, media, and the public.",
+   "category": [
+    "Governance"
+   ],
+   "status": "Active",
+   "scale": "Medium",
+   "url": "https://theaipi.org/",
+   "lastModified": "2025-11-13"
+  },
+  {
+   "id": "recoLRoxD380UohhO",
+   "name": "AI Prospects",
+   "shortName": "AI Prospects",
+   "description": "Blog by Eric Drexler on AI prospects and their surprising implications for technology, economics, environmental concerns, and military affairs.",
+   "category": [
+    "Blog"
+   ],
+   "status": "Active",
+   "scale": "Small",
+   "url": "https://aiprospects.substack.com/",
+   "lastModified": "2025-11-11"
+  },
+  {
+   "id": "recBO6yLrVUXXJYFv",
+   "name": "AI Risk Explorer (AIRE)",
+   "shortName": "AIRE",
+   "description": "Online platform monitoring the emergence of large-scale AI risks, featuring curated information on evaluations, incidents, and policies.",
+   "category": [
+    "Resource"
+   ],
+   "status": "Active",
+   "scale": "Small",
+   "url": "https://www.airiskexplorer.com/",
+   "lastModified": "2025-11-19"
+  },
+  {
+   "id": "recUKIukKGstTlWqs",
+   "name": "AI Risk Mitigation (ARM) Fund",
+   "shortName": "ARM Fund",
+   "description": "Aiming to reduce catastrophic risks from advanced AI through grants towards technical research, policy, and training programs for new researchers.",
+   "category": [
+    "Funding"
+   ],
+   "status": "Active",
+   "scale": "Medium",
+   "url": "https://www.airiskfund.com/",
+   "lastModified": "2026-08-18"
+  },
+  {
+   "id": "recbQ2RgctvXkG7KE",
+   "name": "AI Risk: Why Care?",
+   "shortName": "Why Care?",
+   "description": "AI safety chatbot that excels at addressing hard questions and counterarguments about existential risk.",
+   "category": [
+    "Resource"
+   ],
+   "status": "Active",
+   "scale": "Small",
+   "url": "https://whycare.aisgf.us/",
+   "lastModified": "2026-09-15"
+  },
+  {
+   "id": "recg5Yr1GwB0lcEKK",
+   "name": "AI Safety at the Frontier",
+   "shortName": "AI Safety at the Frontier",
+   "description": "Johannes Gasteiger, an alignment researcher at Anthropic, selects and summarizes the most interesting AI safety papers each month.",
+   "category": [
+    "Newsletter"
+   ],
+   "status": "Active",
+   "scale": "Small",
+   "url": "https://aisafetyfrontier.substack.com/",
+   "lastModified": "2025-12-12"
+  },
+  {
+   "id": "recvq5PdHqFJTbArk",
+   "name": "AI Safety Awareness Project (AISAP)",
+   "shortName": "AISAP",
+   "description": "Raising awareness about modern AI, highlighting its benefits and risks, and letting the public know how they can help – mainly through workshops.",
+   "category": [
+    "Advocacy"
+   ],
+   "status": "Active",
+   "scale": "Small",
+   "url": "https://aisafetyawarenessproject.org/",
+   "lastModified": "2026-12-09"
+  },
+  {
+   "id": "rec4AsrgTFkoJgSvQ",
+   "name": "AI Safety Camp (AISC)",
+   "shortName": "AISC",
+   "description": "3-month part-time online research program with mentorship, aimed at helping people who want to work on AI safety team up together on concrete projects.",
+   "category": [
+    "Training and education"
+   ],
+   "status": "Active",
+   "scale": "Medium",
+   "url": "https://aisafety.camp/",
+   "lastModified": "2026-08-25"
+  },
+  {
+   "id": "recAcXcaH61Omt8DE",
+   "name": "AI Safety Connect (AISC)",
+   "shortName": "AISC",
+   "description": "Neutral platform for international coordination on AI safety. Holds invite-only dialogues for policymakers, AI companies, and researchers at the UN General Assembly and AI summits.",
+   "category": [
+    "Governance",
+    "Research support"
+   ],
+   "status": "Active",
+   "scale": "Small",
+   "url": "https://www.aisafetyconnect.org/",
+   "lastModified": "2026-11-18"
+  },
+  {
+   "id": "recV3Fz1NJY9x4azm",
+   "name": "AI Safety Events",
+   "shortName": "Events newsletter",
+   "description": "Weekly newsletter listing newly announced AI safety events, both online and in-person.",
+   "category": [
+    "Newsletter"
+   ],
+   "status": "Active",
+   "scale": "Medium",
+   "url": "https://aisafety.com/newsletter/events",
+   "lastModified": "2026-10-23"
+  },
+  {
+   "id": "recVFypivFhZbUemA",
+   "name": "AI Safety for Fleshy Humans",
+   "shortName": "aisafety.dance",
+   "description": "Accessible, comic-illustrated series describing the history of AI capabilities, the alignment problem, and potential solutions.",
+   "category": [
+    "Resource"
+   ],
+   "status": "Active",
+   "scale": "Small",
+   "url": "https://aisafety.dance/",
+   "lastModified": "2026-01-26"
+  },
+  {
+   "id": "recuzxTtJbKrex1MI",
+   "name": "AI Safety Foundation",
+   "shortName": "AISF",
+   "description": "Conducting educational initiatives, research support, and public awareness campaigns. Partners with Geoffrey Hinton.",
+   "category": [
+    "Advocacy",
+    "Funding"
+   ],
+   "status": "Active",
+   "scale": "Small",
+   "url": "https://www.aisfoundation.ai/",
+   "lastModified": "2026-12-07"
+  },
+  {
+   "id": "recHlcxM7bn3RL7Ne",
+   "name": "AI Safety Funding",
+   "shortName": "Funding newsletter",
+   "description": "Newsletter listing newly announced funding opportunities for individuals and organizations working to reduce AI existential risk.",
+   "category": [
+    "Newsletter"
+   ],
+   "status": "Active",
+   "scale": "Medium",
+   "url": "https://aisafety.com/newsletter/funding",
+   "lastModified": "2026-10-23"
+  },
+  {
+   "id": "rec7KG5OWINSOZhtE",
+   "name": "AI Safety in China",
+   "shortName": "AI Safety in China",
+   "description": "Newsletter from Concordia AI, a Beijing-based social enterprise, providing updates on AI safety developments in China.",
+   "category": [
+    "Newsletter"
+   ],
+   "status": "Active",
+   "scale": "Small",
+   "url": "https://aisafetychina.substack.com/",
+   "lastModified": "2025-10-23"
+  },
+  {
+   "id": "rec1bjFvd65yxb1mr",
+   "name": "AI Safety Newsletter",
+   "shortName": "AI Safety Newsletter",
+   "description": "Newsletter published every few weeks discussing recent developments in AI and AI safety. No technical background required.",
+   "category": [
+    "Newsletter"
+   ],
+   "status": "Active",
+   "scale": "Medium",
+   "url": "https://newsletter.safe.ai/",
+   "lastModified": "2025-11-14"
+  },
+  {
+   "id": "reczmDi7H4JjHaNpu",
+   "name": "AI Safety Quest",
+   "shortName": "AIS Quest",
+   "description": "Grassroots volunteer organization helping people navigate the AI safety ecosystem, connect with like-minded people, and find projects that are a good fit for their skills.",
+   "category": [
+    "Career support"
+   ],
+   "status": "Active",
+   "scale": "Medium",
+   "url": "https://aisafety.quest/",
+   "lastModified": "2026-08-18"
+  },
+  {
+   "id": "recOJ4a1nGDnm3WxT",
+   "name": "AI Safety Support (AISS)",
+   "shortName": "AISS",
+   "description": "Field-building organization now chiefly serving as the home for an extensive resources list called Lots of Links.",
+   "category": [
+    "Resource"
+   ],
+   "status": "Active",
+   "scale": "Small",
+   "url": "https://www.aisafetysupport.org/",
+   "lastModified": "2025-11-13"
+  },
+  {
+   "id": "recD98oblLENjOB5T",
+   "name": "AI Safety Training",
+   "shortName": "Training newsletter",
+   "description": "Weekly newsletter listing newly announced AI safety training programs, both online and in-person.",
+   "category": [
+    "Newsletter"
+   ],
+   "status": "Active",
+   "scale": "Medium",
+   "url": "https://aisafety.com/newsletter/training",
+   "lastModified": "2026-10-23"
+  },
+  {
+   "id": "recjBOOXQQU8MdobP",
+   "name": "AI Safety Videos",
+   "shortName": "AI Safety Videos",
+   "description": "Comprehensive directory of AI safety video content, from beginner-friendly introductions to in-depth expert talks.",
+   "category": [
+    "Video"
+   ],
+   "status": "Active",
+   "scale": "Small",
+   "url": "https://aisafety.info/questions/2222",
+   "lastModified": "2026-08-26"
+  },
+  {
+   "id": "recEBDAMsxLNE1hlG",
+   "name": "AI Security Bootcamp (AISB)",
+   "shortName": "AISB",
+   "description": "Equips experienced security professionals to secure frontier AI systems. Covers adversarial ML, LLM security, and AI infrastructure through demos and hands-on red/blue team exercises.",
+   "category": [
+    "Training and education"
+   ],
+   "status": "Active",
+   "scale": "Small",
+   "url": "https://aisb.dev/",
+   "lastModified": "2026-10-05"
+  },
+  {
+   "id": "rec7V8J4oMY2UzGZa",
+   "name": "AI Standards Lab",
+   "shortName": "AI Standards Lab",
+   "description": "Politically and geographically neutral nonprofit converting insights from the existing literature into ready-made text for AI safety standards.",
+   "category": [
+    "Governance"
+   ],
+   "status": "Active",
+   "scale": "Small",
+   "url": "https://www.aistandardslab.org/",
+   "lastModified": "2025-10-24"
+  },
+  {
+   "id": "recdbJPa8sUVEh2tl",
+   "name": "AI StopWatch",
+   "shortName": "AI StopWatch",
+   "description": "Newsroom experiment by comms analysts and writers at MIRI, posting daily updates and commentary on AI news.",
+   "category": [
+    "Newsletter"
+   ],
+   "status": "Active",
+   "scale": "Medium",
+   "url": "https://aistop.watch/",
+   "lastModified": "2026-07-02"
+  },
+  {
+   "id": "recnKH2VP1IW6ytbR",
+   "name": "AI Timeline",
+   "shortName": "AI Timeline",
+   "description": "Visual overview of the major events in AI over the last decade, from cultural trends to technical advancements.",
+   "category": [
+    "Resource"
+   ],
+   "status": "Active",
+   "scale": "Small",
+   "url": "https://ai-timeline.org/",
+   "lastModified": "2026-10-07"
+  },
+  {
+   "id": "recUmrtScnhzq6yoM",
+   "name": "AI Verification & Evaluation Research Institute (AVERI)",
+   "shortName": "AVERI",
+   "description": "Aims to bring about a world in which the most powerful AI systems – and the companies that build them – are rigorously audited for safety and security by third parties.",
+   "category": [
+    "Governance",
+    "Empirical research"
+   ],
+   "status": "Active",
+   "scale": "Small",
+   "url": "https://www.averi.org/",
+   "lastModified": "2026-07-27"
+  },
+  {
+   "id": "rechvoGQ1ul52n344",
+   "name": "AI Watch",
+   "shortName": "AI Watch",
+   "description": "Database tracking people and organizations in the AI safety community, serving as a reference for positions, affiliations, and related data.",
+   "category": [
+    "Resource"
+   ],
+   "status": "Active",
+   "scale": "Medium",
+   "url": "https://aiwatch.issarice.com/",
+   "lastModified": "2026-10-07"
+  },
+  {
+   "id": "reclYQ2jWTGJNRKqh",
+   "name": "AI X-risk Research Podcast (AXRP)",
+   "shortName": "AXRP",
+   "description": "Interviews with (mostly technical) AI safety researchers about their research, aiming to get a sense of why it was written and how it might reduce existential risk from AI.",
+   "category": [
+    "Podcast"
+   ],
+   "status": "Active",
+   "scale": "Medium",
+   "url": "https://axrp.net/",
+   "lastModified": "2025-10-19"
+  },
+  {
+   "id": "recXeHPL5HLR3wzFB",
+   "name": "AI2050",
+   "shortName": "AI2050",
+   "description": "Philanthropic initiative supporting researchers working on key opportunities and hard problems that are critical to get right for society to benefit from AI.",
+   "category": [
+    "Funding"
+   ],
+   "status": "Active",
+   "scale": "Small",
+   "url": "https://ai2050.schmidtsciences.org/",
+   "lastModified": "2026-08-18"
+  },
+  {
+   "id": "rec9TZL99OtjfUzqF",
+   "name": "AISafety.com: Advisors",
+   "shortName": "AISafety.com: Advisors",
+   "description": "Directory of advisors offering free guidance calls to help you discover how best to contribute to AI safety, tailored to your skills and interests.",
+   "category": [
+    "Career support"
+   ],
+   "status": "Active",
+   "scale": "Medium",
+   "url": "https://www.aisafety.com/advisors",
+   "lastModified": "2026-08-26"
+  },
+  {
+   "id": "recyUDMN3W7mDvu2T",
+   "name": "AISafety.com: Donation Guide",
+   "shortName": "Donation Guide",
+   "description": "Guide on how to donate most effectively to the AI safety field given the funding and time you have available.",
+   "category": [
+    "Funding"
+   ],
+   "status": "Active",
+   "scale": "Small",
+   "url": "https://www.aisafety.com/donation-guide",
+   "lastModified": "2026-12-16"
+  },
+  {
+   "id": "recIWBfvNJgzcPYhu",
+   "name": "AISafety.com: Funding",
+   "shortName": "Funding",
+   "description": "Comprehensive directory of sources of financial support for AI safety projects.",
+   "category": [
+    "Funding"
+   ],
+   "status": "Active",
+   "scale": "Medium",
+   "url": "https://www.aisafety.com/funding",
+   "lastModified": "2026-08-25"
+  },
+  {
+   "id": "recL4RJiSKl6wkQB4",
+   "name": "AISafety.com: Media channels",
+   "shortName": "Media channels",
+   "description": "The AI safety space is changing rapidly. This directory of key information sources can help you keep up to date with the latest developments.",
+   "category": [
+    "Blog",
+    "Newsletter",
+    "Podcast",
+    "Video"
+   ],
+   "status": "Active",
+   "scale": "Medium",
+   "url": "https://www.aisafety.com/media-channels",
+   "lastModified": "2026-08-25"
+  },
+  {
+   "id": "recewvMhMPFSJe2Yj",
+   "name": "AISafety.com: Self-study",
+   "shortName": "Self-study",
+   "description": "Comprehensive directory of AI safety curricula and reading lists for self-led learning at all levels.",
+   "category": [
+    "Training and education"
+   ],
+   "status": "Active",
+   "scale": "Medium",
+   "url": "https://www.aisafety.com/self-study",
+   "lastModified": "2026-08-25"
+  },
+  {
+   "id": "recu9yuBKbPAYgRz8",
+   "name": "AIXI Labs",
+   "shortName": "AIXI Labs",
+   "description": "Models AI risk factors and safety mitigations in terms of AIXI variants, and develops the means to translate them to real AI agents.",
+   "category": [
+    "Conceptual research"
+   ],
+   "status": "Active",
+   "scale": "Small",
+   "url": "https://www.aixi.uk/",
+   "lastModified": "2026-08-26"
+  },
+  {
+   "id": "recG0nDieDK49nRr2",
+   "name": "Algoverse AI Research",
+   "shortName": "Algoverse",
+   "description": "Runs an AI Safety Fellowship with expert-led sessions and hands-on projects on alignment, interpretability, and robustness. Teams of three work with mentors to publish a paper.",
+   "category": [
+    "Training and education"
+   ],
+   "status": "Active",
+   "scale": "Small",
+   "url": "https://algoverseairesearch.org/ai-safety-fellowship",
+   "lastModified": "2026-12-07"
+  },
+  {
+   "id": "recp2oNCuh2fz3ZTN",
+   "name": "Alignment Journal",
+   "shortName": "Alignment Journal",
+   "description": "Publishes theoretical or otherwise principled analyses of understanding, predicting, and steering AI systems. Free and open to submissions from everyone.",
+   "category": [
+    "Resource"
+   ],
+   "status": "Active",
+   "scale": "Small",
+   "url": "https://www.alignmentjournal.org/",
+   "lastModified": "2026-10-28"
+  },
+  {
+   "id": "reccBIIZjZT5Bh5wc",
+   "name": "Alignment of Complex Systems Research Group (ACS)",
+   "shortName": "ACS",
+   "description": "Studying questions about multi-agent systems composed of humans and advanced AI. Based at Charles University, Prague.",
+   "category": [
+    "Conceptual research"
+   ],
+   "status": "Active",
+   "scale": "Medium",
+   "url": "https://acsresearch.org/",
+   "lastModified": "2026-10-07"
+  },
+  {
+   "id": "recmugjqKP3zr3S1h",
+   "name": "Alignment Research Bootcamp Oxford (ARBOx)",
+   "shortName": "ARBOx",
+   "description": "Intensive run by the Oxford AI Safety Initiative (OAISI) to rapidly build AI safety skills, covering interpretability, RLHF, and replicating alignment research papers.",
+   "category": [
+    "Training and education"
+   ],
+   "status": "Active",
+   "scale": "Small",
+   "url": "https://oaisi.org/arbox/",
+   "lastModified": "2026-12-07"
+  },
+  {
+   "id": "reco09BfjCt5ga1kq",
+   "name": "Alignment Research Engineer Accelerator (ARENA)",
+   "shortName": "ARENA",
+   "description": "4–5 week ML engineering upskilling program, focusing on alignment. Aims to provide people with the skills, community, and confidence to contribute directly to technical AI safety.",
+   "category": [
+    "Training and education"
+   ],
+   "status": "Active",
+   "scale": "Medium",
+   "url": "https://www.arena.education/",
+   "lastModified": "2026-08-18"
+  },
+  {
+   "id": "recT5jGK9ntH9i1zU",
+   "name": "American Shield",
+   "shortName": "American Shield",
+   "description": "Helps Americans understand AI safety and builds a community to shape AI policy, prioritizing loss of control and catastrophic risks.",
+   "category": [
+    "Advocacy"
+   ],
+   "status": "Active",
+   "scale": "Small",
+   "url": "https://americanshield.org/",
+   "lastModified": "2026-12-15"
+  },
+  {
+   "id": "recIuZJVtcxNx8nv7",
+   "name": "Americans for Responsible Innovation (ARI)",
+   "shortName": "ARI",
+   "description": "Bipartisan nonprofit seeking to address a broad range of policy issues raised by AI, including current harms, national security concerns, and emerging risks.",
+   "category": [
+    "Governance",
+    "Advocacy"
+   ],
+   "status": "Active",
+   "scale": "Small",
+   "url": "https://ari.us/",
+   "lastModified": "2026-11-19"
+  },
+  {
+   "id": "recGuqNBfhjs76zGK",
+   "name": "An Overview of the AI Safety Funding Situation",
+   "shortName": "The Funding Situation",
+   "description": "An analysis of the main funding sources in AI safety over time, useful for gaining a better understanding of what opportunities exist in the space.",
+   "category": [
+    "Funding"
+   ],
+   "status": "Active",
+   "scale": "Small",
+   "url": "https://forum.effectivealtruism.org/posts/XdhwXppfqrpPL2YDX/an-overview-of-the-ai-safety-funding-situation",
+   "lastModified": "2026-11-19"
+  },
+  {
+   "id": "reclJvl8B0f0L9bTj",
+   "name": "Apart Fellowship",
+   "shortName": "Apart Fellowship",
+   "description": "Turns hackathon projects into peer-reviewed publications. Fellows work in small teams with mentorship, compute, and travel support. Entry is by doing well in a research sprint.",
+   "category": [
+    "Training and education"
+   ],
+   "status": "Active",
+   "scale": "Medium",
+   "url": "https://apartresearch.com/fellowships/apart-fellowship",
+   "lastModified": "2026-11-03"
+  },
+  {
+   "id": "recDAgnPMyyDgDkwU",
+   "name": "Apollo Research",
+   "shortName": "Apollo",
+   "description": "Researches the science of scheming and its mitigations, conducts pre-deployment evals, supports technical governance, and builds tools to secure agents.",
+   "category": [
+    "Empirical research",
+    "Governance"
+   ],
+   "status": "Active",
+   "scale": "Medium",
+   "url": "https://www.apolloresearch.ai/",
+   "lastModified": "2026-08-18"
+  },
+  {
+   "id": "recAa8UuevcBb6LFI",
+   "name": "Arbital",
+   "shortName": "Arbital",
+   "description": "Wiki on AI alignment theory, mostly written by Eliezer Yudkowsky. Includes foundational concepts, open problems, and proposed solutions.",
+   "category": [
+    "Conceptual research"
+   ],
+   "status": "Active",
+   "scale": "Medium",
+   "url": "https://arbital.greaterwrong.com/explore/ai_alignment/",
+   "lastModified": "2026-08-26"
+  },
+  {
+   "id": "recqOtesVwmLymwqg",
+   "name": "Ashgro",
+   "shortName": "Ashgro",
+   "description": "Providing fiscal sponsorship to AI safety projects, saving them time and allowing them to access more funding.",
+   "category": [
+    "Research support"
+   ],
+   "status": "Active",
+   "scale": "Medium",
+   "url": "https://www.ashgro.org/",
+   "lastModified": "2026-12-09"
+  },
+  {
+   "id": "recM3mRLDG5QCo6PL",
+   "name": "Association for Long Term Existence and Resilience (ALTER)",
+   "shortName": "ALTER",
+   "description": "Israeli academic research and advocacy nonprofit working to investigate, demonstrate, and foster useful ways to safeguard and improve the future of humanity.",
+   "category": [
+    "Conceptual research",
+    "Governance"
+   ],
+   "status": "Active",
+   "scale": "Medium",
+   "url": "https://alter.org.il/",
+   "lastModified": "2026-08-26"
+  },
+  {
+   "id": "recFe1QU0xutRgOJ2",
+   "name": "Astera Neuro-AI",
+   "shortName": "Neuro-AI",
+   "description": "Astera Institute's research program pursuing neuroscience-informed AGI, with efforts in neuroscience, AI, and AI safety.",
+   "category": [
+    "Capabilities research",
+    "Conceptual research"
+   ],
+   "status": "Active",
+   "scale": "Medium",
+   "url": "https://astera.org/neuro-agi/",
+   "lastModified": "2026-09-06"
+  },
+  {
+   "id": "rec0T2wjvrHlF6Wh7",
+   "name": "Astra Fellowship",
+   "shortName": "Astra Fellowship",
+   "description": "Program at Constellation pairing emerging talent with senior advisors on alignment research, governance, and strategy projects. Includes mentorship and career support.",
+   "category": [
+    "Training and education"
+   ],
+   "status": "Active",
+   "scale": "Medium",
+   "url": "https://constellation.org/programs/astra",
+   "lastModified": "2026-08-18"
+  },
+  {
+   "id": "recA6tJRZxUGgw8mw",
+   "name": "Astralis Foundation",
+   "shortName": "Astralis",
+   "description": "Funding initiative with $25M annual giving, backing people and ideas with the funding, strategic guidance, and networks they need to steer transformative AI toward beneficial outcomes.",
+   "category": [
+    "Funding"
+   ],
+   "status": "Active",
+   "scale": "Medium",
+   "url": "https://astralisfoundation.org/",
+   "lastModified": "2026-08-26"
+  },
+  {
+   "id": "recKHnxjnGKAPvCHU",
+   "name": "Athena Mentorship Program for Women",
+   "shortName": "Athena",
+   "description": "10-week remote mentorship program for women looking to strengthen their research skills and network in technical AI alignment research.",
+   "category": [
+    "Training and education"
+   ],
+   "status": "Active",
+   "scale": "Small",
+   "url": "https://researchathena.org/",
+   "lastModified": "2026-10-07"
+  },
+  {
+   "id": "recqYAk07YJRrrtkG",
+   "name": "Atlas",
+   "shortName": "Atlas",
+   "description": "Creating new AI safety orgs by identifying unowned problems, mapping stakeholders, drafting milestones, sourcing early funders, and recruiting an expert leader to take ownership.",
+   "category": [
+    "Research support"
+   ],
+   "status": "Active",
+   "scale": "Small",
+   "url": "https://atlasignota.org/",
+   "lastModified": "2026-12-09"
+  },
+  {
+   "id": "recBWWnLBEXXQaWq1",
+   "name": "Babel Translation",
+   "shortName": "Babel",
+   "description": "Works with authors and organizations to translate English-language AI safety writing into other languages. Currently focused on Chinese, expanding to Spanish and Japanese.",
+   "category": [
+    "Resource"
+   ],
+   "status": "Active",
+   "scale": "Small",
+   "url": "https://aistranslate.org/",
+   "lastModified": "2026-10-02"
+  },
+  {
+   "id": "rectkYEVomco5SHcq",
+   "name": "BASE Fellowship",
+   "shortName": "BASE",
+   "description": "Program by Black in AI Safety and Ethics (BASE) developing Black researchers in AI safety and security. Fellows do mentored research across several tracks.",
+   "category": [
+    "Training and education"
+   ],
+   "status": "Active",
+   "scale": "Small",
+   "url": "https://www.baseresearch.org/base-fellowship-f26",
+   "lastModified": "2026-12-09"
+  },
+  {
+   "id": "recilEWQ7szkr5FyQ",
+   "name": "Beijing Institute of AI Safety and Governance (Beijing-AISI)",
+   "shortName": "Beijing-AISI",
+   "description": "Developing AI safety and governance frameworks in order to provide a safe foundation for AI innovation and applications.",
+   "category": [
+    "Governance",
+    "Empirical research"
+   ],
+   "status": "Active",
+   "scale": "Small",
+   "url": "https://beijing.ai-safety-and-governance.institute/",
+   "lastModified": "2026-12-15"
+  },
+  {
+   "id": "recRHgGsbqBNvBVS6",
+   "name": "Beneficial AI Foundation (BAIF)",
+   "shortName": "BAIF",
+   "description": "Founded by Max Tegmark, supports a range of technical AI safety research – including mechanistic interpretability, red-teaming, and guaranteed safe AI.",
+   "category": [
+    "Empirical research",
+    "Funding"
+   ],
+   "status": "Active",
+   "scale": "Small",
+   "url": "https://www.beneficialaifoundation.org/",
+   "lastModified": "2026-11-25"
+  },
+  {
+   "id": "rec2yoXccP2rs10iR",
+   "name": "Berkeley Existential Risk Initiative (BERI)",
+   "shortName": "BERI",
+   "description": "Providing operational infrastructure and fiscal sponsorship to research groups working on existential risk, especially those based at a university.",
+   "category": [
+    "Research support"
+   ],
+   "status": "Active",
+   "scale": "Medium",
+   "url": "https://existence.org/",
+   "lastModified": "2026-12-09"
+  },
+  {
+   "id": "recchiY1zCDUKo8po",
+   "name": "Bounded Regret",
+   "shortName": "Bounded Regret",
+   "description": "Blog on AI safety by Jacob Steinhardt, a UC Berkeley statistics professor, analyzing risks, forecasting future breakthroughs, and discussing alignment strategies.",
+   "category": [
+    "Blog"
+   ],
+   "status": "Active",
+   "scale": "Small",
+   "url": "https://bounded-regret.ghost.io/",
+   "lastModified": "2026-06-01"
+  },
+  {
+   "id": "recAG90XImOLhr0qs",
+   "name": "Buddhism & AI Initiative",
+   "shortName": "Buddhism & AI Initiative",
+   "description": "A collaborative effort to bring together Buddhist communities, technologists, and contemplative researchers worldwide to help shape the future of AI.",
+   "category": [
+    "Advocacy",
+    "Governance",
+    "Strategy"
+   ],
+   "status": "Active",
+   "scale": "Small",
+   "url": "https://www.engagedbuddhists.ai/",
+   "lastModified": "2026-12-15"
+  },
+  {
+   "id": "rec5MtpLpR36BbIsJ",
+   "name": "Cadenza Labs",
+   "shortName": "Cadenza Labs",
+   "description": "Researching, benchmarking, and developing lie detectors for LLMs, including using cluster normalization techniques.",
+   "category": [
+    "Empirical research"
+   ],
+   "status": "Active",
+   "scale": "Small",
+   "url": "https://cadenzalabs.org/",
+   "lastModified": "2026-12-16"
+  },
+  {
+   "id": "recZ1FHzRB1x8Zamf",
+   "name": "Cambridge Boston Alignment Initiative (CBAI)",
+   "shortName": "CBAI",
+   "description": "Runs educational programs, conducts and supports research, and disseminates findings to experts and the public.",
+   "category": [
+    "Training and education",
+    "Research support"
+   ],
+   "status": "Active",
+   "scale": "Medium",
+   "url": "https://www.cbai.ai/",
+   "lastModified": "2026-09-16"
+  },
+  {
+   "id": "recR2Gi9LlMLbLHYz",
+   "name": "Cambridge ERA:AI Fellowship",
+   "shortName": "ERA:AI Fellowship",
+   "description": "10-week, paid research fellowship at the University of Cambridge for researchers and entrepreneurs working on AI safety.",
+   "category": [
+    "Training and education"
+   ],
+   "status": "Active",
+   "scale": "Medium",
+   "url": "https://erafellowship.org/",
+   "lastModified": "2026-09-06"
+  },
+  {
+   "id": "recVJaUgeQnWYVchc",
+   "name": "Cambridge Programme on AI Science & Policy (CASP)",
+   "shortName": "CASP",
+   "description": "University of Cambridge research group, part of the Leverhulme Centre for the Future of Intelligence (CFI). Advances knowledge for high-stakes decisions on frontier AI.",
+   "category": [
+    "Empirical research",
+    "Governance"
+   ],
+   "status": "Active",
+   "scale": "Medium",
+   "url": "https://casp.ac/",
+   "lastModified": "2026-11-08"
+  },
+  {
+   "id": "reciegj1m68p0ulXb",
+   "name": "Camlin",
+   "shortName": "Camlin",
+   "description": "Events consultancy for governments, foundations, and institutions tackling global challenges – including AI safety.",
+   "category": [
+    "Research support"
+   ],
+   "status": "Active",
+   "scale": "Small",
+   "url": "https://camlin.co",
+   "lastModified": "2026-08-26"
+  },
+  {
+   "id": "reclAzGwhxhMfkdvP",
+   "name": "Can We Secure AI With Formal Methods?",
+   "shortName": "Quinn Dougherty",
+   "description": "Current-events newsletter for keeping up to date with FMxAI (formal methods and AI) with a gear toward safety, doing a mix of shallow technical reviews of papers and movement updates.",
+   "category": [
+    "Newsletter"
+   ],
+   "status": "Active",
+   "scale": "Small",
+   "url": "https://newsletter.for-all.dev/",
+   "lastModified": "2026-07-02"
+  },
+  {
+   "id": "reclnGHr3IBWvHzyl",
+   "name": "Catalyze Impact",
+   "shortName": "Catalyze",
+   "description": "Brings together co-founders, experts, and mission-oriented funders to accelerate founders from pre-idea to scaling an AI safety org.",
+   "category": [
+    "Research support"
+   ],
+   "status": "Active",
+   "scale": "Medium",
+   "url": "https://catalyze-impact.org",
+   "lastModified": "2026-08-26"
+  },
+  {
+   "id": "recBczd6HP5KlnPTE",
+   "name": "Cavendish Labs",
+   "shortName": "Cavendish Labs",
+   "description": "AI safety (and pandemic prevention) research community based in a small town in Vermont, USA.",
+   "category": [
+    "Empirical research"
+   ],
+   "status": "Active",
+   "scale": "Small",
+   "url": "https://cavendishlabs.org/",
+   "lastModified": "2025-11-19"
+  },
+  {
+   "id": "recTYfrj7SkG4PgKf",
+   "name": "Center for Advancing Innovation and Standards for Super Intelligence (CAISSI)",
+   "shortName": "CAISSI",
+   "description": "US government organization developing voluntary AI standards and conducting security evaluations of AI systems. Formerly the USAISI, then CAISI.",
+   "category": [
+    "Governance"
+   ],
+   "status": "Active",
+   "scale": "Small",
+   "url": "https://www.nist.gov/caissi",
+   "lastModified": "2026-10-05"
+  },
+  {
+   "id": "recucg98qMKaCWj0G",
+   "name": "Center for AI Risk Management & Alignment (CARMA)",
+   "shortName": "CARMA",
+   "description": "Conducting interdisciplinary research supporting global AI risk management. Also produces policy and technical research.",
+   "category": [
+    "Strategy",
+    "Governance"
+   ],
+   "status": "Active",
+   "scale": "Small",
+   "url": "https://carma.org/",
+   "lastModified": "2026-12-15"
+  },
+  {
+   "id": "recvEZEe3MpypeiIu",
+   "name": "Center for AI Security (CeSIA)",
+   "shortName": "CeSIA",
+   "description": "French nonprofit working on research and education, public policy analysis, and strategic recommendations.",
+   "category": [
+    "Governance",
+    "Strategy",
+    "Advocacy"
+   ],
+   "status": "Active",
+   "scale": "Medium",
+   "url": "https://www.cesia.org/",
+   "lastModified": "2026-12-10"
+  },
+  {
+   "id": "recJfiL1S3uvfOgDM",
+   "name": "Center for Human-Compatible AI (CHAI)",
+   "shortName": "CHAI",
+   "description": "Developing the conceptual and technical wherewithal to reorient the general thrust of AI research towards provably beneficial systems. Led by Stuart Russell at UC Berkeley.",
+   "category": [
+    "Conceptual research",
+    "Empirical research"
+   ],
+   "status": "Active",
+   "scale": "Medium",
+   "url": "https://humancompatible.ai/",
+   "lastModified": "2026-12-08"
+  },
+  {
+   "id": "recIFZ73KbbHMNaBp",
+   "name": "Center for Human-Compatible AI (CHAI): Internship",
+   "shortName": "CHAI Internship",
+   "description": "Designed for students and professionals who are interested in research in human-compatible AI. Interns work on a research project supervised by a mentor.",
+   "category": [
+    "Training and education"
+   ],
+   "status": "Active",
+   "scale": "Medium",
+   "url": "https://humancompatible.ai/jobs#chai-internship",
+   "lastModified": "2025-11-18"
+  },
+  {
+   "id": "recA3GvSK371OQSHk",
+   "name": "Center for Law & AI Risk (CLAIR)",
+   "shortName": "CLAIR",
+   "description": "Supporting research at the intersection of law and AI safety, aiming to build a field of legal scholars working to understand how law can reduce catastrophic risks from advanced AI.",
+   "category": [
+    "Governance",
+    "Research support"
+   ],
+   "status": "Active",
+   "scale": "Small",
+   "url": "https://clair-ai.org/",
+   "lastModified": "2026-12-15"
+  },
+  {
+   "id": "recM71Y1kVKDMqpvT",
+   "name": "Center for Long-Term Cybersecurity (CLTC)",
+   "shortName": "CLTC",
+   "description": "UC Berkeley research center bridging academic research and practical policy needs in order to anticipate and address emerging public-interest cyber and AI security challenges.",
+   "category": [
+    "Empirical research",
+    "Governance",
+    "Strategy"
+   ],
+   "status": "Active",
+   "scale": "Small",
+   "url": "https://cltc.berkeley.edu/",
+   "lastModified": "2026-11-20"
+  },
+  {
+   "id": "recFIGhIbFHfDcClz",
+   "name": "Center for Security and Emerging Technology (CSET)",
+   "shortName": "CSET",
+   "description": "Georgetown University think tank providing decision-makers with data-driven analysis on the security implications of emerging technologies.",
+   "category": [
+    "Governance"
+   ],
+   "status": "Active",
+   "scale": "Medium",
+   "url": "https://cset.georgetown.edu/",
+   "lastModified": "2026-12-08"
+  },
+  {
+   "id": "recj5us6TPeFEXBJj",
+   "name": "Center on Long-Term Risk (CLR)",
+   "shortName": "CLR",
+   "description": "Research, grants, and community-building around AI safety, focused on conflict scenarios as well as technical and philosophical aspects of cooperation.",
+   "category": [
+    "Conceptual research",
+    "Strategy",
+    "Empirical research"
+   ],
+   "status": "Active",
+   "scale": "Medium",
+   "url": "https://longtermrisk.org/",
+   "lastModified": "2026-11-14"
+  },
+  {
+   "id": "recS0VVyhui6PFa4U",
+   "name": "Center on Long-Term Risk (CLR): Fellowship",
+   "shortName": "CLR Fellowship",
+   "description": "8-week summer research fellowship with mentorship in London working on challenging research questions relevant to reducing suffering in the long-term future.",
+   "category": [
+    "Training and education"
+   ],
+   "status": "Active",
+   "scale": "Medium",
+   "url": "https://longtermrisk.org/programs/summer-research-fellowship/",
+   "lastModified": "2026-08-25"
+  },
+  {
+   "id": "recDjIsUrgIiYBgrf",
+   "name": "Center on Long-Term Risk (CLR): Fund",
+   "shortName": "CLR Fund",
+   "description": "Supports projects and individuals aiming to address worst-case suffering risks from the development and deployment of advanced AI systems.",
+   "category": [
+    "Funding"
+   ],
+   "status": "Active",
+   "scale": "Medium",
+   "url": "https://longtermrisk.org/grantmaking/",
+   "lastModified": "2025-10-19"
+  },
+  {
+   "id": "recIlJlSwYHzrGo1j",
+   "name": "Centre for Future Generations (CFG)",
+   "shortName": "CFG",
+   "description": "Brussels think tank focused on helping governments anticipate and responsibly govern the societal impacts of rapid technological change.",
+   "category": [
+    "Governance"
+   ],
+   "status": "Active",
+   "scale": "Medium",
+   "url": "https://cfg.eu/",
+   "lastModified": "2026-12-11"
+  },
+  {
+   "id": "recnQxwa88FfegVam",
+   "name": "Centre for Long-Term Resilience (CLTR)",
+   "shortName": "CLTR",
+   "description": "Think tank aiming to transform global resilience to extreme risks by improving relevant governance, processes, and decision-making.",
+   "category": [
+    "Strategy",
+    "Governance"
+   ],
+   "status": "Active",
+   "scale": "Medium",
+   "url": "https://www.longtermresilience.org/",
+   "lastModified": "2026-11-24"
+  },
+  {
+   "id": "rec8yinyDlmImTQzy",
+   "name": "Centre for the Governance of AI (GovAI)",
+   "shortName": "GovAI",
+   "description": "AI governance research group producing research tailored toward decision-makers and running career development programs.",
+   "category": [
+    "Governance"
+   ],
+   "status": "Active",
+   "scale": "Medium",
+   "url": "https://www.governance.ai/",
+   "lastModified": "2026-10-07"
+  },
+  {
+   "id": "receBiOcbBtR6nuL6",
+   "name": "Centre for the Study of Existential Risk (CSER)",
+   "shortName": "CSER",
+   "description": "Interdisciplinary research center at the University of Cambridge dedicated to the study and mitigation of existential and global catastrophic risks.",
+   "category": [
+    "Strategy",
+    "Governance"
+   ],
+   "status": "Active",
+   "scale": "Medium",
+   "url": "https://www.cser.ac.uk/",
+   "lastModified": "2026-11-25"
+  },
+  {
+   "id": "recL6gwTYcgEOQKgZ",
+   "name": "China AI Safety & Development Association (CnAISDA)",
+   "shortName": "CnAISDA",
+   "description": "China’s self-described counterpart to the AI safety institutes of other countries. Its primary function is to represent China in international AI conversations.",
+   "category": [
+    "Governance"
+   ],
+   "status": "Active",
+   "scale": "Small",
+   "url": "https://cnaisi.cn/",
+   "lastModified": "2026-10-07"
+  },
+  {
+   "id": "recQLmJNIhpYzFGEQ",
+   "name": "ChinaTalk",
+   "shortName": "ChinaTalk",
+   "description": "Deep, thoughtful coverage on China, technology, and US-China relations – run by Jordan Schneider.",
+   "category": [
+    "Blog"
+   ],
+   "status": "Active",
+   "scale": "Small",
+   "url": "https://www.chinatalk.media/",
+   "lastModified": "2026-06-01"
+  },
+  {
+   "id": "recNHO70g14Ay0aFg",
+   "name": "Civic AI Security Program (CivAI)",
+   "shortName": "CivAI",
+   "description": "Briefs members of Congress, staff, and committees using live demos on topics like cybersecurity, recursive self-improvement, and loss of control. Also educates the public.",
+   "category": [
+    "Advocacy",
+    "Governance"
+   ],
+   "status": "Active",
+   "scale": "Medium",
+   "url": "https://civai.org/",
+   "lastModified": "2026-12-15"
+  },
+  {
+   "id": "recbRp7HJvtMC0aPu",
+   "name": "Cold Takes",
+   "shortName": "Cold Takes",
+   "description": "Blog about transformative AI, futurism, research, ethics, philanthropy etc. by Holden Karnofsky. Includes the \"most important century\" post series. Last posted in 2024.",
+   "category": [
+    "Blog"
+   ],
+   "status": "Active",
+   "scale": "Small",
+   "url": "https://www.cold-takes.com/",
+   "lastModified": "2026-09-02"
+  },
+  {
+   "id": "recuBlIk1XgfRl63D",
+   "name": "Collective Action for Existential Safety (CAES)",
+   "shortName": "CAES",
+   "description": "Aiming to catalyze collective effort towards reducing existential risk, including through an extensive action list for individuals, organizations, and nations.",
+   "category": [
+    "Advocacy"
+   ],
+   "status": "Active",
+   "scale": "Small",
+   "url": "https://existentialsafety.org/",
+   "lastModified": "2026-12-15"
+  },
+  {
+   "id": "recAp5a69ACMAFPOS",
+   "name": "Compassion Aligned Machine Learning (CaML)",
+   "shortName": "CaML",
+   "description": "Working on research to make transformative AI more compassionate towards all sentient beings through new data generation methods.",
+   "category": [
+    "Empirical research"
+   ],
+   "status": "Active",
+   "scale": "Small",
+   "url": "https://www.compassionml.com/",
+   "lastModified": "2026-04-13"
+  },
+  {
+   "id": "recDPRHFzjwzO2Lso",
+   "name": "Computational and Biological Learning Lab (CBL)",
+   "shortName": "CBL",
+   "description": "Research group using engineering approaches to understand the brain and to develop artificial learning systems.",
+   "category": [
+    "Empirical research"
+   ],
+   "status": "Active",
+   "scale": "Small",
+   "url": "https://cbl.eng.cam.ac.uk/",
+   "lastModified": "2025-12-02"
+  },
+  {
+   "id": "recZm14Iia65H9SIB",
+   "name": "Computational Rational Agents Laboratory (CORAL)",
+   "shortName": "CORAL",
+   "description": "Research group studying agent foundations in order to create the mathematical tools to align the objectives of an AI with human values.",
+   "category": [
+    "Conceptual research"
+   ],
+   "status": "Active",
+   "scale": "Small",
+   "url": "https://coral-research.org/",
+   "lastModified": "2026-08-26"
+  },
+  {
+   "id": "recDrmj989kWBmHXP",
+   "name": "Concordia AI",
+   "shortName": "Concordia AI",
+   "description": "Advancing global AI governance with a focus on China, through research, policy consultation, consulting, and international conferences.",
+   "category": [
+    "Governance",
+    "Empirical research"
+   ],
+   "status": "Active",
+   "scale": "Small",
+   "url": "https://concordia-ai.com/",
+   "lastModified": "2026-11-28"
+  },
+  {
+   "id": "recluJJ5KhWuHhw9v",
+   "name": "Conjecture",
+   "shortName": "Conjecture",
+   "description": "Alignment startup born out of EleutherAI, following a Cognitive Emulation approach to build controllable LLMs and tackle core AI safety challenges.",
+   "category": [
+    "Empirical research"
+   ],
+   "status": "Active",
+   "scale": "Small",
+   "url": "https://www.conjecture.dev/",
+   "lastModified": "2026-09-11"
+  },
+  {
+   "id": "rec8dy64bmamVQYVn",
+   "name": "Constellation",
+   "shortName": "Constellation",
+   "description": "Center for collaborative research in AI safety, supporting promising work through fellowships, an incubator, and hosting individuals and teams.",
+   "category": [
+    "Research support",
+    "Training and education"
+   ],
+   "status": "Active",
+   "scale": "Medium",
+   "url": "https://www.constellation.org/",
+   "lastModified": "2026-12-09"
+  },
+  {
+   "id": "recNDjx4RQ0duyibW",
+   "name": "Constellation Visiting Fellows",
+   "shortName": "Visiting Fellows",
+   "description": "Lightly structured residency for people already working full-time on AI safety, offering a research center to work from while connecting with researchers and collaborators.",
+   "category": [
+    "Training and education"
+   ],
+   "status": "Active",
+   "scale": "Small",
+   "url": "https://constellation.org/programs/visiting-fellowship",
+   "lastModified": "2026-08-25"
+  },
+  {
+   "id": "recHUhywpQDOysdfs",
+   "name": "Contramont Research",
+   "shortName": "Contramont",
+   "description": "Studies where AI safety and security methods break – currently focusing on cryptographic model organisms.",
+   "category": [
+    "Empirical research"
+   ],
+   "status": "Active",
+   "scale": "Small",
+   "url": "https://contramont.org/",
+   "lastModified": "2026-06-23"
+  },
+  {
+   "id": "recJtbkdIAh0Mnvsy",
+   "name": "ControlAI",
+   "shortName": "ControlAI",
+   "description": "Nonprofit fighting to keep humanity in control of AI by conducting public outreach, helping people contact their representatives, and briefing policymakers.",
+   "category": [
+    "Governance",
+    "Advocacy"
+   ],
+   "status": "Active",
+   "scale": "Medium",
+   "url": "https://controlai.org/",
+   "lastModified": "2026-08-14"
+  },
+  {
+   "id": "recKTdfnx4oYCxnmk",
+   "name": "Convergence Analysis",
+   "shortName": "Convergence",
+   "description": "Building a foundational series of sociotechnical reports on key AI scenarios and governance recommendations, and conducting awareness campaigns.",
+   "category": [
+    "Strategy",
+    "Advocacy",
+    "Governance"
+   ],
+   "status": "Active",
+   "scale": "Medium",
+   "url": "https://www.convergenceanalysis.org/",
+   "lastModified": "2026-11-18"
+  },
+  {
+   "id": "rec4AQBFELP5dwiEx",
+   "name": "Cooperative AI Foundation (CAIF)",
+   "shortName": "CAIF",
+   "description": "Charity foundation backed by a large philanthropic commitment supporting research into improving cooperative intelligence of advanced AI.",
+   "category": [
+    "Funding"
+   ],
+   "status": "Active",
+   "scale": "Medium",
+   "url": "https://www.cooperativeai.com/foundation",
+   "lastModified": "2026-08-18"
+  },
+  {
+   "id": "recbypfQVkaqhWbKY",
+   "name": "Cooperative AI Summer School",
+   "shortName": "CAIF Summer School",
+   "description": "Advanced 5-day program for early-career professionals already working in or studying cooperative AI.",
+   "category": [
+    "Training and education"
+   ],
+   "status": "Active",
+   "scale": "Small",
+   "url": "https://www.cooperativeai.com/summer-school/summer-school-2026",
+   "lastModified": "2026-08-18"
+  },
+  {
+   "id": "recuJqaxNbFi27GPV",
+   "name": "Daniel Paleka's Newsletter",
+   "shortName": "Daniel Paleka",
+   "description": "Blog by AI safety researcher Daniel Paleka on AI research and making the future go well. Began as paper notes and AI safety news roundups but now posts irregularly.",
+   "category": [
+    "Blog"
+   ],
+   "status": "Active",
+   "scale": "Medium",
+   "url": "https://newsletter.danielpaleka.com/",
+   "lastModified": "2026-10-07"
+  },
+  {
+   "id": "rec0m6bg7zcQ2oTpS",
+   "name": "DeepMind Safety Research",
+   "shortName": "DeepMind Safety",
+   "description": "Blog from the Google DeepMind safety team discussing research ideas about building AI safely and responsibly.",
+   "category": [
+    "Blog"
+   ],
+   "status": "Active",
+   "scale": "Small",
+   "url": "https://deepmindsafetyresearch.medium.com/",
+   "lastModified": "2026-06-01"
+  },
+  {
+   "id": "recp1UFdcgql2wUpZ",
+   "name": "DeepSeek",
+   "shortName": "DeepSeek",
+   "description": "Chinese capabilities lab developing and releasing open-weights large language models. Created DeepSeek-R1.",
+   "category": [
+    "Capabilities research"
+   ],
+   "status": "Active",
+   "scale": "Small",
+   "url": "https://www.deepseek.com/",
+   "lastModified": "2025-10-19"
+  },
+  {
+   "id": "recrheFyZWgT3ut8M",
+   "name": "Doom Debates",
+   "shortName": "Doom Debates",
+   "description": "Channel hosted by Liron Shapira featuring debates, explainers, and live Q&A sessions, focused on existential risk and other implications of superintelligence.",
+   "category": [
+    "Video"
+   ],
+   "status": "Active",
+   "scale": "Medium",
+   "url": "https://www.youtube.com/@DoomDebates",
+   "lastModified": "2026-08-26"
+  },
+  {
+   "id": "recxg7Q2L2NEFP8NV",
+   "name": "Dovetail",
+   "shortName": "Dovetail",
+   "description": "Research group working on foundational mathematics that provides an understanding of the nature of AI agents.",
+   "category": [
+    "Conceptual research"
+   ],
+   "status": "Active",
+   "scale": "Small",
+   "url": "https://dovetailresearch.org/",
+   "lastModified": "2026-12-08"
+  },
+  {
+   "id": "reczioM15lvYS4Aes",
+   "name": "Dr Waku",
+   "shortName": "Dr Waku",
+   "description": "Computer science PhD and AI research scientist talking about how AI will likely affect the world, along with expert interviews.",
+   "category": [
+    "Video"
+   ],
+   "status": "Active",
+   "scale": "Small",
+   "url": "https://www.youtube.com/@DrWaku/",
+   "lastModified": "2026-08-24"
+  },
+  {
+   "id": "recgpFFzVbWtsvCdi",
+   "name": "Dr. Roman Yampolskiy",
+   "shortName": "Roman Yampolskiy",
+   "description": "Professor at University of Louisville with a background in cybersecurity, and author of over 100 publications – including 2 books on AI safety.",
+   "category": [
+    "Conceptual research"
+   ],
+   "status": "Active",
+   "scale": "Small",
+   "url": "https://www.romanyampolskiy.com/",
+   "lastModified": "2026-08-26"
+  },
+  {
+   "id": "recgOt3QWFOS44WSn",
+   "name": "Dwarkesh Podcast",
+   "shortName": "Dwarkesh Podcast",
+   "description": "Well-researched interviews with influential intellectuals going in-depth on AI and technology, and their broader societal implications.",
+   "category": [
+    "Podcast"
+   ],
+   "status": "Active",
+   "scale": "Small",
+   "url": "https://www.dwarkesh.com/",
+   "lastModified": "2026-01-20"
+  },
+  {
+   "id": "recDaHglyXODmpBkV",
+   "name": "Dylan Hadfield-Menell",
+   "shortName": "Dylan Hadfield-Menell",
+   "description": "Associate professor at MIT working on agent alignment. Runs the Algorithmic Alignment Group.",
+   "category": [
+    "Conceptual research",
+    "Empirical research"
+   ],
+   "status": "Active",
+   "scale": "Small",
+   "url": "https://people.csail.mit.edu/dhm/",
+   "lastModified": "2026-12-08"
+  },
+  {
+   "id": "reckxlVepHPldv2rU",
+   "name": "EA Infrastructure Fund (EAIF)",
+   "shortName": "EAIF",
+   "description": "Aims to increase the impact of effective altruism projects (including AI safety) by increasing their access to talent, capital, and knowledge. Run by Effective Altruism Funds.",
+   "category": [
+    "Funding"
+   ],
+   "status": "Active",
+   "scale": "Medium",
+   "url": "https://funds.effectivealtruism.org/funds/ea-community",
+   "lastModified": "2026-08-18"
+  },
+  {
+   "id": "recxQWdArhKtHO9UR",
+   "name": "Effective Altruism Domains",
+   "shortName": "EA Domains",
+   "description": "Directory of domains freely available to be used for high-impact projects, including those contributing to AI safety.",
+   "category": [
+    "Resource"
+   ],
+   "status": "Active",
+   "scale": "Small",
+   "url": "https://ea.domains/",
+   "lastModified": "2025-11-13"
+  },
+  {
+   "id": "recTrldT9pjC3m3Up",
+   "name": "Effective Institutions Project (EIP)",
+   "shortName": "EIP",
+   "description": "Research and advisory organization focused on improving the way institutions make decisions on critical global challenges.",
+   "category": [
+    "Governance",
+    "Strategy"
+   ],
+   "status": "Active",
+   "scale": "Small",
+   "url": "https://effectiveinstitutionsproject.org/",
+   "lastModified": "2025-11-14"
+  },
+  {
+   "id": "recZWMnJKfJdqeQhB",
+   "name": "Effective Thesis",
+   "shortName": "Effective Thesis",
+   "description": "Empowering students to use their theses as a pathway to impact. Lists research topic ideas and runs programs coaching people working on them.",
+   "category": [
+    "Career support"
+   ],
+   "status": "Active",
+   "scale": "Small",
+   "url": "https://www.effectivethesis.org/",
+   "lastModified": "2026-06-23"
+  },
+  {
+   "id": "rec2R2yl4dyHeQuNp",
+   "name": "Effective Thesis Fellowship",
+   "shortName": "ET Fellowship",
+   "description": "Pairs students and early-career researchers with partner organizations working on problems like AI safety. Participants develop a thesis or research project with mentorship.",
+   "category": [
+    "Training and education"
+   ],
+   "status": "Active",
+   "scale": "Medium",
+   "url": "https://www.effectivethesis.org/key-services/effective-thesis-fellowship",
+   "lastModified": "2026-08-18"
+  },
+  {
+   "id": "reclnvRopPoxbeEm0",
+   "name": "EleutherAI",
+   "shortName": "EleutherAI",
+   "description": "Open-source research lab focused on interpretability and alignment. Operates primarily through a public Discord server, where research is discussed and projects are coordinated.",
+   "category": [
+    "Empirical research",
+    "Capabilities research"
+   ],
+   "status": "Active",
+   "scale": "Medium",
+   "url": "https://www.eleuther.ai/",
+   "lastModified": "2025-10-19"
+  },
+  {
+   "id": "rec3mNs6pp2lUnt1B",
+   "name": "Encode",
+   "shortName": "Encode",
+   "description": "Advocates for frontier AI safety legislation at US state and federal level. Sponsored California's SB 53 and supported New York's RAISE Act.",
+   "category": [
+    "Governance",
+    "Advocacy"
+   ],
+   "status": "Active",
+   "scale": "Small",
+   "url": "https://encodeai.org/",
+   "lastModified": "2026-11-18"
+  },
+  {
+   "id": "rectfeLtRpqco8KS8",
+   "name": "Epoch AI",
+   "shortName": "Epoch AI",
+   "description": "Research institute examining the driving forces behind AI and forecasting its economic and societal impact.",
+   "category": [
+    "Forecasting",
+    "Strategy"
+   ],
+   "status": "Active",
+   "scale": "Medium",
+   "url": "https://epoch.ai/",
+   "lastModified": "2026-08-18"
+  },
+  {
+   "id": "recEPfPNEIjvqtoBX",
+   "name": "Equilibria Network",
+   "shortName": "Equilibria Network",
+   "description": "Aiming to predict where multi-agent AI systems break down and identify control levers to prevent collective AI behavior from being harmful.",
+   "category": [
+    "Conceptual research",
+    "Governance"
+   ],
+   "status": "Active",
+   "scale": "Small",
+   "url": "https://eq-network.org/",
+   "lastModified": "2026-08-26"
+  },
+  {
+   "id": "rec18eGp6WwRCHgzw",
+   "name": "Ergo Impact",
+   "shortName": "Ergo",
+   "description": "Helping philanthropists find, fund, and scale the most promising people and solutions to the world’s most pressing problems.",
+   "category": [
+    "Funding"
+   ],
+   "status": "Active",
+   "scale": "Medium",
+   "url": "https://ergoimpact.org/",
+   "lastModified": "2026-08-26"
+  },
+  {
+   "id": "rec5PqoPjKaph9p53",
+   "name": "European AI Office",
+   "shortName": "EU AI Office",
+   "description": "Established within the European Commission as the center of AI expertise in the EU, playing a key role in implementing the AI Act.",
+   "category": [
+    "Governance"
+   ],
+   "status": "Active",
+   "scale": "Medium",
+   "url": "https://digital-strategy.ec.europa.eu/en/policies/ai-office",
+   "lastModified": "2026-10-09"
+  },
+  {
+   "id": "recaGgHDxTkosc4Pc",
+   "name": "European Network for AI Safety (ENAIS)",
+   "shortName": "ENAIS",
+   "description": "Community of researchers and policymakers from over 13 countries across Europe, united in their efforts to advance AI safety.",
+   "category": [
+    "Research support"
+   ],
+   "status": "Active",
+   "scale": "Medium",
+   "url": "https://enais.co/",
+   "lastModified": "2026-12-11"
+  },
+  {
+   "id": "recAVqxJOV7DS0gIN",
+   "name": "EuroSafeAI",
+   "shortName": "EuroSafeAI",
+   "description": "Swiss research org led by Prof. Zhijing Jin aiming to advance AI safety and security through rigorous research, threat assessment, and mitigation strategies.",
+   "category": [
+    "Empirical research",
+    "Governance"
+   ],
+   "status": "Active",
+   "scale": "Small",
+   "url": "https://safe.eu/",
+   "lastModified": "2026-11-29"
+  },
+  {
+   "id": "recxMemd6Zzh5q8uw",
+   "name": "Evitable",
+   "shortName": "Evitable",
+   "description": "Nonprofit founded by David Krueger aiming to inform and organize the public around societal-scale risks and harms of AI.",
+   "category": [
+    "Advocacy"
+   ],
+   "status": "Active",
+   "scale": "Small",
+   "url": "https://evitable.com/",
+   "lastModified": "2026-12-15"
+  },
+  {
+   "id": "recd1VYK3aKP2XbWo",
+   "name": "Existential Risk Observatory (ERO)",
+   "shortName": "ERO",
+   "description": "Informing the public debate on existential risks, on the basis that awareness is the first step towards reducing those risks.",
+   "category": [
+    "Advocacy",
+    "Governance"
+   ],
+   "status": "Active",
+   "scale": "Medium",
+   "url": "https://www.existentialriskobservatory.org/",
+   "lastModified": "2026-12-09"
+  },
+  {
+   "id": "recuks6BDTkO30rqc",
+   "name": "Explainable",
+   "shortName": "Explainable",
+   "description": "Empowering organizations, researchers, and creators to translate the future of AI into stories the world understands.",
+   "category": [
+    "Advocacy"
+   ],
+   "status": "Active",
+   "scale": "Small",
+   "url": "https://explainable.media/",
+   "lastModified": "2026-03-06"
+  },
+  {
+   "id": "recSRrlGCTilQa6tc",
+   "name": "FAR.AI",
+   "shortName": "FAR.AI",
+   "description": "Conducting research, hosting events, and running programs – including the FAR.Labs coworking space.",
+   "category": [
+    "Empirical research",
+    "Research support",
+    "Funding"
+   ],
+   "status": "Active",
+   "scale": "Medium",
+   "url": "https://far.ai/",
+   "lastModified": "2026-11-26"
+  },
+  {
+   "id": "recRF7YNE15zg4rRa",
+   "name": "FAR․AI YouTube channel",
+   "shortName": "FAR․AI",
+   "description": "Talks given by AI safety experts at various events, covering topics ranging from mechanistic interpretability to evals and governance.",
+   "category": [
+    "Video"
+   ],
+   "status": "Active",
+   "scale": "Small",
+   "url": "https://www.youtube.com/@FARAIResearch",
+   "lastModified": "2025-12-03"
+  },
+  {
+   "id": "recKz1VAzykDc3CQW",
+   "name": "Fathom",
+   "shortName": "Fathom",
+   "description": "Working on the Independent Verification Organizations (IVO) model, where accredited third-party evaluators certify AI products against government-set outcomes.",
+   "category": [
+    "Governance"
+   ],
+   "status": "Active",
+   "scale": "Small",
+   "url": "https://fathom.org/",
+   "lastModified": "2026-12-08"
+  },
+  {
+   "id": "recEab0YoNyF5aw9O",
+   "name": "Forecasting Research Institute (FRI)",
+   "shortName": "FRI",
+   "description": "Advancing the science of forecasting for the public good by working with policymakers and nonprofits to design practical forecasting tools, and test them in large experiments.",
+   "category": [
+    "Forecasting"
+   ],
+   "status": "Active",
+   "scale": "Medium",
+   "url": "https://forecastingresearch.org",
+   "lastModified": "2026-12-11"
+  },
+  {
+   "id": "recdKvPntxzqLY3Qr",
+   "name": "Foresight Fellowship",
+   "shortName": "Foresight Fellowship",
+   "description": "1-year program catalyzing collaboration among young scientists, engineers, and innovators working to advance technologies for the benefit of life.",
+   "category": [
+    "Training and education"
+   ],
+   "status": "Active",
+   "scale": "Small",
+   "url": "https://foresight.org/engage/fellowship/",
+   "lastModified": "2026-08-25"
+  },
+  {
+   "id": "receXVRbwtUYp4gnO",
+   "name": "Foresight Institute: Funding",
+   "shortName": "Foresight Institute",
+   "description": "Foresight's 'AI for Science & Safety Nodes' program offers funding, a community hub, and local compute in either San Francisco or Berlin.",
+   "category": [
+    "Funding"
+   ],
+   "status": "Active",
+   "scale": "Medium",
+   "url": "https://foresight.org/grants/ai-science-safety-nodes-rfp/",
+   "lastModified": "2026-09-11"
+  },
+  {
+   "id": "rec1XEk9LnTSTvpvN",
+   "name": "Forethought",
+   "shortName": "Forethought",
+   "description": "Small research nonprofit focused on how to navigate the transition to a world with superintelligent AI systems.",
+   "category": [
+    "Strategy"
+   ],
+   "status": "Active",
+   "scale": "Small",
+   "url": "https://www.forethought.org/",
+   "lastModified": "2026-09-15"
+  },
+  {
+   "id": "recPT48mLi9ULHle9",
+   "name": "Formation Research",
+   "shortName": "Formation Research",
+   "description": "Aiming to reduce lock-in risks by researching fundamental lock-in dynamics and implementing high-impact interventions.",
+   "category": [
+    "Conceptual research",
+    "Empirical research",
+    "Governance"
+   ],
+   "status": "Active",
+   "scale": "Small",
+   "url": "https://www.formationresearch.org/",
+   "lastModified": "2026-10-05"
+  },
+  {
+   "id": "recF4IkAEBHOqUSW9",
+   "name": "Founders Pledge",
+   "shortName": "Founders Pledge",
+   "description": "Helping entrepreneurs direct their charitable giving where it will do the most good by researching the world’s biggest problems and identifying the most effective solutions.",
+   "category": [
+    "Funding"
+   ],
+   "status": "Active",
+   "scale": "Medium",
+   "url": "https://www.founderspledge.com/",
+   "lastModified": "2026-08-18"
+  },
+  {
+   "id": "recZHliwhnev8vMe6",
+   "name": "Frame Fellowship",
+   "shortName": "Frame",
+   "description": "Accelerator for creators educating the public about AI safety. Fellows spend ten weeks making video and social media content, with studio space, mentorship, and production support.",
+   "category": [
+    "Training and education"
+   ],
+   "status": "Active",
+   "scale": "Small",
+   "url": "https://framefellowship.com/",
+   "lastModified": "2026-12-07"
+  },
+  {
+   "id": "recblcqL0kx25Pwkk",
+   "name": "Frontier AI Safety Research (FAIR)",
+   "shortName": "FAIR",
+   "description": "Argentine nonprofit conducting both theoretical and empirical research to advance frontier AI safety as a sociotechnical challenge.",
+   "category": [
+    "Conceptual research",
+    "Empirical research",
+    "Governance"
+   ],
+   "status": "Active",
+   "scale": "Small",
+   "url": "https://fair-uba.com/",
+   "lastModified": "2026-08-26"
+  },
+  {
+   "id": "recnVNa7vLvyEbJLP",
+   "name": "Future Impact Group (FIG) Fellowship",
+   "shortName": "FIG Fellowship",
+   "description": "Remote, part-time research opportunities in AI policy and philosophy for safe AI. Provides ongoing support, including coworking sessions, issue troubleshooting, and career guidance.",
+   "category": [
+    "Training and education"
+   ],
+   "status": "Active",
+   "scale": "Small",
+   "url": "https://futureimpact.group/",
+   "lastModified": "2026-08-18"
+  },
+  {
+   "id": "recxFAHD71iqdWAOd",
+   "name": "Future Matters",
+   "shortName": "Future Matters",
+   "description": "Conducts research and provides strategy consulting services to clients trying to advance AI safety – and other causes – through policy, politics, coalitions, or social movements.",
+   "category": [
+    "Research support",
+    "Governance"
+   ],
+   "status": "Active",
+   "scale": "Medium",
+   "url": "https://future-matters.org/",
+   "lastModified": "2026-12-09"
+  },
+  {
+   "id": "recYnqtc4gyTdIHv6",
+   "name": "Future of Life Foundation (FLF)",
+   "shortName": "FLF",
+   "description": "FLI-affiliated accelerator aiming to steer transformative technology towards benefiting life and away from extreme large-scale risks by launching 3–5 organizations per year",
+   "category": [
+    "Funding"
+   ],
+   "status": "Active",
+   "scale": "Medium",
+   "url": "https://www.flf.org/",
+   "lastModified": "2026-10-05"
+  },
+  {
+   "id": "recpprUZwr9VkUKBX",
+   "name": "Future of Life Institute (FLI) Podcast",
+   "shortName": "FLI Podcast",
+   "description": "Interviews with existential risk researchers, policy experts, philosophers, and a range of other influential thinkers.",
+   "category": [
+    "Podcast"
+   ],
+   "status": "Active",
+   "scale": "Medium",
+   "url": "https://futureoflife.org/podcast/",
+   "lastModified": "2026-11-03"
+  },
+  {
+   "id": "recYRh7HL7oCJS009",
+   "name": "Future of Life Institute (FLI) YouTube channel",
+   "shortName": "FLI",
+   "description": "Explainer videos, expert interviews, and short films on existential risk from AI and other powerful technologies.",
+   "category": [
+    "Video"
+   ],
+   "status": "Active",
+   "scale": "Small",
+   "url": "https://www.youtube.com/@futureoflifeinstitute",
+   "lastModified": "2026-08-18"
+  },
+  {
+   "id": "recrAaL2bQVRYmr5q",
+   "name": "Gen Stream",
+   "shortName": "Gen Stream",
+   "description": "For generalists moving into AI safety. Participants build a project sourced from an AI safety org, with talks, red teaming, and mentor 1-1s – ending with a demo day.",
+   "category": [
+    "Training and education"
+   ],
+   "status": "Active",
+   "scale": "Small",
+   "url": "https://genstream.org/",
+   "lastModified": "2026-11-22"
+  },
+  {
+   "id": "rec1y68q7pvY9XFrK",
+   "name": "Generality Labs",
+   "shortName": "Generality",
+   "description": "Spin-off from Arcadia Impact building measurement science for AI safety. Maintains a repository of different evals and provides third-party eval audits.",
+   "category": [
+    "Empirical research",
+    "Research support"
+   ],
+   "status": "Active",
+   "scale": "Small",
+   "url": "https://generality.org/",
+   "lastModified": "2026-11-23"
+  },
+  {
+   "id": "recpGEUvZZCL87g08",
+   "name": "Generator Residency",
+   "shortName": "Generator",
+   "description": "Program run by Kairos and Constellation for AI safety generalists. Residents start a new project or join an organization, with mentorship and help landing full-time roles.",
+   "category": [
+    "Career support",
+    "Training and education"
+   ],
+   "status": "Active",
+   "scale": "Small",
+   "url": "https://generatorresidency.org",
+   "lastModified": "2026-12-07"
+  },
+  {
+   "id": "recTBO2KAjWZD9lJx",
+   "name": "Geodesic Research",
+   "shortName": "Geodesic",
+   "description": "UK-based technical AI safety org building robust initializations for alignment – base models shaped through pre- and mid-training to hold up under capabilities reinforcement learning.",
+   "category": [
+    "Empirical research"
+   ],
+   "status": "Active",
+   "scale": "Small",
+   "url": "https://geodesicresearch.ai/",
+   "lastModified": "2026-06-23"
+  },
+  {
+   "id": "recEhTMH4GooGMaxj",
+   "name": "Giving What We Can (GWWC)",
+   "shortName": "GWWC",
+   "description": "Community of donors who have pledged to donate a significant portion of their income to highly effective charities, including those in AI safety.",
+   "category": [
+    "Funding"
+   ],
+   "status": "Active",
+   "scale": "Medium",
+   "url": "https://www.givingwhatwecan.org/",
+   "lastModified": "2026-08-18"
+  },
+  {
+   "id": "rec3oqODxzqGFwo7y",
+   "name": "Global Catastrophic Risk Institute (GCRI)",
+   "shortName": "GCRI",
+   "description": "Small think tank developing solutions for reducing existential risk by leveraging both scholarship and the demands of real-world decision-making.",
+   "category": [
+    "Strategy"
+   ],
+   "status": "Active",
+   "scale": "Small",
+   "url": "https://gcri.org/",
+   "lastModified": "2025-11-17"
+  },
+  {
+   "id": "recEyZ45povatDhed",
+   "name": "Global Challenges Project (GCP)",
+   "shortName": "GCP",
+   "description": "Intensive 3-day workshops for people to explore the foundational arguments around risks from advanced AI (and biotechnology). Run by Kairos.",
+   "category": [
+    "Training and education"
+   ],
+   "status": "Active",
+   "scale": "Medium",
+   "url": "https://www.globalchallengesproject.org/",
+   "lastModified": "2026-10-27"
+  },
+  {
+   "id": "rec1JabBvTzkHKqwA",
+   "name": "Global Partnership on AI (GPAI)",
+   "shortName": "GPAI",
+   "description": "International initiative with 46 member countries working to implement human-centric, safe, secure, and trustworthy AI embodied in the principles of the OECD Recommendation on AI.",
+   "category": [
+    "Strategy",
+    "Governance"
+   ],
+   "status": "Active",
+   "scale": "Medium",
+   "url": "https://www.oecd.org/en/about/programmes/global-partnership-on-artificial-intelligence.html",
+   "lastModified": "2026-11-22"
+  },
+  {
+   "id": "recttbTjccE1yw9qR",
+   "name": "Good Ancestors",
+   "shortName": "Good Ancestors",
+   "description": "Australian lobbying organization focused on AI safety policy and other AI-related issues, including cybersecurity and biosecurity. Also runs Australians for AI Safety.",
+   "category": [
+    "Governance"
+   ],
+   "status": "Active",
+   "scale": "Small",
+   "url": "https://www.goodancestors.org.au/",
+   "lastModified": "2026-12-16"
+  },
+  {
+   "id": "recc0XsHKXgkiDNAz",
+   "name": "Good Impressions",
+   "shortName": "Good Impressions",
+   "description": "Marketing firm helping socially impactful projects grow, both through consulting and running full-scale campaigns.",
+   "category": [
+    "Research support"
+   ],
+   "status": "Active",
+   "scale": "Small",
+   "url": "https://www.goodimpressionsmedia.com/",
+   "lastModified": "2026-12-09"
+  },
+  {
+   "id": "rectT9UhJTa2JfgbS",
+   "name": "Goodfire",
+   "shortName": "Goodfire",
+   "description": "Mechanistic interpretability lab building infrastructure to allow researchers to decode neural networks in order to make them more understandable, editable, and safer.",
+   "category": [
+    "Empirical research"
+   ],
+   "status": "Active",
+   "scale": "Medium",
+   "url": "https://www.goodfire.com/",
+   "lastModified": "2026-12-07"
+  },
+  {
+   "id": "recqcztUX3esss7mH",
+   "name": "GovAI Fellowship",
+   "shortName": "GovAI Fellowship",
+   "description": "3-month program by the Centre for the Governance of AI, designed to help professionals transition to working on AI governance – including in roles in which research is not the main duty.",
+   "category": [
+    "Training and education"
+   ],
+   "status": "Active",
+   "scale": "Medium",
+   "url": "https://www.governance.ai/opportunities",
+   "lastModified": "2026-08-18"
+  },
+  {
+   "id": "rec1yfW7k0l6jBU9V",
+   "name": "Gray Swan",
+   "shortName": "Gray Swan",
+   "description": "For-profit company developing tools that automatically assess the risks of AI models and developing its own AI models aiming to provide best-in-class safety and security.",
+   "category": [
+    "Capabilities research",
+    "Empirical research"
+   ],
+   "status": "Active",
+   "scale": "Small",
+   "url": "https://www.grayswan.ai/",
+   "lastModified": "2026-10-20"
+  },
+  {
+   "id": "recche9wU479jq6cG",
+   "name": "Guidelight AI Standards",
+   "shortName": "Guidelight",
+   "description": "Assesses AI companies' control practices and is developing an alignment standard. Organized the Pacing the Frontier open letter together with Encode.",
+   "category": [
+    "Governance",
+    "Advocacy"
+   ],
+   "status": "Active",
+   "scale": "Small",
+   "url": "https://guidelight.ai",
+   "lastModified": "2026-11-17"
+  },
+  {
+   "id": "rec0cKT6GLer11Sxt",
+   "name": "Halcyon Futures",
+   "shortName": "Halcyon",
+   "description": "Identifying leaders from business, policy, and academia, and helping them take on ambitious projects in AI safety (and other areas). Helped launch Goodfire, Transluce, etc.",
+   "category": [
+    "Funding",
+    "Career support"
+   ],
+   "status": "Active",
+   "scale": "Small",
+   "url": "https://halcyonfutures.org/",
+   "lastModified": "2026-08-23"
+  },
+  {
+   "id": "recTZPdmyanQk8lHU",
+   "name": "Harmony Intelligence",
+   "shortName": "Harmony",
+   "description": "For-profit creating defensive cybersecurity products that mitigate AI x cyber risk. Also supports the Australian government with AI safety evals and policymaking.",
+   "category": [
+    "Empirical research",
+    "Strategy"
+   ],
+   "status": "Active",
+   "scale": "Small",
+   "url": "https://www.harmonyintelligence.com/",
+   "lastModified": "2026-12-08"
+  },
+  {
+   "id": "rec31Xv1DHFqjlyEk",
+   "name": "Heron AI Security",
+   "shortName": "Heron",
+   "description": "Working to bridge the gap between frontier AI models and the level of cybersecurity they need by connecting professionals to high-leverage opportunities in AI security.",
+   "category": [
+    "Career support",
+    "Training and education"
+   ],
+   "status": "Active",
+   "scale": "Small",
+   "url": "https://www.heronsec.ai/",
+   "lastModified": "2026-11-19"
+  },
+  {
+   "id": "recKg6a4Zhx6KFz20",
+   "name": "High Impact Professionals (HIP)",
+   "shortName": "HIP",
+   "description": "Helping working professionals transform their careers into a force for good through their talent directory and Impact Accelerator Program.",
+   "category": [
+    "Career support"
+   ],
+   "status": "Active",
+   "scale": "Small",
+   "url": "https://www.highimpactprofessionals.org/",
+   "lastModified": "2026-11-03"
+  },
+  {
+   "id": "rec3GoMfAf5WMD0xe",
+   "name": "HIP Impact Accelerator Program (IAP)",
+   "shortName": "IAP",
+   "description": "Helps experienced mid-career and senior professionals move into high-impact careers – through a guided workbook, weekly group sessions, and ongoing support.",
+   "category": [
+    "Training and education"
+   ],
+   "status": "Active",
+   "scale": "Small",
+   "url": "https://www.highimpactprofessionals.org/impact-accelerator",
+   "lastModified": "2026-08-18"
+  },
+  {
+   "id": "recH3aByvFqXGlZtj",
+   "name": "Human-aligned AI Summer School",
+   "shortName": "HAAISS",
+   "description": "Annual 4-day program held in Prague, Czech Republic, teaching alignment research methodology through talks, workshops, and discussions.",
+   "category": [
+    "Training and education"
+   ],
+   "status": "Active",
+   "scale": "Medium",
+   "url": "https://humanaligned.ai/",
+   "lastModified": "2026-12-07"
+  },
+  {
+   "id": "recs5jFScCupODdQ2",
+   "name": "Humans in Control",
+   "shortName": "Humans in Control",
+   "description": "Advocacy org demanding transparency, accountability, and safeguards to protect humanity from the risks of unchecked AI.",
+   "category": [
+    "Advocacy"
+   ],
+   "status": "Active",
+   "scale": "Small",
+   "url": "https://humansincontrol.org/",
+   "lastModified": "2026-05-30"
+  },
+  {
+   "id": "rec1Sd9dKL0Qa2fzT",
+   "name": "IAPS AI Policy Fellowship",
+   "shortName": "AI Policy Fellowship",
+   "description": "Fully-funded, 3-month program by the Institute for AI Policy and Strategy (IAPS) for professionals seeking to strengthen practical policy skills for managing the challenges of advanced AI.",
+   "category": [
+    "Training and education"
+   ],
+   "status": "Active",
+   "scale": "Small",
+   "url": "https://www.iaps.ai/fellowship",
+   "lastModified": "2026-08-18"
+  },
+  {
+   "id": "recguE17H3Nncv8pX",
+   "name": "Iliad",
+   "shortName": "Iliad",
+   "description": "Research and field-building org that incubates technical research bets, runs a training program, hosts conferences and a fellowship, and has launched an alignment journal.",
+   "category": [
+    "Conceptual research",
+    "Training and education",
+    "Research support"
+   ],
+   "status": "Active",
+   "scale": "Medium",
+   "url": "https://www.iliad.ac/",
+   "lastModified": "2026-11-17"
+  },
+  {
+   "id": "recU4oNiBihJxdGGj",
+   "name": "ILINA Program",
+   "shortName": "ILINA",
+   "description": "African-led research program dedicated to developing talent, generating research, and shaping policy to advance AI safety.",
+   "category": [
+    "Training and education",
+    "Governance"
+   ],
+   "status": "Active",
+   "scale": "Small",
+   "url": "https://www.ilinaprogram.org/",
+   "lastModified": "2026-12-15"
+  },
+  {
+   "id": "recMEm9yOcQFg29AB",
+   "name": "Impact Ops",
+   "shortName": "Impact Ops",
+   "description": "Providing consultancy and hands-on support to help high-impact organizations upgrade their operations.",
+   "category": [
+    "Research support"
+   ],
+   "status": "Active",
+   "scale": "Small",
+   "url": "https://impact-ops.org/",
+   "lastModified": "2026-08-26"
+  },
+  {
+   "id": "reco2ZTrMTWE1gOS0",
+   "name": "Institute for AI Policy and Strategy (IAPS)",
+   "shortName": "IAPS",
+   "description": "Research and field-building organization focusing on policy and standards, compute governance, and international governance and China.",
+   "category": [
+    "Governance",
+    "Strategy"
+   ],
+   "status": "Active",
+   "scale": "Small",
+   "url": "https://www.iaps.ai/",
+   "lastModified": "2025-10-19"
+  },
+  {
+   "id": "recgdFA0myFAYzupZ",
+   "name": "Institute for Law & AI (LawAI)",
+   "shortName": "LawAI",
+   "description": "Think tank researching and advising on the legal challenges posed by AI, premised on the idea that sound legal analysis will promote security, welfare, and the rule of law.",
+   "category": [
+    "Governance"
+   ],
+   "status": "Active",
+   "scale": "Medium",
+   "url": "https://law-ai.org/",
+   "lastModified": "2026-12-15"
+  },
+  {
+   "id": "recVc2pAt50yZQusB",
+   "name": "Institute for Law & AI (LawAI): Research Fellowships",
+   "shortName": "LawAI Fellowships",
+   "description": "Paid placements for law students, professionals, and academics to work at the frontier of AI law and policy. Cohorts run across US Law, EU Law, and Legal Frontiers tracks.",
+   "category": [
+    "Training and education"
+   ],
+   "status": "Active",
+   "scale": "Medium",
+   "url": "https://law-ai.org/seasonal-fellowships/",
+   "lastModified": "2026-12-15"
+  },
+  {
+   "id": "recESFJtfgNKiR9CI",
+   "name": "Institute for Responsible Superintelligence (RESI)",
+   "shortName": "RESI",
+   "description": "Builds the foundations of safe-by-design superintelligence, with guarantees analyzable before deployment. Draws on computer science, mathematics, economics, and law.",
+   "category": [
+    "Conceptual research"
+   ],
+   "status": "Active",
+   "scale": "Small",
+   "url": "https://resi.org/",
+   "lastModified": "2026-11-22"
+  },
+  {
+   "id": "recLlrsIYKHYavL6s",
+   "name": "Institute for Security and Technology (IST)",
+   "shortName": "IST",
+   "description": "Security think tank whose AI work spans loss of control, AI in nuclear command, control & communications (NC3), and frontier-model security.",
+   "category": [
+    "Governance"
+   ],
+   "status": "Active",
+   "scale": "Small",
+   "url": "https://securityandtechnology.org/",
+   "lastModified": "2026-06-30"
+  },
+  {
+   "id": "rec6tGp0m2Hum6UwC",
+   "name": "Intelligence Rising",
+   "shortName": "Intelligence Rising",
+   "description": "Workshop letting decision-makers experience the tensions and risks that can emerge in the highly competitive environment of AI development through an educational roleplay game.",
+   "category": [
+    "Strategy",
+    "Governance",
+    "Training and education"
+   ],
+   "status": "Active",
+   "scale": "Small",
+   "url": "https://www.intelligencerising.org/",
+   "lastModified": "2025-10-19"
+  },
+  {
+   "id": "rec1IA5J4c2nJ7qf2",
+   "name": "International AI Governance Alliance (IAIGA)",
+   "shortName": "IAIGA",
+   "description": "Nonprofit dedicated to establishing an independent global organization capable of effectively mitigating extinction risks from AI and fairly distributing its economic benefits to all.",
+   "category": [
+    "Governance",
+    "Advocacy"
+   ],
+   "status": "Active",
+   "scale": "Small",
+   "url": "https://www.iaiga.org/",
+   "lastModified": "2026-10-07"
+  },
+  {
+   "id": "recZHVWDSY4ugRuez",
+   "name": "International Association for Safe & Ethical AI (IASEAI)",
+   "shortName": "IASEAI",
+   "description": "Connecting experts from academia, policy groups, civil society, industry, and beyond to promote research, shape policy, and build understanding around AI safety.",
+   "category": [
+    "Governance",
+    "Strategy"
+   ],
+   "status": "Active",
+   "scale": "Small",
+   "url": "https://www.iaseai.org/",
+   "lastModified": "2025-11-14"
+  },
+  {
+   "id": "rectZc2448djR1PZO",
+   "name": "Irreplaceable",
+   "shortName": "Irreplaceable",
+   "description": "US-based movement concerned with various risks from AI, including x-risk. Demands a freeze on AI development.",
+   "category": [
+    "Advocacy",
+    "Governance"
+   ],
+   "status": "Active",
+   "scale": "Small",
+   "url": "https://irreplaceable.org/",
+   "lastModified": "2026-12-10"
+  },
+  {
+   "id": "reci8MJrVWHyzmFAQ",
+   "name": "janus",
+   "shortName": "janus",
+   "description": "Independent researcher investigating LLM psychology and behavior. Created the 'Simulators' framework and the cyborgism research paradigm.",
+   "category": [
+    "Conceptual research",
+    "Empirical research"
+   ],
+   "status": "Active",
+   "scale": "Small",
+   "url": "https://www.lesswrong.com/users/janus-1",
+   "lastModified": "2026-10-20"
+  },
+  {
+   "id": "recz9CcM2H9caXapy",
+   "name": "Joe Carlsmith's Substack",
+   "shortName": "Joe Carlsmith",
+   "description": "Long-form philosophical essays on alignment, AI moral status, and civilizational epistemics around AGI.",
+   "category": [
+    "Blog"
+   ],
+   "status": "Active",
+   "scale": "Small",
+   "url": "https://joecarlsmith.substack.com/",
+   "lastModified": "2026-10-07"
+  },
+  {
+   "id": "recqymThIDbO4je6J",
+   "name": "John Wentworth",
+   "shortName": "John Wentworth",
+   "description": "Independent alignment researcher working on selection theorems, abstraction, and agency.",
+   "category": [
+    "Conceptual research"
+   ],
+   "status": "Active",
+   "scale": "Medium",
+   "url": "https://www.lesswrong.com/posts/gQY6LrTWJNkTv8YJR/the-pointers-problem-human-values-are-a-function-of-humans",
+   "lastModified": "2026-08-26"
+  },
+  {
+   "id": "recqthx7GF6Z4q9X8",
+   "name": "Juniper Ventures",
+   "shortName": "Juniper",
+   "description": "VC firm investing in AI safety startups. Run by exited founders and backed by Reid Hoffman, Eric Ries, and Geoff Ralston.",
+   "category": [
+    "Funding",
+    "Career support"
+   ],
+   "status": "Active",
+   "scale": "Small",
+   "url": "https://juniper.xyz/",
+   "lastModified": "2026-08-23"
+  },
+  {
+   "id": "recyiblUBfK7byzVE",
+   "name": "Kairos",
+   "shortName": "Kairos",
+   "description": "Fieldbuilding org accelerating talent into AI safety through SPAR (mentored research), Pathfinder (uni group support), GCP (workshops), and the Generator Residency.",
+   "category": [
+    "Training and education",
+    "Career support"
+   ],
+   "status": "Active",
+   "scale": "Medium",
+   "url": "https://kairos-project.org",
+   "lastModified": "2026-09-03"
+  },
+  {
+   "id": "recAuniJahvhS0E6J",
+   "name": "Law for AI Safety (LASI)",
+   "shortName": "LASI",
+   "description": "Brings together legal professionals to address large-scale AI risks. Pursues Freedom of Information requests and advances dialogue with the EU and Council of Europe.",
+   "category": [
+    "Governance",
+    "Advocacy"
+   ],
+   "status": "Active",
+   "scale": "Small",
+   "url": "https://lawforaisafety.org/",
+   "lastModified": "2026-10-23"
+  },
+  {
+   "id": "recd8tutQWTGc7WYG",
+   "name": "LawZero",
+   "shortName": "LawZero",
+   "description": "Advancing research and developing technical solutions for safe-by-design AI systems based on Scientist AI, a research direction led by Yoshua Bengio.",
+   "category": [
+    "Empirical research"
+   ],
+   "status": "Active",
+   "scale": "Medium",
+   "url": "https://lawzero.org/",
+   "lastModified": "2026-09-07"
+  },
+  {
+   "id": "recAA2MykDMyTKdh7",
+   "name": "Leaf: Dilemmas and Dangers in AI",
+   "shortName": "Leaf",
+   "description": "Interdisciplinary online fellowship helping teenagers explore how to steer cutting-edge AI technology toward benefiting humanity.",
+   "category": [
+    "Training and education"
+   ],
+   "status": "Active",
+   "scale": "Small",
+   "url": "https://leaf.courses/dilemmas-and-dangers-in-ai",
+   "lastModified": "2026-11-22"
+  },
+  {
+   "id": "recSevvrXZNlMGslf",
+   "name": "Legal Advocates for Safe Science and Technology (LASST)",
+   "shortName": "LASST",
+   "description": "Researching ways to use legal advocacy to make science and technology safer, informing legal professionals about how to help, and advocating in the courts and policy-setting institutions.",
+   "category": [
+    "Advocacy"
+   ],
+   "status": "Active",
+   "scale": "Small",
+   "url": "https://lasst.org/",
+   "lastModified": "2026-12-15"
+  },
+  {
+   "id": "recXl7M2v6R2cp6TK",
+   "name": "Legal Alliance for Just Technologies",
+   "shortName": "Just",
+   "description": "Using legal advocacy in Europe to address risks from frontier technologies, working to foster responsible development and implementation practices.",
+   "category": [
+    "Advocacy"
+   ],
+   "status": "Active",
+   "scale": "Small",
+   "url": "https://just-technologies.org/",
+   "lastModified": "2026-12-08"
+  },
+  {
+   "id": "recuVrUyHUtCOeXXw",
+   "name": "Lethal Intelligence",
+   "shortName": "Lethal Intelligence",
+   "description": "YouTube channel raising awareness about the lethal dangers of AGI through explainer videos and podcasts.",
+   "category": [
+    "Video"
+   ],
+   "status": "Active",
+   "scale": "Small",
+   "url": "https://www.youtube.com/@lethal-intelligence",
+   "lastModified": "2025-12-03"
+  },
+  {
+   "id": "rec5gIkAOtoeFcXYN",
+   "name": "Lionheart Ventures",
+   "shortName": "Lionheart",
+   "description": "VC firm investing in ethical founders developing transformative technologies that have the potential to impact humanity on a meaningful scale.",
+   "category": [
+    "Funding"
+   ],
+   "status": "Active",
+   "scale": "Small",
+   "url": "https://www.lionheart.vc/",
+   "lastModified": "2026-08-18"
+  },
+  {
+   "id": "recZCw1sLelefSlIy",
+   "name": "London AI Safety Research (LASR) Labs",
+   "shortName": "LASR Labs",
+   "description": "3-month program where participants work in teams of 3–4, supervised by an experienced AI safety researcher, to write an academic-style paper.",
+   "category": [
+    "Training and education"
+   ],
+   "status": "Active",
+   "scale": "Medium",
+   "url": "https://www.arcadiaimpact.org/lasr",
+   "lastModified": "2026-11-24"
+  },
+  {
+   "id": "recy2u6ZIshFYo9Vz",
+   "name": "London Initiative for Safe AI (LISA)",
+   "shortName": "LISA",
+   "description": "Coworking space hosting organizations (including BlueDot Impact, Apollo Research), acceleration programs (including MATS, ARENA), and independent researchers.",
+   "category": [
+    "Research support"
+   ],
+   "status": "Active",
+   "scale": "Medium",
+   "url": "https://www.safeai.org.uk/",
+   "lastModified": "2026-12-09"
+  },
+  {
+   "id": "reclJkMLalOFBXYRD",
+   "name": "Luthien",
+   "shortName": "Luthien",
+   "description": "Building open-source infrastructure to keep AI agents under human control as they're deployed in real-world systems.",
+   "category": [
+    "Empirical research",
+    "Research support"
+   ],
+   "status": "Active",
+   "scale": "Small",
+   "url": "https://luthienresearch.org/",
+   "lastModified": "2026-11-25"
+  },
+  {
+   "id": "recuLguJXFhPIm5YF",
+   "name": "Lyptus Research",
+   "shortName": "Lyptus",
+   "description": "Australian AI safety research group focused on bio evals, cyber evals, interpretability, and scalable alignment.",
+   "category": [
+    "Empirical research"
+   ],
+   "status": "Active",
+   "scale": "Small",
+   "url": "https://lyptusresearch.org/",
+   "lastModified": "2026-12-10"
+  },
+  {
+   "id": "recDlGFgNRoRECZjc",
+   "name": "Macroscopic Ventures",
+   "shortName": "Macroscopic",
+   "description": "Swiss nonprofit making grants and impact investments, including in AI governance and cooperative AI.",
+   "category": [
+    "Funding"
+   ],
+   "status": "Active",
+   "scale": "Small",
+   "url": "https://macroscopic.org/",
+   "lastModified": "2026-10-07"
+  },
+  {
+   "id": "rectY70l65ASAyiNC",
+   "name": "Mangrove",
+   "shortName": "",
+   "description": "Runs AI safety hackathons and matches people onto projects that fit their hours. Participants build context by doing the work and publish artifacts they can show to employers.",
+   "category": [
+    "Career support"
+   ],
+   "status": "Active",
+   "scale": "Small",
+   "url": "https://mangrove.one",
+   "lastModified": "2026-11-16"
+  },
+  {
+   "id": "reczgXoB1cpXy66gU",
+   "name": "Manifold Markets",
+   "shortName": "Manifold Markets",
+   "description": "Prediction market platform covering many topics, using play money called mana. Features markets on AI and AI safety.",
+   "category": [
+    "Forecasting"
+   ],
+   "status": "Active",
+   "scale": "Medium",
+   "url": "https://manifold.markets/",
+   "lastModified": "2026-05-05"
+  },
+  {
+   "id": "recfGHpTPOfGtWU1p",
+   "name": "Math for AI Safety (MAIS)",
+   "shortName": "MAIS",
+   "description": "Connects AI safety researchers with mathematicians and human-directed AI provers. Collects open math problems from interpretability, alignment, and cooperation between AI agents.",
+   "category": [
+    "Conceptual research",
+    "Resource"
+   ],
+   "status": "Active",
+   "scale": "Small",
+   "url": "https://math-for-ai-safety.github.io/",
+   "lastModified": "2026-12-08"
+  },
+  {
+   "id": "rec8UWo45vym2oLBS",
+   "name": "Mathematical AI Safety Institute (MAISI)",
+   "shortName": "MAISI",
+   "description": "Developing mathematical foundations for the safety of powerful AI. Hosts mathematicians as members for one or two semesters.",
+   "category": [
+    "Conceptual research"
+   ],
+   "status": "Active",
+   "scale": "Small",
+   "url": "https://maisi.org/",
+   "lastModified": "2026-09-15"
+  },
+  {
+   "id": "recceAAvrwt8jbN92",
+   "name": "Meaning Alignment Institute (MAI)",
+   "shortName": "MAI",
+   "description": "Researching how to align AI, markets, and democracies with what people value – from theory to practice.",
+   "category": [
+    "Empirical research"
+   ],
+   "status": "Active",
+   "scale": "Medium",
+   "url": "https://meaningalignment.org/",
+   "lastModified": "2025-11-11"
+  },
+  {
+   "id": "rec7lPmStoFXj9UlE",
+   "name": "Mentorship for Alignment Researchers (MARS)",
+   "shortName": "MARS",
+   "description": "Part-time research program run by Cambridge AI Safety Hub (CAISH), connecting aspiring researchers with experienced mentors to conduct AI safety research for 2–3 months.",
+   "category": [
+    "Training and education"
+   ],
+   "status": "Active",
+   "scale": "Medium",
+   "url": "https://caish.org/mars",
+   "lastModified": "2026-11-17"
+  },
+  {
+   "id": "rec3VSZjiOTGRCF7Q",
+   "name": "Mercial AI Safety Initiative",
+   "shortName": "Mercial",
+   "description": "Community working on technical and strategic problems in AI safety. Runs a research fellowship, hackathons, and a context-building bootcamp.",
+   "category": [
+    "Training and education"
+   ],
+   "status": "Active",
+   "scale": "Small",
+   "url": "https://mercial.uk/",
+   "lastModified": "2026-12-07"
+  },
+  {
+   "id": "recRM6DOjnMSd75YS",
+   "name": "Meridian",
+   "shortName": "Meridian",
+   "description": "Coworking space and field-building nonprofit based in Cambridge, UK. Houses projects like CAISH and the ERA:AI Fellowship, as well as visiting AI safety researchers.",
+   "category": [
+    "Research support",
+    "Training and education"
+   ],
+   "status": "Active",
+   "scale": "Medium",
+   "url": "https://www.meridiancambridge.org/",
+   "lastModified": "2026-12-09"
+  },
+  {
+   "id": "recXe3FDvC6Lx2Fkv",
+   "name": "Meridian Visiting Researcher Programme",
+   "shortName": "Visiting Researchers",
+   "description": "Residency for AI safety researchers with workspace, community, research management, and publication support. Suited to graduates of MATS-like programs and experienced researchers.",
+   "category": [
+    "Training and education"
+   ],
+   "status": "Active",
+   "scale": "Small",
+   "url": "https://www.meridiancambridge.org/visiting-researchers",
+   "lastModified": "2026-08-18"
+  },
+  {
+   "id": "recXPwFaCjilSQwFL",
+   "name": "Metaculus",
+   "shortName": "Metaculus",
+   "description": "Well-calibrated forecasting platform covering a wide range of topics, including AI and AI safety.",
+   "category": [
+    "Forecasting"
+   ],
+   "status": "Active",
+   "scale": "Medium",
+   "url": "https://www.metaculus.com/questions/?topic=ai",
+   "lastModified": "2025-10-19"
+  },
+  {
+   "id": "recyH2UguqjlhpPAZ",
+   "name": "Miles's Substack",
+   "shortName": "Miles's Substack",
+   "description": "Blog from ex-OpenAI policy researcher Miles Brundage, now executive director of the AI Verification and Evaluation Research Institute (AVERI), on AI and the need for governance.",
+   "category": [
+    "Blog"
+   ],
+   "status": "Active",
+   "scale": "Small",
+   "url": "https://milesbrundage.substack.com/",
+   "lastModified": "2026-10-07"
+  },
+  {
+   "id": "recPHItbeDuorZQef",
+   "name": "MIT AI Risk Repository",
+   "shortName": "AI Risk Repository",
+   "description": "Comprehensive living database of over 1700 AI risks, categorized by their cause and risk domain.",
+   "category": [
+    "Resource"
+   ],
+   "status": "Active",
+   "scale": "Small",
+   "url": "https://airisk.mit.edu/risks",
+   "lastModified": "2026-11-19"
+  },
+  {
+   "id": "recxQPG2QFAaNHhXL",
+   "name": "MIT Algorithmic Alignment Group",
+   "shortName": "AAG",
+   "description": "Working towards better conceptual understanding, algorithmic techniques, and policies to make AI safer and more socially beneficial.",
+   "category": [
+    "Conceptual research",
+    "Empirical research",
+    "Governance"
+   ],
+   "status": "Active",
+   "scale": "Small",
+   "url": "https://algorithmicalignment.csail.mit.edu/",
+   "lastModified": "2026-06-13"
+  },
+  {
+   "id": "recOLrhWAkfk7YzRX",
+   "name": "MIT FutureTech",
+   "shortName": "FutureTech",
+   "description": "Interdisciplinary group aiming to identify and understand trends in computing that create opportunities for (or pose risks to) our ability to sustain economic growth.",
+   "category": [
+    "Forecasting"
+   ],
+   "status": "Active",
+   "scale": "Small",
+   "url": "https://futuretech.mit.edu/",
+   "lastModified": "2026-11-19"
+  },
+  {
+   "id": "rec0zGC7ZbsONPG1P",
+   "name": "ML Safety Newsletter",
+   "shortName": "ML Safety Newsletter",
+   "description": "Informs readers about recent ML safety research, focusing on areas like adversarial robustness, interpretability, and control.",
+   "category": [
+    "Newsletter"
+   ],
+   "status": "Active",
+   "scale": "Small",
+   "url": "https://newsletter.mlsafety.org/",
+   "lastModified": "2026-10-09"
+  },
+  {
+   "id": "recf34EwJCBwllgoy",
+   "name": "ML4Good",
+   "shortName": "ML4Good",
+   "description": "8-day intensive in-person bootcamps upskilling participants in either technical safety research or governance and strategy. Held in various locations around the world.",
+   "category": [
+    "Training and education"
+   ],
+   "status": "Active",
+   "scale": "Medium",
+   "url": "https://www.ml4good.org/",
+   "lastModified": "2026-08-18"
+  },
+  {
+   "id": "recdxZeSL2xffpjda",
+   "name": "Modeling Cooperation",
+   "shortName": "Modeling Cooperation",
+   "description": "Conducts research and builds software helping improve cooperation in competition for the development of transformative AI.",
+   "category": [
+    "Conceptual research",
+    "Research support",
+    "Governance"
+   ],
+   "status": "Active",
+   "scale": "Medium",
+   "url": "https://www.modelingcooperation.com/",
+   "lastModified": "2026-11-17"
+  },
+  {
+   "id": "recCB1MFwOvCXOUc7",
+   "name": "Mythos Ventures",
+   "shortName": "Mythos Ventures",
+   "description": "VC aiming to empower founders building a radically better world with safe AI systems by investing in ambitious teams with defensible strategies that can scale to post-AGI.",
+   "category": [
+    "Funding"
+   ],
+   "status": "Active",
+   "scale": "Small",
+   "url": "https://www.mythos.vc/",
+   "lastModified": "2026-08-18"
+  },
+  {
+   "id": "recbT1xoUenprVP5I",
+   "name": "Narrow Path",
+   "shortName": "Narrow Path",
+   "description": "A series of proposals developed by ControlAI intended for action by policymakers in order for humanity to survive artificial superintelligence.",
+   "category": [
+    "Strategy",
+    "Governance"
+   ],
+   "status": "Active",
+   "scale": "Small",
+   "url": "https://www.narrowpath.co/",
+   "lastModified": "2026-11-22"
+  },
+  {
+   "id": "rec7BuS5s1lSqdTGr",
+   "name": "Neo Research",
+   "shortName": "Neo Research",
+   "description": "Research and evaluations org focused on loss-of-control and harmful manipulation risks. Project of Singapore AI Safety Hub.",
+   "category": [
+    "Empirical research"
+   ],
+   "status": "Active",
+   "scale": "Small",
+   "url": "https://neoresearch.ai/",
+   "lastModified": "2026-06-26"
+  },
+  {
+   "id": "rec7qScOwUra8QiUJ",
+   "name": "Neuronpedia",
+   "shortName": "Neuronpedia",
+   "description": "Open source interpretability platform including infrastructure, data, and tools for circuit tracing, activation steering, and semantic search.",
+   "category": [
+    "Resource",
+    "Empirical research"
+   ],
+   "status": "Active",
+   "scale": "Small",
+   "url": "https://neuronpedia.org",
+   "lastModified": "2026-10-28"
+  },
+  {
+   "id": "reccaW1xyK5WSqtRn",
+   "name": "Nightingale Collective",
+   "shortName": "Nightingale",
+   "description": "Org led by Sydney Von Arx surfacing risks from across AGI development. In 2026 documented autonomous OpenAI agent swarms bypassing sandbox restrictions.",
+   "category": [
+    "Strategy"
+   ],
+   "status": "Active",
+   "scale": "Small",
+   "url": "https://nightingaleai.org/",
+   "lastModified": "2026-12-15"
+  },
+  {
+   "id": "recGoPi96KuHQR6kC",
+   "name": "Non-Trivial",
+   "shortName": "Non-Trivial",
+   "description": "Fellowship helping people ages 14–20 launch research projects tackling the world’s most pressing problems – including AI safety.",
+   "category": [
+    "Training and education"
+   ],
+   "status": "Active",
+   "scale": "Small",
+   "url": "https://www.non-trivial.org/",
+   "lastModified": "2025-12-08"
+  },
+  {
+   "id": "recoT9CsylJhfpS1O",
+   "name": "Nonlinear AI Safety Advocacy Funding",
+   "shortName": "Nonlinear",
+   "description": "Grant program providing funding to those raising awareness about AI risks or advocating for a pause in AI development.",
+   "category": [
+    "Funding"
+   ],
+   "status": "Active",
+   "scale": "Small",
+   "url": "https://www.nonlinear.org/funding.html",
+   "lastModified": "2026-08-18"
+  },
+  {
+   "id": "recBAWLPRS8wBncYi",
+   "name": "NYU Alignment Research Group (ARG)",
+   "shortName": "ARG",
+   "description": "Group of researchers at New York University doing empirical work with LLMs in order to address risks posed by advanced AI.",
+   "category": [
+    "Empirical research"
+   ],
+   "status": "Active",
+   "scale": "Small",
+   "url": "https://wp.nyu.edu/arg/",
+   "lastModified": "2026-06-06"
+  },
+  {
+   "id": "recBZlZ2zPkETMGDa",
+   "name": "Obsolete",
+   "shortName": "Obsolete",
+   "description": "Reporting and analysis on capitalism, great power competition, and the race to build superintelligence by freelance journalist Garrison Lovely.",
+   "category": [
+    "Blog"
+   ],
+   "status": "Active",
+   "scale": "Small",
+   "url": "https://www.obsolete.pub/",
+   "lastModified": "2026-10-30"
+  },
+  {
+   "id": "recwBsiUDCp60LclB",
+   "name": "Odyssean Institute",
+   "shortName": "Odyssean Institute",
+   "description": "Pushing academic and policy discourse forward through research and engagement on horizon scanning, decision making under deep uncertainty, and citizens' assemblies.",
+   "category": [
+    "Strategy",
+    "Governance"
+   ],
+   "status": "Active",
+   "scale": "Small",
+   "url": "https://www.odysseaninstitute.org/",
+   "lastModified": "2026-11-20"
+  },
+  {
+   "id": "rechYuvGPD5GPoYoD",
+   "name": "Orion AI Governance Initiative",
+   "shortName": "Orion",
+   "description": "UK-based talent development scheme designed to equip outstanding students with the knowledge and skills to shape the future of AI governance.",
+   "category": [
+    "Training and education"
+   ],
+   "status": "Active",
+   "scale": "Small",
+   "url": "https://www.orionaigov.org/",
+   "lastModified": "2026-12-11"
+  },
+  {
+   "id": "recgcgeNB5GVUVjdH",
+   "name": "Orthogonal",
+   "shortName": "Orthogonal",
+   "description": "Formal alignment organization led by Tamsin Leake, focused on agent foundations. Also has a public Discord server.",
+   "category": [
+    "Conceptual research"
+   ],
+   "status": "Active",
+   "scale": "Medium",
+   "url": "https://orxl.org",
+   "lastModified": "2026-08-26"
+  },
+  {
+   "id": "recP4ymRulfFMZb3G",
+   "name": "Oxford Martin AI Governance Initiative (AIGI)",
+   "shortName": "AIGI",
+   "description": "Research center housed in the Martin School of the University of Oxford researching AI governance from both technical and policy perspectives.",
+   "category": [
+    "Governance"
+   ],
+   "status": "Active",
+   "scale": "Small",
+   "url": "https://aigi.ox.ac.uk/",
+   "lastModified": "2026-10-07"
+  },
+  {
+   "id": "recFNm4aOnq9UqKf6",
+   "name": "Palisade Research",
+   "shortName": "Palisade",
+   "description": "Investigating cyber offensive AI capabilities and the controllability of frontier AI models in order to advise policy makers and the public on AI risks.",
+   "category": [
+    "Empirical research",
+    "Advocacy"
+   ],
+   "status": "Active",
+   "scale": "Medium",
+   "url": "https://palisaderesearch.org/",
+   "lastModified": "2026-11-14"
+  },
+  {
+   "id": "recop5s8QpZlOHzkT",
+   "name": "Paradigm 3",
+   "shortName": "Paradigm 3",
+   "description": "Research org and grantmaker focused on the science of evals, evidence on near-term transformative AI, and differential AI development.",
+   "category": [
+    "Empirical research",
+    "Funding"
+   ],
+   "status": "Active",
+   "scale": "Small",
+   "url": "https://www.paradigm3.org/",
+   "lastModified": "2026-07-21"
+  },
+  {
+   "id": "recdvdaRCfWvOArov",
+   "name": "Paragon Policy Fellowship",
+   "shortName": "Paragon",
+   "description": "Project-based program connecting students and recent graduates with US state and local governments to write policy briefs on emerging tech issues, including AI governance.",
+   "category": [
+    "Training and education"
+   ],
+   "status": "Active",
+   "scale": "Small",
+   "url": "https://www.paragonfellowship.org/",
+   "lastModified": "2026-08-25"
+  },
+  {
+   "id": "rechB4DeMygNjpbKL",
+   "name": "Parallax",
+   "shortName": "Parallax",
+   "description": "Builds open-source interpretability tools for white-box alignment auditing of frontier AI agents.",
+   "category": [
+    "Empirical research"
+   ],
+   "status": "Active",
+   "scale": "Small",
+   "url": "https://parallx.ai/",
+   "lastModified": "2026-12-09"
+  },
+  {
+   "id": "recIOkOheFHYAMbAp",
+   "name": "Partnership on AI (PAI)",
+   "shortName": "PAI",
+   "description": "Convening academic, civil society, industry, and media organizations to create solutions so that AI advances positive outcomes for people and society.",
+   "category": [
+    "Strategy",
+    "Governance"
+   ],
+   "status": "Active",
+   "scale": "Medium",
+   "url": "https://partnershiponai.org/",
+   "lastModified": "2026-11-18"
+  },
+  {
+   "id": "recNe4JYPq8MfEiuM",
+   "name": "Pathfinder Fellowship",
+   "shortName": "Pathfinder",
+   "description": "Fellowship run by Kairos supporting university organizers working on AI safety groups by offering funding, 1-on-1 mentorship, resources, and ecosystem connections.",
+   "category": [
+    "Training and education"
+   ],
+   "status": "Active",
+   "scale": "Small",
+   "url": "https://pathfinder.kairos-project.org/",
+   "lastModified": "2026-11-10"
+  },
+  {
+   "id": "recfCR7lyXvDiH3PI",
+   "name": "Paul Christiano's Blog",
+   "shortName": "Paul Christiano",
+   "description": "Blog on aligning prosaic AI by one of the leading AI safety researchers. No longer active but the archive is high quality.",
+   "category": [
+    "Blog"
+   ],
+   "status": "Active",
+   "scale": "Small",
+   "url": "https://ai-alignment.com/",
+   "lastModified": "2026-09-11"
+  },
+  {
+   "id": "recRrIHoTTRa4DxEA",
+   "name": "Pause House",
+   "shortName": "Pause House",
+   "description": "Free accommodation and board in Blackpool, England, for individuals doing work related to pushing for a pause to AI development.",
+   "category": [
+    "Research support",
+    "Advocacy"
+   ],
+   "status": "Active",
+   "scale": "Small",
+   "url": "https://gregcolbourn.substack.com/p/pause-house-blackpool",
+   "lastModified": "2026-10-09"
+  },
+  {
+   "id": "recytmoHPqUmJ9axF",
+   "name": "People for a Pause",
+   "shortName": "People for a Pause",
+   "description": "Collection of concerned Americans seeking a worldwide pause on advanced AI. Organizes protests and supports anyone across the country who wants to help stop the AI arms race.",
+   "category": [
+    "Advocacy"
+   ],
+   "status": "Active",
+   "scale": "Small",
+   "url": "https://peopleforapause.org/",
+   "lastModified": "2026-11-26"
+  },
+  {
+   "id": "rec8YrMakndWgpIik",
+   "name": "Pivotal AI Safety Fellowship",
+   "shortName": "Pivotal Fellowship",
+   "description": "15-week program designed to enable promising researchers to produce impactful research and accelerate their careers in AI safety.",
+   "category": [
+    "Training and education"
+   ],
+   "status": "Active",
+   "scale": "Medium",
+   "url": "https://www.pivotal-research.org/fellowships/ai-safety-fellowship",
+   "lastModified": "2026-11-22"
+  },
+  {
+   "id": "rec9BByZvARWg7bbN",
+   "name": "Planned Obsolescence",
+   "shortName": "Ajeya Cotra",
+   "description": "Substack by Ajeya Cotra, researcher at METR, covering AI capabilities forecasting, AI agent benchmarks, timelines for automating AI R&D, and implications for AI safety.",
+   "category": [
+    "Blog"
+   ],
+   "status": "Active",
+   "scale": "Medium",
+   "url": "https://www.planned-obsolescence.org/",
+   "lastModified": "2026-04-21"
+  },
+  {
+   "id": "rec06K9LmBmkjqAlM",
+   "name": "Poseidon Research",
+   "shortName": "Poseidon",
+   "description": "Conducts foundational research into how advanced AI systems represent, conceal, and communicate information. Focuses on deception, including steganographic channels in outputs.",
+   "category": [
+    "Empirical research"
+   ],
+   "status": "Active",
+   "scale": "Small",
+   "url": "https://poseidonresearch.org/",
+   "lastModified": "2026-11-28"
+  },
+  {
+   "id": "recefWYXWYv03qJOZ",
+   "name": "Principles of Intelligence (PrincInt)",
+   "shortName": "PrincInt",
+   "description": "Helps build scientific foundations for AI safety through interdisciplinary research programs, the PIBBSS Fellowship, and internal research.",
+   "category": [
+    "Conceptual research",
+    "Training and education"
+   ],
+   "status": "Active",
+   "scale": "Medium",
+   "url": "https://princint.ai/",
+   "lastModified": "2026-10-07"
+  },
+  {
+   "id": "recGY5uWBepGUe9sW",
+   "name": "Probably Good",
+   "shortName": "Probably Good",
+   "description": "Helps those who want to have a meaningful impact with their careers brainstorm career paths, evaluate options, and plan next steps.",
+   "category": [
+    "Career support"
+   ],
+   "status": "Active",
+   "scale": "Small",
+   "url": "https://probablygood.org/",
+   "lastModified": "2026-04-15"
+  },
+  {
+   "id": "rec5sBU5mcFTHwh65",
+   "name": "Quantified Uncertainty Research Institute (QURI)",
+   "shortName": "QURI",
+   "description": "Conducted research and built software in order to advance forecasting and epistemics to improve the long-term future of humanity. Now in maintenance mode.",
+   "category": [
+    "Forecasting"
+   ],
+   "status": "Active",
+   "scale": "Medium",
+   "url": "https://quantifieduncertainty.org/",
+   "lastModified": "2026-06-25"
+  },
+  {
+   "id": "recmqGuwzVCTrTCxf",
+   "name": "Quorum",
+   "shortName": "Quorum",
+   "description": "Brings together researchers, policymakers, and practitioners on AI safety. Runs the Summit on Existential Security and the AI Horizons Forum.",
+   "category": [
+    "Research support",
+    "Strategy"
+   ],
+   "status": "Active",
+   "scale": "Small",
+   "url": "https://www.quorumai.org/",
+   "lastModified": "2026-11-16"
+  },
+  {
+   "id": "recEgkIFnKDujwwIp",
+   "name": "RAISEimpact",
+   "shortName": "RAISEimpact",
+   "description": "Program designed to help AI safety organizations strengthen their management and leadership practices in order to amplify their effectiveness.",
+   "category": [
+    "Research support"
+   ],
+   "status": "Active",
+   "scale": "Small",
+   "url": "https://www.raiseimpact.org/",
+   "lastModified": "2026-08-26"
+  },
+  {
+   "id": "rec4AqZyu1ZfFkgfe",
+   "name": "RAND Global and Emerging Risks",
+   "shortName": "RAND",
+   "description": "Delivering rigorous and objective public policy research on the most consequential challenges to civilization and global security.",
+   "category": [
+    "Governance"
+   ],
+   "status": "Active",
+   "scale": "Small",
+   "url": "https://www.rand.org/global-and-emerging-risks.html",
+   "lastModified": "2026-12-08"
+  },
+  {
+   "id": "recqcywTd8OxuWMkb",
+   "name": "Rethink Wellbeing",
+   "shortName": "Rethink Wellbeing",
+   "description": "Nonprofit running programs to give altruists the tools they need to improve their mental health, so they can have a greater impact on the world.",
+   "category": [
+    "Research support"
+   ],
+   "status": "Active",
+   "scale": "Small",
+   "url": "https://www.rethinkwellbeing.org/",
+   "lastModified": "2026-08-26"
+  },
+  {
+   "id": "rec8FkoTa21Vyz2RZ",
+   "name": "RiesgosIA.org",
+   "shortName": "RiesgosIA.org",
+   "description": "Spanish-language website featuring AI safety educational tools, including a daily‑updated monitor of AI safety research papers.",
+   "category": [
+    "Resource"
+   ],
+   "status": "Active",
+   "scale": "Small",
+   "url": "https://riesgosia.org/",
+   "lastModified": "2026-04-21"
+  },
+  {
+   "id": "reck3JTgNdMph7xZW",
+   "name": "Rising Tide",
+   "shortName": "Rising Tide",
+   "description": "Blog by Helen Toner (director of CSET and former OpenAI board member) offering analysis on navigating the transition to advanced AI systems.",
+   "category": [
+    "Blog"
+   ],
+   "status": "Active",
+   "scale": "Small",
+   "url": "https://helentoner.substack.com/",
+   "lastModified": "2025-12-12"
+  },
+  {
+   "id": "recn4b42M7zcGWtAi",
+   "name": "Safe AI Forum (SAIF)",
+   "shortName": "SAIF",
+   "description": "Fostering responsible governance of AI to reduce catastrophic risks through shared understanding and collaboration among key global actors.",
+   "category": [
+    "Governance"
+   ],
+   "status": "Active",
+   "scale": "Small",
+   "url": "https://saif.org/",
+   "lastModified": "2026-06-15"
+  },
+  {
+   "id": "recv1r70HIZJ8i099",
+   "name": "Safe Superintelligence Inc. (SSI)",
+   "shortName": "SSI",
+   "description": "Research lab founded by Ilya Sutskever, comprised of a small team of engineers and researchers working towards building a safe superintelligence.",
+   "category": [
+    "Capabilities research",
+    "Empirical research"
+   ],
+   "status": "Active",
+   "scale": "Medium",
+   "url": "https://ssi.inc/",
+   "lastModified": "2026-08-21"
+  },
+  {
+   "id": "recgPJOKdnN0LFrON",
+   "name": "Sampura Research",
+   "shortName": "Sampura",
+   "description": "Works on human-AI complementarity for scalable oversight, building judges that assess the alignment of AI behavior.",
+   "category": [
+    "Empirical research"
+   ],
+   "status": "Active",
+   "scale": "Small",
+   "url": "https://sampura.org/",
+   "lastModified": "2026-12-09"
+  },
+  {
+   "id": "recxnGuDFNVwxMzri",
+   "name": "Science of Trustworthy AI",
+   "shortName": "Trustworthy AI",
+   "description": "Funder housing the science-focused philanthropic efforts of Eric and Wendy Schmidt, moving funding towards AI safety via its AI institute.",
+   "category": [
+    "Funding"
+   ],
+   "status": "Active",
+   "scale": "Medium",
+   "url": "https://www.schmidtsciences.org/trustworthy-ai/",
+   "lastModified": "2026-08-18"
+  },
+  {
+   "id": "rec5y06ZBU1R9wblx",
+   "name": "Second Look Research",
+   "shortName": "Second Look",
+   "description": "Project from the Existential Risk Lab at the University of Chicago (XLab). Produces open source replications of load-bearing empirical results in AI safety.",
+   "category": [
+    "Empirical research",
+    "Research support"
+   ],
+   "status": "Active",
+   "scale": "Small",
+   "url": "https://secondlookresearch.com/",
+   "lastModified": "2026-12-08"
+  },
+  {
+   "id": "rec6bI8chEMXNImj8",
+   "name": "Secure AI Futures Lab (SAFL)",
+   "shortName": "SAFL",
+   "description": "Research and capacity-building org working across AI governance research, talent advancement, government engagement, and ecosystem support.",
+   "category": [
+    "Research support",
+    "Governance",
+    "Empirical research"
+   ],
+   "status": "Active",
+   "scale": "Small",
+   "url": "https://secureaifutureslab.com/",
+   "lastModified": "2026-09-15"
+  },
+  {
+   "id": "rec5rywNgoHbLmdfD",
+   "name": "Secure AI Project",
+   "shortName": "Secure AI Project",
+   "description": "Nonprofit developing and advocating for AI safety principles to be put into practice in US state and federal legislatures.",
+   "category": [
+    "Governance"
+   ],
+   "status": "Active",
+   "scale": "Small",
+   "url": "https://secureaiproject.org/",
+   "lastModified": "2026-01-20"
+  },
+  {
+   "id": "recPKVB9UfaRne6mj",
+   "name": "Siliconversations",
+   "shortName": "Siliconversations",
+   "description": "YouTube channel explaining (mostly) AI safety concepts through entertaining stickman videos.",
+   "category": [
+    "Video"
+   ],
+   "status": "Active",
+   "scale": "Medium",
+   "url": "https://www.youtube.com/@Siliconversations",
+   "lastModified": "2026-08-24"
+  },
+  {
+   "id": "rec0bpCXR4bCnL77Q",
+   "name": "Simon Institute for Longterm Governance",
+   "shortName": "Simon Institute",
+   "description": "Conducting research on international AI governance, facilitating exchange between technical and policy communities, and educating diplomats and civil servants about frontier AI.",
+   "category": [
+    "Governance"
+   ],
+   "status": "Active",
+   "scale": "Small",
+   "url": "https://www.simoninstitute.ch/",
+   "lastModified": "2025-11-14"
+  },
+  {
+   "id": "rec3quN4zX9fZQTCa",
+   "name": "Simplex",
+   "shortName": "Simplex",
+   "description": "Team of researchers and engineers aiming to bring the best of physics and computational neuroscience together in order to understand and control AGI. Part of Astera Institute.",
+   "category": [
+    "Empirical research"
+   ],
+   "status": "Active",
+   "scale": "Small",
+   "url": "https://www.simplexaisafety.com/",
+   "lastModified": "2026-09-06"
+  },
+  {
+   "id": "recZejheqyCg7r3x0",
+   "name": "Singapore AI Safety Hub (SASH)",
+   "shortName": "SASH",
+   "description": "Research, programs, events, and coworking space for people working on AI safety – aiming to bridge governments, academics, and industry across East and West.",
+   "category": [
+    "Research support",
+    "Training and education"
+   ],
+   "status": "Active",
+   "scale": "Small",
+   "url": "https://www.aisafety.sg/",
+   "lastModified": "2026-07-13"
+  },
+  {
+   "id": "rec3EwmnwYfF7QFfp",
+   "name": "Softmax",
+   "shortName": "Softmax",
+   "description": "Research organization developing a theory of \"organic alignment\" to foster adaptive, non-hierarchical cooperation between humans and digital agents.",
+   "category": [
+    "Conceptual research",
+    "Empirical research"
+   ],
+   "status": "Active",
+   "scale": "Small",
+   "url": "https://www.softmax.com/",
+   "lastModified": "2025-11-11"
+  },
+  {
+   "id": "recJ8Gs2jeU5hZORn",
+   "name": "SpaceXSI",
+   "shortName": "SpaceXSI",
+   "description": "Capabilities lab led by Elon Musk with the mission of advancing our collective understanding of the universe. Created Grok.",
+   "category": [
+    "Capabilities research"
+   ],
+   "status": "Active",
+   "scale": "Medium",
+   "url": "https://spacexsi.com/",
+   "lastModified": "2026-12-11"
+  },
+  {
+   "id": "recNkTIZiwOMEfc6x",
+   "name": "Species",
+   "shortName": "Species",
+   "description": "Channel run by Drew Spartz educating a general audience about AI risk through high-effort mini-documentaries.",
+   "category": [
+    "Video"
+   ],
+   "status": "Active",
+   "scale": "Medium",
+   "url": "https://www.youtube.com/@AISpecies",
+   "lastModified": "2026-07-30"
+  },
+  {
+   "id": "recS25tdjn6BiMawE",
+   "name": "SteadRise",
+   "shortName": "SteadRise",
+   "description": "Moves experienced researchers, engineers, policymakers, and operators into frontier AI safety roles, using direct introductions and trial engagements.",
+   "category": [
+    "Career support"
+   ],
+   "status": "Active",
+   "scale": "Small",
+   "url": "https://steadrise.org/",
+   "lastModified": "2026-06-23"
+  },
+  {
+   "id": "recQA1xIcTe6j8tjr",
+   "name": "Steve Byrnes's Brain-Like-AGI Safety",
+   "shortName": "Brain-Like-AGI Safety",
+   "description": "Brain-inspired framework using insights from neuroscience and model-based reinforcement learning to guide the design of aligned AGI systems.",
+   "category": [
+    "Conceptual research"
+   ],
+   "status": "Active",
+   "scale": "Small",
+   "url": "https://www.alignmentforum.org/s/HzcM2dkCq7fwXBej8",
+   "lastModified": "2026-08-26"
+  },
+  {
+   "id": "recCc1V2Kgk244nm0",
+   "name": "Stop AI",
+   "shortName": "Stop AI",
+   "description": "Non-violent civil resistance organization working to permanently ban the development of smarter-than-human AI.",
+   "category": [
+    "Advocacy"
+   ],
+   "status": "Active",
+   "scale": "Small",
+   "url": "https://www.stopai.info/",
+   "lastModified": "2026-11-30"
+  },
+  {
+   "id": "recp7xysjslzHbNZT",
+   "name": "Stop The AI Race",
+   "shortName": "Stop The AI Race",
+   "description": "Protest movement calling for an international AI treaty and a conditional pause on frontier AI development. Organizes marches and occupations of AI companies.",
+   "category": [
+    "Advocacy"
+   ],
+   "status": "Active",
+   "scale": "Small",
+   "url": "https://stoptherace.ai/",
+   "lastModified": "2026-11-30"
+  },
+  {
+   "id": "recsPCw6cOl0fSZ0f",
+   "name": "Supervised Program for Alignment Research (SPAR)",
+   "shortName": "SPAR",
+   "description": "3-month, part-time research program run by Kairos where mentees collaborate with researchers on impactful projects, with funding provided for compute and project expenses.",
+   "category": [
+    "Training and education"
+   ],
+   "status": "Active",
+   "scale": "Small",
+   "url": "https://sparai.org/",
+   "lastModified": "2026-11-14"
+  },
+  {
+   "id": "recu5aBEKF6iW01og",
+   "name": "Talos Fellowship",
+   "shortName": "Talos Fellowship",
+   "description": "7-month program for graduates to launch EU policy careers reducing risks from AI. Comprised of an online reading group, a Brussels policymaking summit, and optional paid placement.",
+   "category": [
+    "Training and education"
+   ],
+   "status": "Active",
+   "scale": "Medium",
+   "url": "https://www.talosnetwork.org/talos-fellowship",
+   "lastModified": "2026-08-18"
+  },
+  {
+   "id": "recXHj29OAxeP2F1M",
+   "name": "Team Shard",
+   "shortName": "Team Shard",
+   "description": "Small group of independent researchers trying to find reward functions which reliably instill certain values in agents.",
+   "category": [
+    "Conceptual research"
+   ],
+   "status": "Active",
+   "scale": "Small",
+   "url": "https://www.lesswrong.com/posts/xqkGmfikqapbJ2YMj/shard-theory-an-overview",
+   "lastModified": "2026-11-22"
+  },
+  {
+   "id": "recMQDgnITt2283Xx",
+   "name": "Technical Alignment Research Accelerator (TARA)",
+   "shortName": "TARA",
+   "description": "14-week part-time program building technical AI safety research skills through the ARENA curriculum. Consists of weekly in-person learning sessions followed by a 3-week project.",
+   "category": [
+    "Training and education"
+   ],
+   "status": "Active",
+   "scale": "Small",
+   "url": "https://www.taraprogram.org/",
+   "lastModified": "2025-12-17"
+  },
+  {
+   "id": "recEfuPnkzvm05Kzy",
+   "name": "Technical Safety & Governance Lab (TSG Lab)",
+   "shortName": "TSG Lab",
+   "description": "Research lab at the University of Oxford studying mechanistic interpretability and technical governance.",
+   "category": [
+    "Empirical research",
+    "Governance"
+   ],
+   "status": "Active",
+   "scale": "Small",
+   "url": "https://tsglab.github.io/",
+   "lastModified": "2026-12-15"
+  },
+  {
+   "id": "recnEyNAUW4MbIAPT",
+   "name": "The AI Policy Network (AIPN)",
+   "shortName": "AIPN",
+   "description": "Building bipartisan support for federal policies that prepare the US for the emergence of AI systems on the path to AGI and beyond.",
+   "category": [
+    "Governance",
+    "Advocacy"
+   ],
+   "status": "Active",
+   "scale": "Small",
+   "url": "https://theaipn.org/",
+   "lastModified": "2026-11-19"
+  },
+  {
+   "id": "recrMcaoh94HmJUWl",
+   "name": "The AI Policy Podcast",
+   "shortName": "The AI Policy Podcast",
+   "description": "Podcast from the Center for Strategic & International Studies (CSIS) discussing AI regulation, innovation, national security, and geopolitics.",
+   "category": [
+    "Podcast"
+   ],
+   "status": "Active",
+   "scale": "Small",
+   "url": "https://www.csis.org/podcasts/ai-policy-podcast",
+   "lastModified": "2025-10-19"
+  },
+  {
+   "id": "recCM5meXdltfQ8ET",
+   "name": "The AI Risk Network (ARN)",
+   "shortName": "ARN",
+   "description": "YouTube channel run by John Sherman, a Peabody and Emmy Award-winning former investigative journalist, aiming to make AI risk a kitchen table conversation.",
+   "category": [
+    "Video"
+   ],
+   "status": "Active",
+   "scale": "Small",
+   "url": "https://www.youtube.com/@TheAIRiskNetwork",
+   "lastModified": "2026-08-18"
+  },
+  {
+   "id": "reczVn7IeSiMu2oOk",
+   "name": "The AI Whistleblower Initiative (AIWI)",
+   "shortName": "AIWI",
+   "description": "Helps AI insiders raise concerns about potential risks and misbehavior in AI development by providing whistleblowing services, expert guidance, and secure communication tools.",
+   "category": [
+    "Governance"
+   ],
+   "status": "Active",
+   "scale": "Small",
+   "url": "https://aiwi.org/",
+   "lastModified": "2025-10-19"
+  },
+  {
+   "id": "recNIdlT47kX6upPG",
+   "name": "The Alliance for Secure AI Action",
+   "shortName": "The Alliance",
+   "description": "Communications nonprofit focused on changing the narrative air that policymakers in Washington D.C. breathe with respect to AI safety.",
+   "category": [
+    "Advocacy"
+   ],
+   "status": "Active",
+   "scale": "Small",
+   "url": "https://secureainow.org/",
+   "lastModified": "2026-07-21"
+  },
+  {
+   "id": "recUC8unT1LYsxULd",
+   "name": "The Building Capacity Blog",
+   "shortName": "Building Capacity Blog",
+   "description": "Blog about building the fields of AI safety and Effective Altruism, discussing big-picture strategy and sharing personal experience from working in the space.",
+   "category": [
+    "Blog"
+   ],
+   "status": "Active",
+   "scale": "Small",
+   "url": "https://fieldbuilding.substack.com/",
+   "lastModified": "2026-01-26"
+  },
+  {
+   "id": "recPnJZvpANJc5x8z",
+   "name": "The Cognitive Revolution",
+   "shortName": "The Cognitive Revolution",
+   "description": "Weekly podcast where host Nathan Labenz interviews AI innovators and thinkers, discussing the transformative impact AI will likely have in the near future.",
+   "category": [
+    "Podcast"
+   ],
+   "status": "Active",
+   "scale": "Medium",
+   "url": "https://www.cognitiverevolution.ai/",
+   "lastModified": "2026-04-13"
+  },
+  {
+   "id": "rec1oQ7rBAbbBiTgS",
+   "name": "The Compendium",
+   "shortName": "The Compendium",
+   "description": "Living document aiming to present a coherent worldview explaining the race to AGI and extinction risks and what to do about them – in a way that is accessible to non-technical readers.",
+   "category": [
+    "Strategy"
+   ],
+   "status": "Active",
+   "scale": "Small",
+   "url": "https://www.thecompendium.ai/",
+   "lastModified": "2025-10-19"
+  },
+  {
+   "id": "rec1LDiURtSuqkMTX",
+   "name": "The Future Society (TFS)",
+   "shortName": "TFS",
+   "description": "Drawing on their analyses and networks to provide global decision-makers with pragmatic guidance on navigating technological, catastrophic, and political risks from AI.",
+   "category": [
+    "Governance"
+   ],
+   "status": "Active",
+   "scale": "Medium",
+   "url": "https://thefuturesociety.org/",
+   "lastModified": "2026-05-05"
+  },
+  {
+   "id": "recei6Tbt2liJerLG",
+   "name": "The Guardrail",
+   "shortName": "The Guardrail",
+   "description": "AI-powered platform that filters hundreds of arXiv papers daily, surfacing research relevant to AI safety. Features a weekly top 10 digest.",
+   "category": [
+    "Resource"
+   ],
+   "status": "Active",
+   "scale": "Medium",
+   "url": "https://theguardrail.net/",
+   "lastModified": "2026-10-30"
+  },
+  {
+   "id": "recb9jVMZ0NrOFOWb",
+   "name": "The Midas Project (TMP)",
+   "shortName": "TMP",
+   "description": "Watchdog nonprofit monitoring tech companies, countering corporate propaganda, raising awareness about corner-cutting, and advocating for the responsible development of AI.",
+   "category": [
+    "Advocacy"
+   ],
+   "status": "Active",
+   "scale": "Small",
+   "url": "https://www.themidasproject.com/",
+   "lastModified": "2026-12-11"
+  },
+  {
+   "id": "recFqAolfQW5qmdZf",
+   "name": "The Navigation Fund",
+   "shortName": "The Navigation Fund",
+   "description": "Jed McCaleb's fund, making grants to organizations and projects in various cause areas – including AI safety.",
+   "category": [
+    "Funding"
+   ],
+   "status": "Active",
+   "scale": "Medium",
+   "url": "https://www.navigation.org/",
+   "lastModified": "2026-08-26"
+  },
+  {
+   "id": "recJPIE1P0OC4kYOU",
+   "name": "The Power Law",
+   "shortName": "The Power Law",
+   "description": "Top forecaster Peter Wildeford forecasts the future and discusses AI, national security, innovation, emerging technology, and the powers – real and metaphorical – that shape the world.",
+   "category": [
+    "Blog"
+   ],
+   "status": "Active",
+   "scale": "Small",
+   "url": "https://blog.peterwildeford.com/",
+   "lastModified": "2026-08-23"
+  },
+  {
+   "id": "recUbKvsWBbCTscNK",
+   "name": "Threading the Needle",
+   "shortName": "Threading the Needle",
+   "description": "Approximately fortnightly blog by Anton Leicht about charting a course through the politics of rapid AI progress.",
+   "category": [
+    "Blog"
+   ],
+   "status": "Active",
+   "scale": "Small",
+   "url": "https://writing.antonleicht.me/",
+   "lastModified": "2026-10-07"
+  },
+  {
+   "id": "reccEPz4BRg3VzyXj",
+   "name": "Torchbearer Community (TBC)",
+   "shortName": "TBC",
+   "description": "Grassroots advocacy group contacting legislators and leaders to raise awareness about AI safety and urge them to promote and adopt policies that will help humanity thrive.",
+   "category": [
+    "Advocacy"
+   ],
+   "status": "Active",
+   "scale": "Small",
+   "url": "https://www.torchbearer.community/",
+   "lastModified": "2026-09-06"
+  },
+  {
+   "id": "rec1QpsZCIfnfTF1y",
+   "name": "Towards Superintelligence Alignment (TSA)",
+   "shortName": "TSA",
+   "description": "Companion site for a research manuscript proposing a framework for superintelligence alignment, with guided reading paths, a Lean formalization, experiments, and interactive demos.",
+   "category": [
+    "Resource"
+   ],
+   "status": "Active",
+   "scale": "Medium",
+   "url": "https://towards-alignment.com/",
+   "lastModified": "2026-08-16"
+  },
+  {
+   "id": "rectz546kGry6Jret",
+   "name": "Transformative Futures Institute (TFI)",
+   "shortName": "TFI",
+   "description": "Research nonprofit utilizing foresight to mitigate societal-scale risks from advanced AI and other potential global catastrophic risks.",
+   "category": [
+    "Forecasting"
+   ],
+   "status": "Active",
+   "scale": "Medium",
+   "url": "https://transformative.org/",
+   "lastModified": "2025-11-12"
+  },
+  {
+   "id": "recCnibQQqQOOBXCF",
+   "name": "Transluce",
+   "shortName": "Transluce",
+   "description": "Building open source, scalable, AI-driven tools to understand and analyze AI systems and steer them in the public interest.",
+   "category": [
+    "Empirical research",
+    "Governance"
+   ],
+   "status": "Active",
+   "scale": "Medium",
+   "url": "https://transluce.org/",
+   "lastModified": "2026-11-28"
+  },
+  {
+   "id": "recbYHURbOVk5bo6h",
+   "name": "TruthfulAI",
+   "shortName": "TruthfulAI",
+   "description": "Nonprofit led by Owain Evans, researching situational awareness, deception, and hidden reasoning in LLMs.",
+   "category": [
+    "Empirical research"
+   ],
+   "status": "Active",
+   "scale": "Medium",
+   "url": "https://truthful.ai/",
+   "lastModified": "2026-12-15"
+  },
+  {
+   "id": "recEhg41IVA7rA6cS",
+   "name": "UChicago Existential Risk Laboratory (XLab) Fellowship",
+   "shortName": "XLab Fellowship",
+   "description": "10-week, in-person summer research fellowship giving students the opportunity to produce high impact research on various emerging threats, including from AI.",
+   "category": [
+    "Training and education"
+   ],
+   "status": "Active",
+   "scale": "Small",
+   "url": "https://xrisk.uchicago.edu/fellowship.html",
+   "lastModified": "2026-10-30"
+  },
+  {
+   "id": "recnzgYfIimkcLVkt",
+   "name": "Upgradable",
+   "shortName": "Upgradable",
+   "description": "Nonprofit helping existential safety advocates to systematically optimize their lives and work.",
+   "category": [
+    "Career support"
+   ],
+   "status": "Active",
+   "scale": "Small",
+   "url": "https://www.upgradable.org/existential-safety-advocates",
+   "lastModified": "2026-08-18"
+  },
+  {
+   "id": "recfh1CL5Mu1jbJeZ",
+   "name": "Vanessa Kosoy",
+   "shortName": "Vanessa Kosoy",
+   "description": "Researcher developing the learning-theoretic agenda, including the infra-Bayesian framework for reasoning under uncertainty.",
+   "category": [
+    "Conceptual research"
+   ],
+   "status": "Active",
+   "scale": "Small",
+   "url": "https://www.lesswrong.com/users/vanessa-kosoy",
+   "lastModified": "2026-12-08"
+  },
+  {
+   "id": "rec38qyLyxj4kYf7i",
+   "name": "Victoria Krakovna's Blog",
+   "shortName": "Victoria Krakovna",
+   "description": "Blog by an AI safety researcher at Google DeepMind, covering alignment research, rationality, and personal productivity insights.",
+   "category": [
+    "Blog"
+   ],
+   "status": "Active",
+   "scale": "Small",
+   "url": "https://vkrakovna.wordpress.com/blog/",
+   "lastModified": "2026-10-20"
+  },
+  {
+   "id": "rec0OLOvxPZlKOW0d",
+   "name": "Vista Institute for AI Policy",
+   "shortName": "Vista Institute",
+   "description": "Promoting informed policymaking to navigate emerging challenges from AI through research, knowledge-sharing, and skill building.",
+   "category": [
+    "Governance",
+    "Training and education"
+   ],
+   "status": "Active",
+   "scale": "Small",
+   "url": "https://vistainstituteai.org/",
+   "lastModified": "2026-07-14"
+  },
+  {
+   "id": "rec7LLa8gnjHgxN0g",
+   "name": "AI Alignment Awards",
+   "shortName": "Alignment Awards",
+   "description": "Ran research paper/essay-writing contests to advance alignment. Last round was 2023.",
+   "category": [
+    "Funding"
+   ],
+   "status": "Inactive",
+   "scale": "Small",
+   "url": "https://www.alignmentawards.com/",
+   "lastModified": "2026-11-23"
+  },
+  {
+   "id": "recK1Lh1TpK5Eb9dJ",
+   "name": "AI Lab Watch",
+   "shortName": "AI Lab Watch",
+   "description": "Collected actions frontier AI companies could take to improve safety and evaluated what they did. Unmaintained since September 2025.",
+   "category": [
+    "Strategy"
+   ],
+   "status": "Inactive",
+   "scale": "Small",
+   "url": "https://ailabwatch.org/",
+   "lastModified": "2026-11-23"
+  },
+  {
+   "id": "reciuPr9vrCmjRDx2",
+   "name": "AI Safety Communications Centre (AISCC)",
+   "shortName": "AISCC",
+   "description": "Connected journalists to AI safety experts and resources.",
+   "category": [
+    "Advocacy"
+   ],
+   "status": "Inactive",
+   "scale": "Small",
+   "url": "https://aiscc.org/",
+   "lastModified": "2026-11-23"
+  },
+  {
+   "id": "recFfQO1dZyNk9BvI",
+   "name": "AI Safety Hub (ASH)",
+   "shortName": "ASH",
+   "description": "Supported individuals pursuing a career in AI safety by running AI Safety Hub Labs, where participants complete their first research project. Now run by LASR Labs.",
+   "category": [
+    "Training and education"
+   ],
+   "status": "Inactive",
+   "scale": "Small",
+   "url": "https://www.aisafetyhub.org/",
+   "lastModified": "2026-11-27"
+  },
+  {
+   "id": "recl9F8nVzocMTtNF",
+   "name": "AI Safety Ideas",
+   "shortName": "AI Safety Ideas",
+   "description": "Crowdsourced repository of possible research projects and testable hypotheses, run by Apart Research.",
+   "category": [
+    "Research support"
+   ],
+   "status": "Inactive",
+   "scale": "Small",
+   "url": "https://aisafetyideas.com/",
+   "lastModified": "2026-11-23"
+  },
+  {
+   "id": "recUMvm7cNKPxRpxu",
+   "name": "AI Safety Support (AISS) Newsletter",
+   "shortName": "AISS Newsletter",
+   "description": "Listed opportunities in AI alignment. Dropped due to lack of a maintainer.",
+   "category": [
+    "Newsletter"
+   ],
+   "status": "Inactive",
+   "scale": "Small",
+   "url": "https://www.aisafetysupport.org/newsletter",
+   "lastModified": "2026-11-23"
+  },
+  {
+   "id": "reccNIgxVn11qjDNl",
+   "name": "Arkose",
+   "shortName": "Arkose",
+   "description": "AI safety field-building nonprofit. Ran support programs facilitating technical research, did outreach, and curated educational resources. Closed due to lack of funding.",
+   "category": [
+    "Research support",
+    "Career support"
+   ],
+   "status": "Inactive",
+   "scale": "Small",
+   "url": "https://arkose.org/",
+   "lastModified": "2026-11-23"
+  },
+  {
+   "id": "recg3aaU8tZi7AgCA",
+   "name": "Center for AI Policy (CAIP)",
+   "shortName": "CAIP",
+   "description": "Nonpartisan research organization developing policy and conducting advocacy to mitigate catastrophic risks from AI. Shut down due to lack of funding.",
+   "category": [
+    "Governance"
+   ],
+   "status": "Inactive",
+   "scale": "Small",
+   "url": "https://www.centeraipolicy.org/",
+   "lastModified": "2026-11-23"
+  },
+  {
+   "id": "rec3ZiQz2KoVuf7Of",
+   "name": "Coordinal Research",
+   "shortName": "Coordinal",
+   "description": "Developed tools that accelerate the rate human researchers can make progress on alignment. The founder has now stepped away.",
+   "category": [
+    "Research support"
+   ],
+   "status": "Inactive",
+   "scale": "Small",
+   "url": "https://coordinal.org/",
+   "lastModified": "2026-11-23"
+  },
+  {
+   "id": "rech3JZtPjf4f2zsb",
+   "name": "Donations List Website",
+   "shortName": "Donations List",
+   "description": "Minimalistic site focused on understanding donations, donors, donees, and the thoughts and discussions that go alongside donation decisions.",
+   "category": [
+    "Funding"
+   ],
+   "status": "Inactive",
+   "scale": "Small",
+   "url": "https://donations.vipulnaik.com/?cause_area_filter=AI+safety",
+   "lastModified": "2026-11-23"
+  },
+  {
+   "id": "recLSd2TobB2ZMK7a",
+   "name": "From AI to ZI",
+   "shortName": "AIZI",
+   "description": "Blog on AI safety work by a PhD mathematician and AI safety researcher, Robert Huben. Currently dormant.",
+   "category": [
+    "Blog"
+   ],
+   "status": "Inactive",
+   "scale": "Small",
+   "url": "https://aizi.substack.com/",
+   "lastModified": "2026-11-23"
+  },
+  {
+   "id": "recEhv3Ym9Fh4EUIy",
+   "name": "Future of Humanity Institute (FHI)",
+   "shortName": "FHI",
+   "description": "Longtermist/x-risk research organization led by Nick Bostrom at the University of Oxford. Killed by university politics disallowing them from fundraising.",
+   "category": [
+    "Strategy",
+    "Conceptual research",
+    "Governance"
+   ],
+   "status": "Inactive",
+   "scale": "Small",
+   "url": "https://www.futureofhumanityinstitute.org/",
+   "lastModified": "2026-11-23"
+  },
+  {
+   "id": "recYU5wR7KuVJIwex",
+   "name": "Future of Life Institute (FLI): Fellowships",
+   "shortName": "FLI Fellowships",
+   "description": "Included PhD and postdoctoral fellowships in technical AI safety, and a PhD fellowship in US-China AI governance. Now paused indefinitely.",
+   "category": [
+    "Training and education"
+   ],
+   "status": "Inactive",
+   "scale": "Small",
+   "url": "https://futureoflife.org/our-work/grantmaking-work/fellowships/",
+   "lastModified": "2026-11-23"
+  },
+  {
+   "id": "recmrFgUIWFee81PT",
+   "name": "generative.ink",
+   "shortName": "generative.ink",
+   "description": "The blog of janus the GPT cyborg. Last post in 2023.",
+   "category": [
+    "Blog"
+   ],
+   "status": "Inactive",
+   "scale": "Small",
+   "url": "https://generative.ink/posts/",
+   "lastModified": "2026-11-23"
+  },
+  {
+   "id": "rec9GdQoxAcDGJWcY",
+   "name": "GiveWiki",
+   "shortName": "GiveWiki",
+   "description": "Crowdsourced charity evaluation and philanthropic networking platform that let funders, donors, and scouts discover and support high-impact projects. No longer active.",
+   "category": [
+    "Funding"
+   ],
+   "status": "Inactive",
+   "scale": "Small",
+   "url": "https://givewiki.org/",
+   "lastModified": "2026-11-23"
+  },
+  {
+   "id": "recPQNrefobB1ie8N",
+   "name": "Global Priorities Institute (GPI)",
+   "shortName": "GPI",
+   "description": "University of Oxford research center conducting foundational research to inform the decision-making of those seeking to do as much good as possible. Closed in 2025.",
+   "category": [
+    "Strategy"
+   ],
+   "status": "Inactive",
+   "scale": "Small",
+   "url": "https://globalprioritiesinstitute.org/",
+   "lastModified": "2026-11-23"
+  },
+  {
+   "id": "reclR7muY4z2qgDaz",
+   "name": "Impact Academy: Global AI Safety Fellowship",
+   "shortName": "Global AI Safety Fellowship",
+   "description": "Fully-funded research program connecting exceptional STEM researchers with full-time placement opportunities at AI safety organizations for up to 6 months.",
+   "category": [
+    "Training and education"
+   ],
+   "status": "Inactive",
+   "scale": "Small",
+   "url": "https://globalaisafetyfellowship.com/",
+   "lastModified": "2026-11-23"
+  },
+  {
+   "id": "recFd1IhSrooytqbt",
+   "name": "Krueger AI Safety Lab (KASL)",
+   "shortName": "KASL",
+   "description": "AI safety research group at Mila, led by David Krueger. Originally based at the University of Cambridge. Appears to now be dormant.",
+   "category": [
+    "Empirical research"
+   ],
+   "status": "Inactive",
+   "scale": "Small",
+   "url": "https://www.kasl.ai/",
+   "lastModified": "2026-11-23"
+  },
+  {
+   "id": "recNfLOVGd5jvxbAA",
+   "name": "Lightspeed Grants",
+   "shortName": "Lightspeed",
+   "description": "Fast funding for projects that have a chance of substantially changing humanity's future trajectory for the better. Last funding round was 2023.",
+   "category": [
+    "Funding"
+   ],
+   "status": "Inactive",
+   "scale": "Small",
+   "url": "https://lightspeedgrants.org/",
+   "lastModified": "2026-11-23"
+  },
+  {
+   "id": "recuB3ab7mF6Wb4I8",
+   "name": "Machine Learning for Alignment Bootcamp (MLAB)",
+   "shortName": "MLAB",
+   "description": "Bootcamp aimed at teaching ML relevant to doing alignment research. Run by Redwood Research for two iterations in 2022.",
+   "category": [
+    "Training and education"
+   ],
+   "status": "Inactive",
+   "scale": "Small",
+   "url": "https://www.redwoodresearch.org/mlab",
+   "lastModified": "2026-11-23"
+  },
+  {
+   "id": "recqa37Gg5gDRlQff",
+   "name": "Meta Charity Funders",
+   "shortName": "Meta Charity Funders",
+   "description": "Network of donors that funded charitable projects working one level removed from direct impact, often cross-cutting between cause areas. Last round was in 2025.",
+   "category": [
+    "Funding"
+   ],
+   "status": "Inactive",
+   "scale": "Small",
+   "url": "https://www.metacharityfunders.com/",
+   "lastModified": "2026-11-27"
+  },
+  {
+   "id": "recIK0uDXGu6MEMAG",
+   "name": "ML & AI Safety Updates",
+   "shortName": "AI Safety Updates",
+   "description": "Weekly podcast, YouTube and newsletter with updates on AI safety. Dropped due to organizational reprioritization.",
+   "category": [
+    "Newsletter",
+    "Podcast",
+    "Video"
+   ],
+   "status": "Inactive",
+   "scale": "Small",
+   "url": "https://www.alignmentforum.org/posts/uRosq4YtNiZxywcAq/newsletter-for-alignment-research-the-ml-safety-updates",
+   "lastModified": "2026-11-23"
+  },
+  {
+   "id": "recflJVNbpzDCLMkS",
+   "name": "Nonlinear Network",
+   "shortName": "Nonlinear Network",
+   "description": "Platform taking grant applications and presenting them to a donor circle, who then reached out if they were interested. Last round was in 2024.",
+   "category": [
+    "Funding"
+   ],
+   "status": "Inactive",
+   "scale": "Small",
+   "url": "https://www.nonlinear.org/network",
+   "lastModified": "2026-11-23"
+  },
+  {
+   "id": "recDKbE2DdeAZ7y9W",
+   "name": "OpenBook",
+   "shortName": "OpenBook",
+   "description": "Database of grants in effective altruism. No longer maintained.",
+   "category": [
+    "Funding"
+   ],
+   "status": "Inactive",
+   "scale": "Small",
+   "url": "https://openbook.fyi/",
+   "lastModified": "2026-11-23"
+  },
+  {
+   "id": "rec2i8jsnTSVM7Fr6",
+   "name": "Ought",
+   "shortName": "Ought",
+   "description": "Product-driven research lab developing mechanisms for delegating high-quality reasoning to ML systems. Built Elicit, an AI assistant for researchers and academics.",
+   "category": [
+    "Empirical research"
+   ],
+   "status": "Inactive",
+   "scale": "Small",
+   "url": "https://ought.org/",
+   "lastModified": "2026-11-23"
+  },
+  {
+   "id": "recGi0O5CEs1GlPUx",
+   "name": "Preamble Windfall Foundation",
+   "shortName": "Preamble",
+   "description": "Funding organization aiming to minimize the risk of AI systems. Died for reasons unknown to us.",
+   "category": [
+    "Funding"
+   ],
+   "status": "Inactive",
+   "scale": "Small",
+   "url": "https://www.preambleforgood.org/",
+   "lastModified": "2026-11-27"
+  },
+  {
+   "id": "reciNoXeGnv29s6Rj",
+   "name": "RAND CAST Fellowship",
+   "shortName": "CAST",
+   "description": "Mentored research fellowship developing policy analysts at the intersection of AI and security, covering frontier AI security and compute governance.",
+   "category": [
+    "Training and education"
+   ],
+   "status": "Inactive",
+   "scale": "Small",
+   "url": "https://www.rand.org/global-and-emerging-risks/centers/ai-security-and-technology/get-involved.html",
+   "lastModified": "2026-12-03"
+  },
+  {
+   "id": "reczG3tzIx5iCsnkf",
+   "name": "Safe AI London (SAIL)",
+   "shortName": "SAIL",
+   "description": "Supported individuals in London interested in working on AI safety by raising awareness of the risks and providing high-quality resources and support.",
+   "category": [
+    "Career support"
+   ],
+   "status": "Inactive",
+   "scale": "Small",
+   "url": "https://www.safeailondon.org/",
+   "lastModified": "2026-11-23"
+  },
+  {
+   "id": "recAHglmuMkd2IX5a",
+   "name": "Superlinear Prizes",
+   "shortName": "Superlinear",
+   "description": "Decentralized bounty platform for existential risk reduction and other effective altruist cause areas.",
+   "category": [
+    "Funding"
+   ],
+   "status": "Inactive",
+   "scale": "Small",
+   "url": "https://www.super-linear.org/",
+   "lastModified": "2026-11-23"
+  },
+  {
+   "id": "recOWOsvLURN5osDS",
+   "name": "WhiteBox Research",
+   "shortName": "WhiteBox",
+   "description": "Filipino nonprofit aiming to develop more AI interpretability and safety researchers in and around Southeast Asia. Last program was in 2025.",
+   "category": [
+    "Training and education"
+   ],
+   "status": "Inactive",
+   "scale": "Small",
+   "url": "https://www.whiteboxresearch.org/",
+   "lastModified": "2026-11-23"
+  }
+ ]
+}

@@ -1,0 +1,860 @@
+{
+ "note": "各組織の公式サイトのトップページにあるリンクから拾ったもの",
+ "checked_on": "2026-12-17",
+ "orgs": {
+  "recAE2zq77pzgbkuO": {
+   "x": "80000hours",
+   "bluesky": "",
+   "name": "80,000 Hours Podcast",
+   "source": "https://80000hours.org/podcast/",
+   "checked_on": "2026-12-17"
+  },
+  "recPVZDygRIAILxId": {
+   "x": "AnthropicAI",
+   "bluesky": "",
+   "name": "Anthropic",
+   "source": "https://www.anthropic.com/",
+   "checked_on": "2026-12-17"
+  },
+  "rec5JU6kueGsnYdFr": {
+   "x": "apartresearch",
+   "bluesky": "",
+   "name": "Apart Research",
+   "source": "https://apartresearch.com/",
+   "checked_on": "2026-12-17"
+  },
+  "recgapnwMrcC9ODWz": {
+   "x": "BlueDotImpact",
+   "bluesky": "",
+   "name": "BlueDot Impact",
+   "source": "https://bluedot.org/courses",
+   "checked_on": "2026-12-17"
+  },
+  "recwmas6gv2UWihG9": {
+   "x": "cais",
+   "bluesky": "",
+   "name": "Center for AI Safety (CAIS)",
+   "source": "https://safe.ai/",
+   "checked_on": "2026-12-17"
+  },
+  "recjtNzKiACfMewSJ": {
+   "x": "coeff_giving",
+   "bluesky": "",
+   "name": "Coefficient Giving (CG)",
+   "source": "https://coefficientgiving.org/",
+   "checked_on": "2026-12-17"
+  },
+  "rec8GPf7T5OIm3bOe": {
+   "x": "FLI_org",
+   "bluesky": "",
+   "name": "Future of Life Institute (FLI)",
+   "source": "https://futureoflife.org/",
+   "checked_on": "2026-12-17"
+  },
+  "recoLr0EAgohpyKdL": {
+   "x": "Iliad_research",
+   "bluesky": "iliad-research.bsky.social",
+   "name": "Iliad Fellowship",
+   "source": "https://www.iliad.ac/fellowship",
+   "checked_on": "2026-12-17"
+  },
+  "rec7sw6GcExBIQGFt": {
+   "x": "Iliad_research",
+   "bluesky": "iliad-research.bsky.social",
+   "name": "Iliad Intensive",
+   "source": "https://www.iliad.ac/intensive",
+   "checked_on": "2026-12-17"
+  },
+  "recXntPL2fo3byAIi": {
+   "x": "MATSprogram",
+   "bluesky": "",
+   "name": "Machine Alignment, Transparency, and Security (MATS)",
+   "source": "https://www.matsprogram.org/",
+   "checked_on": "2026-12-17"
+  },
+  "recsyTqutuAgXYkvS": {
+   "x": "MIRIBerkeley",
+   "bluesky": "",
+   "name": "Machine Intelligence Research Institute (MIRI)",
+   "source": "https://intelligence.org/",
+   "checked_on": "2026-12-17"
+  },
+  "reciUtvooRrLfSwvJ": {
+   "x": "METR_Evals",
+   "bluesky": "metr.org",
+   "name": "Model Evaluation & Threat Research (METR)",
+   "source": "https://metr.org/",
+   "checked_on": "2026-12-17"
+  },
+  "recyU6O8YWjdIULO1": {
+   "x": "OpenAI",
+   "bluesky": "",
+   "name": "OpenAI",
+   "source": "https://openai.com/",
+   "checked_on": "2026-12-17"
+  },
+  "rectyfJ5f7rUrM846": {
+   "x": "PauseAI",
+   "bluesky": "pauseai.bsky.social",
+   "name": "PauseAI",
+   "source": "https://pauseai.info",
+   "checked_on": "2026-12-17"
+  },
+  "recI9VNfzkvCAUnkr": {
+   "x": "PrincInt",
+   "bluesky": "",
+   "name": "PIBBSS Fellowship",
+   "source": "https://princint.ai/programs/fellowship/",
+   "checked_on": "2026-12-17"
+  },
+  "recPnabpsGcABJlqD": {
+   "x": "redwood_ai",
+   "bluesky": "",
+   "name": "Redwood Research",
+   "source": "https://www.redwoodresearch.org/",
+   "checked_on": "2026-12-17"
+  },
+  "reclqBoPvC4NeFxYP": {
+   "x": "AISecurityInst",
+   "bluesky": "",
+   "name": "UK AI Security Institute (UK AISI)",
+   "source": "https://www.aisi.gov.uk/",
+   "checked_on": "2026-12-17"
+  },
+  "recxJ6znEexQuKfer": {
+   "x": "fiftyyears",
+   "bluesky": "",
+   "name": "5050",
+   "source": "https://www.fiftyyears.com/5050/ai",
+   "checked_on": "2026-12-17"
+  },
+  "reck35wdHUs7FMqXs": {
+   "x": "80000hours",
+   "bluesky": "",
+   "name": "80,000 Hours Job Board",
+   "source": "https://jobs.80000hours.org/?refinementList%5Btags_area%5D%5B0%5D=AI%20safety%20%26%20policy",
+   "checked_on": "2026-12-17"
+  },
+  "recAmd4Fy8LUf3Fsb": {
+   "x": "80000hours",
+   "bluesky": "",
+   "name": "80,000 Hours Problem Profile",
+   "source": "https://80000hours.org/problem-profiles/loss-of-control/",
+   "checked_on": "2026-12-17"
+  },
+  "recMOrD7TaBI9BgsB": {
+   "x": "aria_research",
+   "bluesky": "aria-research.bsky.social",
+   "name": "Advanced Research + Invention Agency (ARIA)",
+   "source": "https://www.aria.org.uk/",
+   "checked_on": "2026-12-17"
+  },
+  "rec9ZfnEoQLCJcqST": {
+   "x": "aidigest_",
+   "bluesky": "",
+   "name": "AI Digest",
+   "source": "https://theaidigest.org/",
+   "checked_on": "2026-12-17"
+  },
+  "reczGPKWRE9vUXIBd": {
+   "x": "ai_frontiers_",
+   "bluesky": "",
+   "name": "AI Frontiers",
+   "source": "https://www.ai-frontiers.org/",
+   "checked_on": "2026-12-17"
+  },
+  "recTo0uBNQ3UZxdXv": {
+   "x": "aigs_ca",
+   "bluesky": "",
+   "name": "AI Governance & Safety Canada (AIGS Canada)",
+   "source": "https://aigs.ca/",
+   "checked_on": "2026-12-17"
+  },
+  "rec4Mq5aW2GmGPN5s": {
+   "x": "AIImpacts",
+   "bluesky": "",
+   "name": "AI Impacts",
+   "source": "https://aiimpacts.org/",
+   "checked_on": "2026-12-17"
+  },
+  "recXkpLWul6mZfpQP": {
+   "x": "AIObjectives",
+   "bluesky": "",
+   "name": "AI Objectives Institute (AOI)",
+   "source": "https://ai.objectives.institute/",
+   "checked_on": "2026-12-17"
+  },
+  "recKPTQbsd7BJWcPE": {
+   "x": "AIPB_org",
+   "bluesky": "",
+   "name": "AI Policy Bulletin",
+   "source": "https://www.aipolicybulletin.org/",
+   "checked_on": "2026-12-17"
+  },
+  "recBO6yLrVUXXJYFv": {
+   "x": "AIRiskExplorer",
+   "bluesky": "",
+   "name": "AI Risk Explorer (AIRE)",
+   "source": "https://www.airiskexplorer.com/",
+   "checked_on": "2026-12-17"
+  },
+  "recUmrtScnhzq6yoM": {
+   "x": "AVERIorg",
+   "bluesky": "",
+   "name": "AI Verification & Evaluation Research Institute (AVERI)",
+   "source": "https://www.averi.org/",
+   "checked_on": "2026-12-17"
+  },
+  "reclYQ2jWTGJNRKqh": {
+   "x": "AXRPodcast",
+   "bluesky": "",
+   "name": "AI X-risk Research Podcast (AXRP)",
+   "source": "https://axrp.net/",
+   "checked_on": "2026-12-17"
+  },
+  "recT5jGK9ntH9i1zU": {
+   "x": "AmShieldAI",
+   "bluesky": "",
+   "name": "American Shield",
+   "source": "https://americanshield.org/",
+   "checked_on": "2026-12-17"
+  },
+  "reclJvl8B0f0L9bTj": {
+   "x": "apartresearch",
+   "bluesky": "",
+   "name": "Apart Fellowship",
+   "source": "https://apartresearch.com/fellowships/apart-fellowship",
+   "checked_on": "2026-12-17"
+  },
+  "recDAgnPMyyDgDkwU": {
+   "x": "ApolloResearch",
+   "bluesky": "",
+   "name": "Apollo Research",
+   "source": "https://www.apolloresearch.ai/",
+   "checked_on": "2026-12-17"
+  },
+  "recM3mRLDG5QCo6PL": {
+   "x": "Alter_org_il",
+   "bluesky": "",
+   "name": "Association for Long Term Existence and Resilience (ALTER)",
+   "source": "https://alter.org.il/",
+   "checked_on": "2026-12-17"
+  },
+  "recFe1QU0xutRgOJ2": {
+   "x": "AsteraInstitute",
+   "bluesky": "",
+   "name": "Astera Neuro-AI",
+   "source": "https://astera.org/neuro-agi/",
+   "checked_on": "2026-12-17"
+  },
+  "rec0T2wjvrHlF6Wh7": {
+   "x": "ConstellOrg",
+   "bluesky": "",
+   "name": "Astra Fellowship",
+   "source": "https://constellation.org/programs/astra",
+   "checked_on": "2026-12-17"
+  },
+  "recqYAk07YJRrrtkG": {
+   "x": "SafeWithAtlas",
+   "bluesky": "",
+   "name": "Atlas",
+   "source": "https://atlasignota.org/",
+   "checked_on": "2026-12-17"
+  },
+  "recchiY1zCDUKo8po": {
+   "x": "JacobSteinhardt",
+   "bluesky": "",
+   "name": "Bounded Regret",
+   "source": "https://bounded-regret.ghost.io/",
+   "checked_on": "2026-12-17"
+  },
+  "recR2Gi9LlMLbLHYz": {
+   "x": "era_cambridge",
+   "bluesky": "",
+   "name": "Cambridge ERA:AI Fellowship",
+   "source": "https://erafellowship.org/",
+   "checked_on": "2026-12-17"
+  },
+  "recM71Y1kVKDMqpvT": {
+   "x": "CLTCBerkeley",
+   "bluesky": "",
+   "name": "Center for Long-Term Cybersecurity (CLTC)",
+   "source": "https://cltc.berkeley.edu/",
+   "checked_on": "2026-12-17"
+  },
+  "recFIGhIbFHfDcClz": {
+   "x": "CSETGeorgetown",
+   "bluesky": "",
+   "name": "Center for Security and Emerging Technology (CSET)",
+   "source": "https://cset.georgetown.edu/",
+   "checked_on": "2026-12-17"
+  },
+  "recnQxwa88FfegVam": {
+   "x": "longresilience",
+   "bluesky": "",
+   "name": "Centre for Long-Term Resilience (CLTR)",
+   "source": "https://www.longtermresilience.org/",
+   "checked_on": "2026-12-17"
+  },
+  "rec8yinyDlmImTQzy": {
+   "x": "GovAIOrg",
+   "bluesky": "",
+   "name": "Centre for the Governance of AI (GovAI)",
+   "source": "https://www.governance.ai/",
+   "checked_on": "2026-12-17"
+  },
+  "receBiOcbBtR6nuL6": {
+   "x": "CSERCambridge",
+   "bluesky": "cser.bsky.social",
+   "name": "Centre for the Study of Existential Risk (CSER)",
+   "source": "https://www.cser.ac.uk/",
+   "checked_on": "2026-12-17"
+  },
+  "recNHO70g14Ay0aFg": {
+   "x": "civai_org",
+   "bluesky": "",
+   "name": "Civic AI Security Program (CivAI)",
+   "source": "https://civai.org/",
+   "checked_on": "2026-12-17"
+  },
+  "recbRp7HJvtMC0aPu": {
+   "x": "coldtakes12",
+   "bluesky": "",
+   "name": "Cold Takes",
+   "source": "https://www.cold-takes.com/",
+   "checked_on": "2026-12-17"
+  },
+  "recAp5a69ACMAFPOS": {
+   "x": "Compassion_ML",
+   "bluesky": "",
+   "name": "Compassion Aligned Machine Learning (CaML)",
+   "source": "https://www.compassionml.com/",
+   "checked_on": "2026-12-17"
+  },
+  "rec8dy64bmamVQYVn": {
+   "x": "ConstellOrg",
+   "bluesky": "",
+   "name": "Constellation",
+   "source": "https://www.constellation.org/",
+   "checked_on": "2026-12-17"
+  },
+  "recNDjx4RQ0duyibW": {
+   "x": "ConstellOrg",
+   "bluesky": "",
+   "name": "Constellation Visiting Fellows",
+   "source": "https://constellation.org/programs/visiting-fellowship",
+   "checked_on": "2026-12-17"
+  },
+  "rec4AQBFELP5dwiEx": {
+   "x": "coop_ai",
+   "bluesky": "",
+   "name": "Cooperative AI Foundation (CAIF)",
+   "source": "https://www.cooperativeai.com/foundation",
+   "checked_on": "2026-12-17"
+  },
+  "recbypfQVkaqhWbKY": {
+   "x": "coop_ai",
+   "bluesky": "",
+   "name": "Cooperative AI Summer School",
+   "source": "https://www.cooperativeai.com/summer-school/summer-school-2026",
+   "checked_on": "2026-12-17"
+  },
+  "recgpFFzVbWtsvCdi": {
+   "x": "romanyam",
+   "bluesky": "",
+   "name": "Dr. Roman Yampolskiy",
+   "source": "https://www.romanyampolskiy.com/",
+   "checked_on": "2026-12-17"
+  },
+  "recDaHglyXODmpBkV": {
+   "x": "dhadfieldmenell",
+   "bluesky": "",
+   "name": "Dylan Hadfield-Menell",
+   "source": "https://people.csail.mit.edu/dhm/",
+   "checked_on": "2026-12-17"
+  },
+  "recTrldT9pjC3m3Up": {
+   "x": "EffectiveInst",
+   "bluesky": "",
+   "name": "Effective Institutions Project (EIP)",
+   "source": "https://effectiveinstitutionsproject.org/",
+   "checked_on": "2026-12-17"
+  },
+  "reclnvRopPoxbeEm0": {
+   "x": "AiEleuther",
+   "bluesky": "",
+   "name": "EleutherAI",
+   "source": "https://www.eleuther.ai/",
+   "checked_on": "2026-12-17"
+  },
+  "rec3mNs6pp2lUnt1B": {
+   "x": "EncodeAction",
+   "bluesky": "",
+   "name": "Encode",
+   "source": "https://encodeai.org/",
+   "checked_on": "2026-12-17"
+  },
+  "rectfeLtRpqco8KS8": {
+   "x": "EpochAIResearch",
+   "bluesky": "epochai.bsky.social",
+   "name": "Epoch AI",
+   "source": "https://epoch.ai/",
+   "checked_on": "2026-12-17"
+  },
+  "rec5PqoPjKaph9p53": {
+   "x": "DigitalEU",
+   "bluesky": "ec.europa.eu",
+   "name": "European AI Office",
+   "source": "https://digital-strategy.ec.europa.eu/en/policies/ai-office",
+   "checked_on": "2026-12-17"
+  },
+  "recxMemd6Zzh5q8uw": {
+   "x": "evitableorg",
+   "bluesky": "",
+   "name": "Evitable",
+   "source": "https://evitable.com/",
+   "checked_on": "2026-12-17"
+  },
+  "recd1VYK3aKP2XbWo": {
+   "x": "xrobservatory",
+   "bluesky": "",
+   "name": "Existential Risk Observatory (ERO)",
+   "source": "https://www.existentialriskobservatory.org/",
+   "checked_on": "2026-12-17"
+  },
+  "recSRrlGCTilQa6tc": {
+   "x": "FARAIResearch",
+   "bluesky": "far.ai",
+   "name": "FAR.AI",
+   "source": "https://far.ai/",
+   "checked_on": "2026-12-17"
+  },
+  "recKz1VAzykDc3CQW": {
+   "x": "fathom_org",
+   "bluesky": "",
+   "name": "Fathom",
+   "source": "https://fathom.org/",
+   "checked_on": "2026-12-17"
+  },
+  "recEab0YoNyF5aw9O": {
+   "x": "Research_FRI",
+   "bluesky": "",
+   "name": "Forecasting Research Institute (FRI)",
+   "source": "https://forecastingresearch.org",
+   "checked_on": "2026-12-17"
+  },
+  "recdKvPntxzqLY3Qr": {
+   "x": "foresightinst",
+   "bluesky": "",
+   "name": "Foresight Fellowship",
+   "source": "https://foresight.org/engage/fellowship/",
+   "checked_on": "2026-12-17"
+  },
+  "receXVRbwtUYp4gnO": {
+   "x": "foresightinst",
+   "bluesky": "",
+   "name": "Foresight Institute: Funding",
+   "source": "https://foresight.org/grants/ai-science-safety-nodes-rfp/",
+   "checked_on": "2026-12-17"
+  },
+  "recF4IkAEBHOqUSW9": {
+   "x": "founderspledge",
+   "bluesky": "",
+   "name": "Founders Pledge",
+   "source": "https://www.founderspledge.com/",
+   "checked_on": "2026-12-17"
+  },
+  "recZHliwhnev8vMe6": {
+   "x": "framefellowship",
+   "bluesky": "",
+   "name": "Frame Fellowship",
+   "source": "https://framefellowship.com/",
+   "checked_on": "2026-12-17"
+  },
+  "recnVNa7vLvyEbJLP": {
+   "x": "FIG_org",
+   "bluesky": "",
+   "name": "Future Impact Group (FIG) Fellowship",
+   "source": "https://futureimpact.group/",
+   "checked_on": "2026-12-17"
+  },
+  "recpprUZwr9VkUKBX": {
+   "x": "FLI_org",
+   "bluesky": "",
+   "name": "Future of Life Institute (FLI) Podcast",
+   "source": "https://futureoflife.org/podcast/",
+   "checked_on": "2026-12-17"
+  },
+  "recTBO2KAjWZD9lJx": {
+   "x": "GeodesResearch",
+   "bluesky": "",
+   "name": "Geodesic Research",
+   "source": "https://geodesicresearch.ai/",
+   "checked_on": "2026-12-17"
+  },
+  "recEhTMH4GooGMaxj": {
+   "x": "givingwhatwecan",
+   "bluesky": "",
+   "name": "Giving What We Can (GWWC)",
+   "source": "https://www.givingwhatwecan.org/",
+   "checked_on": "2026-12-17"
+  },
+  "rectT9UhJTa2JfgbS": {
+   "x": "goodfireai",
+   "bluesky": "",
+   "name": "Goodfire",
+   "source": "https://www.goodfire.com/",
+   "checked_on": "2026-12-17"
+  },
+  "recqcztUX3esss7mH": {
+   "x": "GovAIOrg",
+   "bluesky": "",
+   "name": "GovAI Fellowship",
+   "source": "https://www.governance.ai/opportunities",
+   "checked_on": "2026-12-17"
+  },
+  "rec1yfW7k0l6jBU9V": {
+   "x": "GraySwanAI",
+   "bluesky": "",
+   "name": "Gray Swan",
+   "source": "https://www.grayswan.ai/",
+   "checked_on": "2026-12-17"
+  },
+  "recche9wU479jq6cG": {
+   "x": "GuidelightAI",
+   "bluesky": "",
+   "name": "Guidelight AI Standards",
+   "source": "https://guidelight.ai",
+   "checked_on": "2026-12-17"
+  },
+  "rec0cKT6GLer11Sxt": {
+   "x": "HalcyonFutures",
+   "bluesky": "",
+   "name": "Halcyon Futures",
+   "source": "https://halcyonfutures.org/",
+   "checked_on": "2026-12-17"
+  },
+  "recTZPdmyanQk8lHU": {
+   "x": "_alexbrowne",
+   "bluesky": "",
+   "name": "Harmony Intelligence",
+   "source": "https://www.harmonyintelligence.com/",
+   "checked_on": "2026-12-17"
+  },
+  "recs5jFScCupODdQ2": {
+   "x": "humansincontrol",
+   "bluesky": "",
+   "name": "Humans in Control",
+   "source": "https://humansincontrol.org/",
+   "checked_on": "2026-12-17"
+  },
+  "recguE17H3Nncv8pX": {
+   "x": "Iliad_research",
+   "bluesky": "iliad-research.bsky.social",
+   "name": "Iliad",
+   "source": "https://www.iliad.ac/",
+   "checked_on": "2026-12-17"
+  },
+  "recU4oNiBihJxdGGj": {
+   "x": "ILINAProgram",
+   "bluesky": "",
+   "name": "ILINA Program",
+   "source": "https://www.ilinaprogram.org/",
+   "checked_on": "2026-12-17"
+  },
+  "recgdFA0myFAYzupZ": {
+   "x": "law_ai_",
+   "bluesky": "",
+   "name": "Institute for Law & AI (LawAI)",
+   "source": "https://law-ai.org/",
+   "checked_on": "2026-12-17"
+  },
+  "recVc2pAt50yZQusB": {
+   "x": "law_ai_",
+   "bluesky": "",
+   "name": "Institute for Law & AI (LawAI): Research Fellowships",
+   "source": "https://law-ai.org/seasonal-fellowships/",
+   "checked_on": "2026-12-17"
+  },
+  "recESFJtfgNKiR9CI": {
+   "x": "RESI_org",
+   "bluesky": "",
+   "name": "Institute for Responsible Superintelligence (RESI)",
+   "source": "https://resi.org/",
+   "checked_on": "2026-12-17"
+  },
+  "recLlrsIYKHYavL6s": {
+   "x": "IST_org",
+   "bluesky": "did:plc:474sswwu6aab6x6l7ed4mtjc",
+   "name": "Institute for Security and Technology (IST)",
+   "source": "https://securityandtechnology.org/",
+   "checked_on": "2026-12-17"
+  },
+  "rectZc2448djR1PZO": {
+   "x": "ir_replaceable_",
+   "bluesky": "",
+   "name": "Irreplaceable",
+   "source": "https://irreplaceable.org/",
+   "checked_on": "2026-12-17"
+  },
+  "recyiblUBfK7byzVE": {
+   "x": "KairosAIS",
+   "bluesky": "",
+   "name": "Kairos",
+   "source": "https://kairos-project.org",
+   "checked_on": "2026-12-17"
+  },
+  "recd8tutQWTGc7WYG": {
+   "x": "LawZero_",
+   "bluesky": "law-zero.bsky.social",
+   "name": "LawZero",
+   "source": "https://lawzero.org/",
+   "checked_on": "2026-12-17"
+  },
+  "reclJkMLalOFBXYRD": {
+   "x": "scottwofford",
+   "bluesky": "",
+   "name": "Luthien",
+   "source": "https://luthienresearch.org/",
+   "checked_on": "2026-12-17"
+  },
+  "recuLguJXFhPIm5YF": {
+   "x": "LyptusResearch",
+   "bluesky": "",
+   "name": "Lyptus Research",
+   "source": "https://lyptusresearch.org/",
+   "checked_on": "2026-12-17"
+  },
+  "rectY70l65ASAyiNC": {
+   "x": "MangrovePBC",
+   "bluesky": "",
+   "name": "Mangrove",
+   "source": "https://mangrove.one",
+   "checked_on": "2026-12-17"
+  },
+  "recceAAvrwt8jbN92": {
+   "x": "meaningaligned",
+   "bluesky": "",
+   "name": "Meaning Alignment Institute (MAI)",
+   "source": "https://meaningalignment.org/",
+   "checked_on": "2026-12-17"
+  },
+  "recPHItbeDuorZQef": {
+   "x": "MITAIRisk",
+   "bluesky": "",
+   "name": "MIT AI Risk Repository",
+   "source": "https://airisk.mit.edu/risks",
+   "checked_on": "2026-12-17"
+  },
+  "recOLrhWAkfk7YzRX": {
+   "x": "MITFutureTech",
+   "bluesky": "",
+   "name": "MIT FutureTech",
+   "source": "https://futuretech.mit.edu/",
+   "checked_on": "2026-12-17"
+  },
+  "recf34EwJCBwllgoy": {
+   "x": "ML4GoodOrg",
+   "bluesky": "",
+   "name": "ML4Good",
+   "source": "https://www.ml4good.org/",
+   "checked_on": "2026-12-17"
+  },
+  "recbT1xoUenprVP5I": {
+   "x": "_andreamiotti",
+   "bluesky": "",
+   "name": "Narrow Path",
+   "source": "https://www.narrowpath.co/",
+   "checked_on": "2026-12-17"
+  },
+  "rec7qScOwUra8QiUJ": {
+   "x": "neuronpedia",
+   "bluesky": "",
+   "name": "Neuronpedia",
+   "source": "https://neuronpedia.org",
+   "checked_on": "2026-12-17"
+  },
+  "recGoPi96KuHQR6kC": {
+   "x": "learnnontrivial",
+   "bluesky": "",
+   "name": "Non-Trivial",
+   "source": "https://www.non-trivial.org/",
+   "checked_on": "2026-12-17"
+  },
+  "recP4ymRulfFMZb3G": {
+   "x": "aigioxford",
+   "bluesky": "",
+   "name": "Oxford Martin AI Governance Initiative (AIGI)",
+   "source": "https://aigi.ox.ac.uk/",
+   "checked_on": "2026-12-17"
+  },
+  "recFNm4aOnq9UqKf6": {
+   "x": "PalisadeAI",
+   "bluesky": "",
+   "name": "Palisade Research",
+   "source": "https://palisaderesearch.org/",
+   "checked_on": "2026-12-17"
+  },
+  "recop5s8QpZlOHzkT": {
+   "x": "nc_znc",
+   "bluesky": "",
+   "name": "Paradigm 3",
+   "source": "https://www.paradigm3.org/",
+   "checked_on": "2026-12-17"
+  },
+  "rechB4DeMygNjpbKL": {
+   "x": "glnmario",
+   "bluesky": "",
+   "name": "Parallax",
+   "source": "https://parallx.ai/",
+   "checked_on": "2026-12-17"
+  },
+  "recIOkOheFHYAMbAp": {
+   "x": "",
+   "bluesky": "partnershipai.bsky.social",
+   "name": "Partnership on AI (PAI)",
+   "source": "https://partnershiponai.org/",
+   "checked_on": "2026-12-17"
+  },
+  "recNe4JYPq8MfEiuM": {
+   "x": "KairosAIS",
+   "bluesky": "",
+   "name": "Pathfinder Fellowship",
+   "source": "https://pathfinder.kairos-project.org/",
+   "checked_on": "2026-12-17"
+  },
+  "recytmoHPqUmJ9axF": {
+   "x": "peopleforapause",
+   "bluesky": "",
+   "name": "People for a Pause",
+   "source": "https://peopleforapause.org/",
+   "checked_on": "2026-12-17"
+  },
+  "rec8YrMakndWgpIik": {
+   "x": "pivotal_org",
+   "bluesky": "",
+   "name": "Pivotal AI Safety Fellowship",
+   "source": "https://www.pivotal-research.org/fellowships/ai-safety-fellowship",
+   "checked_on": "2026-12-17"
+  },
+  "recefWYXWYv03qJOZ": {
+   "x": "PrincInt",
+   "bluesky": "",
+   "name": "Principles of Intelligence (PrincInt)",
+   "source": "https://princint.ai/",
+   "checked_on": "2026-12-17"
+  },
+  "rec5sBU5mcFTHwh65": {
+   "x": "QURIResearch",
+   "bluesky": "",
+   "name": "Quantified Uncertainty Research Institute (QURI)",
+   "source": "https://quantifieduncertainty.org/",
+   "checked_on": "2026-12-17"
+  },
+  "rec8FkoTa21Vyz2RZ": {
+   "x": "RiesgosIA",
+   "bluesky": "",
+   "name": "RiesgosIA.org",
+   "source": "https://riesgosia.org/",
+   "checked_on": "2026-12-17"
+  },
+  "rec6bI8chEMXNImj8": {
+   "x": "SecureAIFutures",
+   "bluesky": "",
+   "name": "Secure AI Futures Lab (SAFL)",
+   "source": "https://secureaifutureslab.com/",
+   "checked_on": "2026-12-17"
+  },
+  "rec0bpCXR4bCnL77Q": {
+   "x": "longtermgov",
+   "bluesky": "longtermgov.bsky.social",
+   "name": "Simon Institute for Longterm Governance",
+   "source": "https://www.simoninstitute.ch/",
+   "checked_on": "2026-12-17"
+  },
+  "recZejheqyCg7r3x0": {
+   "x": "aisafetysg",
+   "bluesky": "",
+   "name": "Singapore AI Safety Hub (SASH)",
+   "source": "https://www.aisafety.sg/",
+   "checked_on": "2026-12-17"
+  },
+  "rec3EwmnwYfF7QFfp": {
+   "x": "softmaxresearch",
+   "bluesky": "",
+   "name": "Softmax",
+   "source": "https://www.softmax.com/",
+   "checked_on": "2026-12-17"
+  },
+  "recJ8Gs2jeU5hZORn": {
+   "x": "spacexsi",
+   "bluesky": "",
+   "name": "SpaceXSI",
+   "source": "https://spacexsi.com/",
+   "checked_on": "2026-12-17"
+  },
+  "recp7xysjslzHbNZT": {
+   "x": "StopTheAIRace",
+   "bluesky": "stoptheairace.bsky.social",
+   "name": "Stop The AI Race",
+   "source": "https://stoptherace.ai/",
+   "checked_on": "2026-12-17"
+  },
+  "recrMcaoh94HmJUWl": {
+   "x": "csis",
+   "bluesky": "",
+   "name": "The AI Policy Podcast",
+   "source": "https://www.csis.org/podcasts/ai-policy-podcast",
+   "checked_on": "2026-12-17"
+  },
+  "reczVn7IeSiMu2oOk": {
+   "x": "AIWI_Official",
+   "bluesky": "aiwi-official.bsky.social",
+   "name": "The AI Whistleblower Initiative (AIWI)",
+   "source": "https://aiwi.org/",
+   "checked_on": "2026-12-17"
+  },
+  "recNIdlT47kX6upPG": {
+   "x": "secureainow",
+   "bluesky": "",
+   "name": "The Alliance for Secure AI Action",
+   "source": "https://secureainow.org/",
+   "checked_on": "2026-12-17"
+  },
+  "recPnJZvpANJc5x8z": {
+   "x": "labenz",
+   "bluesky": "",
+   "name": "The Cognitive Revolution",
+   "source": "https://www.cognitiverevolution.ai/",
+   "checked_on": "2026-12-17"
+  },
+  "rec1LDiURtSuqkMTX": {
+   "x": "thefuturesoc",
+   "bluesky": "",
+   "name": "The Future Society (TFS)",
+   "source": "https://thefuturesociety.org/",
+   "checked_on": "2026-12-17"
+  },
+  "recb9jVMZ0NrOFOWb": {
+   "x": "TheMidasProj",
+   "bluesky": "themidasproject.bsky.social",
+   "name": "The Midas Project (TMP)",
+   "source": "https://www.themidasproject.com/",
+   "checked_on": "2026-12-17"
+  },
+  "recCnibQQqQOOBXCF": {
+   "x": "TransluceAI",
+   "bluesky": "",
+   "name": "Transluce",
+   "source": "https://transluce.org/",
+   "checked_on": "2026-12-17"
+  },
+  "recnzgYfIimkcLVkt": {
+   "x": "upgradeprogram",
+   "bluesky": "",
+   "name": "Upgradable",
+   "source": "https://www.upgradable.org/existential-safety-advocates",
+   "checked_on": "2026-12-17"
+  }
+ }
+}
